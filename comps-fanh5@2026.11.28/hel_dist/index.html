@@ -1,0 +1,22 @@
+<!doctype html>
+<!-- hel-standalone：给调试页样式做作用域，避免 hel_dist 把页面级样式注入宿主 -->
+<html lang="zh-CN" class="hel-standalone">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>comps-fanh5</title>
+    <!--
+      vue 被 external 成 window.Vue，独立访问本页时由这里的 CDN 提供运行时；
+      data-helappend="0"：宿主通过 hel 解析本页时跳过该脚本，
+      使用宿主自己在入口注入的那一份，避免双实例（双 vue）。
+    -->
+    <script data-helappend="0" src="https://unpkg.com/vue@3.5.45/dist/vue.global.prod.js"></script>
+    <script type="module" crossorigin src="/comps-fanh5@2026.11.28/hel_dist/assets/index-BqCWUJcz.js"></script>
+    <link rel="modulepreload" crossorigin href="/comps-fanh5@2026.11.28/hel_dist/assets/_virtual_comps-fanh5-uno-CrG7DtAl.js">
+    <link rel="modulepreload" crossorigin href="/comps-fanh5@2026.11.28/hel_dist/assets/shared-runtime-RWKxtomL.js">
+    <link rel="modulepreload" crossorigin href="/comps-fanh5@2026.11.28/hel_dist/assets/vendor-BnJiPvVu.js">
+    </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>

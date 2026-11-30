@@ -1,0 +1,1 @@
+import{exposeLib as e}from"hel-lib-proxy";const t="comps-react";var o=e(t),l=o.HelloRemoteReactComp,a=o.HelloButton,m=o;export{a as HelloButton,l as HelloRemoteReactComp,m as comps,o as default,o as lib};

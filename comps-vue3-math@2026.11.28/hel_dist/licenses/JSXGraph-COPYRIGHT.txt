@@ -1,0 +1,7 @@
+JSXGraph 1.14.3
+Copyright (c) 2008-2026 Matthias Ehmann, Michael Gerhaeuser, Carsten Miller, Bianca Valentin, Andreas Walter, Alfred Wassermann, Peter Wilfahrt
+
+Official unmodified dependency. This integration selects LGPL-3.0-or-later.
+Original source: https://registry.npmjs.org/jsxgraph/-/jsxgraph-1.14.3.tgz
+Upstream: https://github.com/jsxgraph/jsxgraph
+Wrapper and relinking instructions: https://github.com/melt-js/hel-components/tree/main/comps-vue3-math

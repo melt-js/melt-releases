@@ -1,0 +1,52 @@
+{
+  "app": {
+    "name": "libs-shell-tabs-vue3",
+    "app_group_name": "libs-shell-tabs-vue3",
+    "git_repo_url": "",
+    "online_version": "2026.11.28",
+    "build_version": "2026.11.28",
+    "platform": "unpkg",
+    "create_at": "2026-11-30T17:48:00.876Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "libs-shell-tabs-vue3",
+    "sub_app_version": "libs-shell-tabs-vue3@2026.11.28",
+    "version_tag": "2026.11.28",
+    "src_map": {
+      "webDirPath": "/libs-shell-tabs-vue3@2026.11.28/hel_dist",
+      "htmlIndexSrc": "/libs-shell-tabs-vue3@2026.11.28/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "/libs-shell-tabs-vue3@2026.11.28/hel_dist/assets/index-hAOy8tDp.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/libs-shell-tabs-vue3@2026.11.28/hel_dist/assets/index-hAOy8tDp.js",
+            "type": "module",
+            "crossorigin": ""
+          }
+        }
+      ],
+      "bodyAssetList": [],
+      "otherSrcList": [
+        "/libs-shell-tabs-vue3@2026.11.28/hel_dist/index.html"
+      ],
+      "srvModSrcList": [],
+      "srvModSrcIndex": ""
+    },
+    "html_content": "<!doctype html><html lang=\"en\">\n<script type=\"module\" crossorigin src=\"/libs-shell-tabs-vue3@2026.11.28/hel_dist/assets/index-hAOy8tDp.js\"></script>\n<meta charset=\"utf-8\"><title>libs-shell-tabs-vue3</title></html>\n",
+    "create_at": "2026-11-30T17:48:00.876Z",
+    "desc": "this version meta is created by hel-dev-utils@5.4.3"
+  }
+}
