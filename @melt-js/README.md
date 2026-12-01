@@ -1,9 +1,9 @@
 # Melt portable releases — 2026-12
 
-本仓库保存已构建的远程组件与浏览器库。每个目录固定一个包版本，校验信息见 manifest.json。
+本目录保存已构建的远程组件与浏览器库。每个子目录固定一个包版本（npm 全名加版本，如 @melt-js/comps-vue3@2026.12.1），校验信息见同目录 manifest.json。
 
 1. 下载本分支 ZIP 并解压。
-2. 将解压得到的 `@melt-js/` 目录整体复制到项目 public/ 根目录，即形成 public/@melt-js/包名@版本/...；不要把外层 melt-releases-2026-12/ 复制进去。跨包依赖也需一起复制，推荐初次使用完整复制全部 56 个版本目录。
+2. 将解压得到的 `@melt-js/` 目录整体复制到项目 public/ 根目录，即形成 public/@melt-js/包名@版本/...；不要把外层 melt-releases-2026-12/ 复制进去。README.md 与 manifest.json 只是说明和校验清单，一并带入 public/ 不影响运行。跨包依赖也需一起复制，推荐初次使用完整复制全部 56 个版本目录。
 3. 启动项目 HTTP 服务，HEL 元数据使用同源根路径，例如 /@melt-js/comps-vue3@2026.12.1/hel_dist/hel-meta.json。ESM/UMD 用法见各产物目录 cdn/example-esm.html 和 example-umd.html（存在时）。
 
 目录名与 npm 全名一致（@scope/包名@版本），构建按站点根路径内 /@melt-js/<包>@<版本> 生成。额外部署前缀需要重建；不支持直接 file:// 打开。Vue 2、Vue 3、React 等框架由宿主按各包协议提供；示例会访问固定版本第三方 CDN，需要联网。业务 API、在线地图、AI 服务等外部服务仍需按具体组件配置。这不是全部第三方依赖的离线镜像。
