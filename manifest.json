@@ -2,6 +2,9 @@
   "schema": 1,
   "repository": "melt-js/melt-releases",
   "branch": "2026-12",
+  "releaseType": "full",
+  "reason": "monthly full release",
+  "sourceCommit": "cba864d28a4a3b0b1b4196017db02d8f9d7127e1",
   "packages": [
     {
       "name": "@melt-js/libs-core",
