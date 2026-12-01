@@ -1,0 +1,91 @@
+{
+  "app": {
+    "name": "comps-fanh5",
+    "app_group_name": "comps-fanh5",
+    "git_repo_url": "",
+    "online_version": "2026.12.1",
+    "build_version": "2026.12.1",
+    "platform": "unpkg",
+    "create_at": "2026-12-01T00:38:22.301Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "comps-fanh5",
+    "sub_app_version": "comps-fanh5@2026.12.1",
+    "version_tag": "2026.12.1",
+    "src_map": {
+      "webDirPath": "/@melt-js/comps-fanh5@2026.12.1/hel_dist",
+      "htmlIndexSrc": "/@melt-js/comps-fanh5@2026.12.1/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "/@melt-js/comps-fanh5@2026.12.1/hel_dist/assets/index-Da8Ga32l.js",
+        "/@melt-js/comps-fanh5@2026.12.1/hel_dist/assets/_virtual_comps-fanh5-uno-DgvAYKhh.js",
+        "/@melt-js/comps-fanh5@2026.12.1/hel_dist/assets/shared-runtime-RWKxtomL.js",
+        "/@melt-js/comps-fanh5@2026.12.1/hel_dist/assets/vendor-BnJiPvVu.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [
+        "https://unpkg.com/vue@3.5.45/dist/vue.global.prod.js"
+      ],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/vue@3.5.45/dist/vue.global.prod.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-fanh5@2026.12.1/hel_dist/assets/index-Da8Ga32l.js",
+            "type": "module",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/comps-fanh5@2026.12.1/hel_dist/assets/_virtual_comps-fanh5-uno-DgvAYKhh.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/comps-fanh5@2026.12.1/hel_dist/assets/shared-runtime-RWKxtomL.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/comps-fanh5@2026.12.1/hel_dist/assets/vendor-BnJiPvVu.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        }
+      ],
+      "bodyAssetList": [],
+      "otherSrcList": [
+        "/@melt-js/comps-fanh5@2026.12.1/hel_dist/index.html"
+      ],
+      "srvModSrcList": [],
+      "srvModSrcIndex": ""
+    },
+    "html_content": "<!doctype html>\n<!-- hel-standalone：给调试页样式做作用域，避免 hel_dist 把页面级样式注入宿主 -->\n<html lang=\"zh-CN\" class=\"hel-standalone\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>comps-fanh5</title>\n    <!--\n      vue 被 external 成 window.Vue，独立访问本页时由这里的 CDN 提供运行时；\n      data-helappend=\"0\"：宿主通过 hel 解析本页时跳过该脚本，\n      使用宿主自己在入口注入的那一份，避免双实例（双 vue）。\n    -->\n    <script data-helappend=\"0\" src=\"https://unpkg.com/vue@3.5.45/dist/vue.global.prod.js\"></script>\n    <script type=\"module\" crossorigin src=\"/@melt-js/comps-fanh5@2026.12.1/hel_dist/assets/index-Da8Ga32l.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/@melt-js/comps-fanh5@2026.12.1/hel_dist/assets/_virtual_comps-fanh5-uno-DgvAYKhh.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/@melt-js/comps-fanh5@2026.12.1/hel_dist/assets/shared-runtime-RWKxtomL.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/@melt-js/comps-fanh5@2026.12.1/hel_dist/assets/vendor-BnJiPvVu.js\">\n    </head>\n  <body>\n    <div id=\"app\"></div>\n  </body>\n</html>\n",
+    "create_at": "2026-12-01T00:38:22.301Z",
+    "desc": "this version meta is created by hel-dev-utils@5.4.3"
+  }
+}

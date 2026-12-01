@@ -1,0 +1,117 @@
+{
+  "app": {
+    "name": "comps-react-antd",
+    "app_group_name": "comps-react-antd",
+    "git_repo_url": "",
+    "online_version": "2026.12.1",
+    "build_version": "2026.12.1"
+  },
+  "version": {
+    "plugin_ver": "4.3.20",
+    "extract_mode": "build",
+    "sub_app_name": "comps-react-antd",
+    "sub_app_version": "2026.12.1",
+    "src_map": {
+      "webDirPath": "/@melt-js/comps-react-antd@2026.12.1/hel_dist",
+      "htmlIndexSrc": "/@melt-js/comps-react-antd@2026.12.1/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/runtime.cfb3a6eb.js",
+        "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/vendor.d31aa355.js",
+        "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/main.cd49de2e.js",
+        "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/739.dca283f1.chunk.js",
+        "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/891.4d95f6d0.chunk.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [
+        "https://unpkg.com/react@18.3.1/umd/react.production.min.js",
+        "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js",
+        "https://unpkg.com/dayjs@1.11.23/dayjs.min.js",
+        "https://unpkg.com/antd@6.7.0/dist/antd.min.js"
+      ],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "link",
+          "append": false,
+          "attrs": {
+            "href": "/@melt-js/comps-react-antd@2026.12.1/hel_dist/favicon.ico",
+            "rel": "icon"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/comps-react-antd@2026.12.1/hel_dist/manifest.json",
+            "rel": "manifest"
+          }
+        },
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/react@18.3.1/umd/react.production.min.js"
+          }
+        },
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"
+          }
+        },
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/dayjs@1.11.23/dayjs.min.js"
+          }
+        },
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/antd@6.7.0/dist/antd.min.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/runtime.cfb3a6eb.js",
+            "defer": "defer"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/vendor.d31aa355.js",
+            "defer": "defer"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/main.cd49de2e.js",
+            "defer": "defer"
+          }
+        }
+      ],
+      "bodyAssetList": [],
+      "otherSrcList": [
+        "/@melt-js/comps-react-antd@2026.12.1/hel_dist/asset-manifest.json",
+        "/@melt-js/comps-react-antd@2026.12.1/hel_dist/favicon.ico",
+        "/@melt-js/comps-react-antd@2026.12.1/hel_dist/index.html",
+        "/@melt-js/comps-react-antd@2026.12.1/hel_dist/manifest.json",
+        "/@melt-js/comps-react-antd@2026.12.1/hel_dist/robots.txt"
+      ]
+    },
+    "html_content": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/@melt-js/comps-react-antd@2026.12.1/hel_dist/favicon.ico\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"description\" content=\"Create Remote React Comp With hel-micro\"/><link rel=\"manifest\" href=\"/@melt-js/comps-react-antd@2026.12.1/hel_dist/manifest.json\"/><title>Remote React Comp</title><script data-helappend=\"0\" src=\"https://unpkg.com/react@18.3.1/umd/react.production.min.js\"></script><script data-helappend=\"0\" src=\"https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js\"></script><script data-helappend=\"0\" src=\"https://unpkg.com/dayjs@1.11.23/dayjs.min.js\"></script><script data-helappend=\"0\" src=\"https://unpkg.com/antd@6.7.0/dist/antd.min.js\"></script><script defer=\"defer\" src=\"/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/runtime.cfb3a6eb.js\"></script><script defer=\"defer\" src=\"/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/vendor.d31aa355.js\"></script><script defer=\"defer\" src=\"/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/main.cd49de2e.js\"></script></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
+  }
+}

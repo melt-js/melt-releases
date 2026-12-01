@@ -1,0 +1,114 @@
+{
+  "app": {
+    "name": "libs-vue2-leva",
+    "app_group_name": "libs-vue2-leva",
+    "git_repo_url": "",
+    "online_version": "2026.12.1",
+    "build_version": "2026.12.1"
+  },
+  "version": {
+    "plugin_ver": "4.3.20",
+    "extract_mode": "build",
+    "sub_app_name": "libs-vue2-leva",
+    "sub_app_version": "2026.12.1",
+    "src_map": {
+      "webDirPath": "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist",
+      "htmlIndexSrc": "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/runtime.0dd3f31f.js",
+        "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/vendor.759d04c9.js",
+        "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/app.852f69f6.js",
+        "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/chunk-1b41318c.ac39d4cd.js",
+        "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/chunk-879b239e.1aad17e0.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [
+        "https://unpkg.com/vue@2.7.16/dist/vue.min.js"
+      ],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/vue@2.7.16/dist/vue.min.js"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/chunk-1b41318c.ac39d4cd.js",
+            "rel": "prefetch"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/chunk-879b239e.1aad17e0.js",
+            "rel": "prefetch"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/app.852f69f6.js",
+            "rel": "preload",
+            "as": "script"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/runtime.0dd3f31f.js",
+            "rel": "preload",
+            "as": "script"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/vendor.759d04c9.js",
+            "rel": "preload",
+            "as": "script"
+          }
+        }
+      ],
+      "bodyAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/runtime.0dd3f31f.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/vendor.759d04c9.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/app.852f69f6.js"
+          }
+        }
+      ],
+      "otherSrcList": [
+        "/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/index.html"
+      ]
+    },
+    "html_content": "<!DOCTYPE html><html lang=\"\"><head><meta charset=\"utf-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>libs-vue2-playground</title><script src=\"https://unpkg.com/vue@2.7.16/dist/vue.min.js\"></script><link href=\"/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/chunk-1b41318c.ac39d4cd.js\" rel=\"prefetch\"><link href=\"/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/chunk-879b239e.1aad17e0.js\" rel=\"prefetch\"><link href=\"/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/app.852f69f6.js\" rel=\"preload\" as=\"script\"><link href=\"/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/runtime.0dd3f31f.js\" rel=\"preload\" as=\"script\"><link href=\"/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/vendor.759d04c9.js\" rel=\"preload\" as=\"script\"></head><body><noscript><strong>We're sorry but @melt-js/libs-vue2-leva doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id=\"app\"></div><script src=\"/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/runtime.0dd3f31f.js\"></script><script src=\"/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/vendor.759d04c9.js\"></script><script src=\"/@melt-js/libs-vue2-leva@2026.12.1/hel_dist/js/app.852f69f6.js\"></script></body></html>"
+  }
+}

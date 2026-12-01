@@ -1,0 +1,107 @@
+{
+  "app": {
+    "name": "comps-react-tdesign",
+    "app_group_name": "comps-react-tdesign",
+    "git_repo_url": "",
+    "online_version": "2026.12.1",
+    "build_version": "2026.12.1"
+  },
+  "version": {
+    "plugin_ver": "4.3.20",
+    "extract_mode": "build",
+    "sub_app_name": "comps-react-tdesign",
+    "sub_app_version": "2026.12.1",
+    "src_map": {
+      "webDirPath": "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist",
+      "htmlIndexSrc": "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/hel_userChunk_1.js",
+        "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/static/js/runtime.a827fb95.js",
+        "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/static/js/vendor.1fb799b2.chunk.js",
+        "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/static/js/main.dada0c90.chunk.js",
+        "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/static/js/3.7af8ec00.chunk.js",
+        "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/static/js/4.2ee507d0.chunk.js"
+      ],
+      "staticCssSrcList": [
+        "https://unpkg.com/tdesign-react@1.18.6/dist/tdesign.min.css"
+      ],
+      "staticJsSrcList": [
+        "https://unpkg.com/react@18.3.1/umd/react.production.min.js",
+        "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js",
+        "https://unpkg.com/tdesign-react@1.18.6/dist/tdesign.min.js"
+      ],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/react@18.3.1/umd/react.production.min.js"
+          }
+        },
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"
+          }
+        },
+        {
+          "tag": "staticLink",
+          "append": false,
+          "attrs": {
+            "href": "https://unpkg.com/tdesign-react@1.18.6/dist/tdesign.min.css",
+            "rel": "stylesheet"
+          }
+        },
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/tdesign-react@1.18.6/dist/tdesign.min.js"
+          }
+        }
+      ],
+      "bodyAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/hel_userChunk_1.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/static/js/runtime.a827fb95.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/static/js/vendor.1fb799b2.chunk.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/static/js/main.dada0c90.chunk.js"
+          }
+        }
+      ],
+      "otherSrcList": [
+        "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/asset-manifest.json",
+        "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/index.html",
+        "/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/robots.txt"
+      ]
+    },
+    "html_content": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\"/><title>comps-react-tdesign</title><script data-helappend=\"0\" src=\"https://unpkg.com/react@18.3.1/umd/react.production.min.js\"></script><script data-helappend=\"0\" src=\"https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js\"></script><meta name=\"description\" content=\"comps-react-tdesign powered by hel-micro\"/><link data-helappend=\"0\" rel=\"stylesheet\" href=\"https://unpkg.com/tdesign-react@1.18.6/dist/tdesign.min.css\"/><script data-helappend=\"0\" src=\"https://unpkg.com/tdesign-react@1.18.6/dist/tdesign.min.js\"></script></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div><script>console.log(\"test inline js\")</script><script src=\"/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/static/js/runtime.a827fb95.js\"></script><script src=\"/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/static/js/vendor.1fb799b2.chunk.js\"></script><script src=\"/@melt-js/comps-react-tdesign@2026.12.1/hel_dist/static/js/main.dada0c90.chunk.js\"></script></body></html>"
+  }
+}

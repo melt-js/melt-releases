@@ -1,0 +1,122 @@
+{
+  "app": {
+    "name": "comps-vue2-antd",
+    "app_group_name": "comps-vue2-antd",
+    "git_repo_url": "",
+    "online_version": "2026.12.1",
+    "build_version": "2026.12.1"
+  },
+  "version": {
+    "plugin_ver": "4.3.20",
+    "extract_mode": "build",
+    "sub_app_name": "comps-vue2-antd",
+    "sub_app_version": "2026.12.1",
+    "src_map": {
+      "webDirPath": "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist",
+      "htmlIndexSrc": "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/runtime.c58e7a68.js",
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/vendor.003f13ca.js",
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/app.a13ce751.js",
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/chunk-cdfb6018.46309291.js",
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/chunk-dc04a66c.f5da5381.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [
+        "https://unpkg.com/vue@2.7.16/dist/vue.min.js"
+      ],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/vue@2.7.16/dist/vue.min.js"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/chunk-cdfb6018.46309291.js",
+            "rel": "prefetch"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/chunk-dc04a66c.f5da5381.js",
+            "rel": "prefetch"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/app.a13ce751.js",
+            "rel": "preload",
+            "as": "script"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/runtime.c58e7a68.js",
+            "rel": "preload",
+            "as": "script"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/vendor.003f13ca.js",
+            "rel": "preload",
+            "as": "script"
+          }
+        }
+      ],
+      "bodyAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/runtime.c58e7a68.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/vendor.003f13ca.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/app.a13ce751.js"
+          }
+        }
+      ],
+      "otherSrcList": [
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/favicon.ico",
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/fonts/iconfont.7755d09c.woff2",
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/fonts/iconfont.b33ea423.woff",
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/img/actions-star--filled.32d83b4b.svg",
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/img/all_nav.5695634f.svg",
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/img/arrow_white.0659402c.svg",
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/img/empty.56c6d75d.png",
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/img/logo.82b9c7a5.png",
+        "/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/index.html"
+      ]
+    },
+    "html_content": "<!DOCTYPE html><html lang=\"\"><head><meta charset=\"utf-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>tpl-remote-vue-comp</title><script src=\"https://unpkg.com/vue@2.7.16/dist/vue.min.js\"></script><link href=\"/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/chunk-cdfb6018.46309291.js\" rel=\"prefetch\"><link href=\"/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/chunk-dc04a66c.f5da5381.js\" rel=\"prefetch\"><link href=\"/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/app.a13ce751.js\" rel=\"preload\" as=\"script\"><link href=\"/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/runtime.c58e7a68.js\" rel=\"preload\" as=\"script\"><link href=\"/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/vendor.003f13ca.js\" rel=\"preload\" as=\"script\"></head><body><noscript><strong>We're sorry but @melt-js/comps-vue2-antd doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id=\"app\"></div><script src=\"/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/runtime.c58e7a68.js\"></script><script src=\"/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/vendor.003f13ca.js\"></script><script src=\"/@melt-js/comps-vue2-antd@2026.12.1/hel_dist/js/app.a13ce751.js\"></script></body></html>"
+  }
+}

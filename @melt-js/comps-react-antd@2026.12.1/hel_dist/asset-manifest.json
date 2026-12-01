@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.js": "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/main.cd49de2e.js",
+    "runtime.js": "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/runtime.cfb3a6eb.js",
+    "static/js/739.dca283f1.chunk.js": "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/739.dca283f1.chunk.js",
+    "static/js/891.4d95f6d0.chunk.js": "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/891.4d95f6d0.chunk.js",
+    "vendor.js": "/@melt-js/comps-react-antd@2026.12.1/hel_dist/static/js/vendor.d31aa355.js",
+    "index.html": "/@melt-js/comps-react-antd@2026.12.1/hel_dist/index.html"
+  },
+  "entrypoints": [
+    "static/js/runtime.cfb3a6eb.js",
+    "static/js/vendor.d31aa355.js",
+    "static/js/main.cd49de2e.js"
+  ]
+}

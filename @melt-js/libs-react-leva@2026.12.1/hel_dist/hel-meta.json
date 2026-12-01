@@ -1,0 +1,99 @@
+{
+  "app": {
+    "name": "libs-react-leva",
+    "app_group_name": "libs-react-leva",
+    "git_repo_url": "",
+    "online_version": "2026.12.1",
+    "build_version": "2026.12.1",
+    "platform": "unpkg",
+    "create_at": "2026-12-01T00:54:58.207Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "libs-react-leva",
+    "sub_app_version": "libs-react-leva@2026.12.1",
+    "version_tag": "2026.12.1",
+    "src_map": {
+      "webDirPath": "/@melt-js/libs-react-leva@2026.12.1/hel_dist",
+      "htmlIndexSrc": "/@melt-js/libs-react-leva@2026.12.1/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "/@melt-js/libs-react-leva@2026.12.1/hel_dist/assets/index-D60xLYlF.js",
+        "/@melt-js/libs-react-leva@2026.12.1/hel_dist/assets/preload-helper-BkNK2Nkz.js",
+        "/@melt-js/libs-react-leva@2026.12.1/hel_dist/assets/shared-runtime-Cs3x3IGT.js",
+        "/@melt-js/libs-react-leva@2026.12.1/hel_dist/assets/vendor-OcONOW9g.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [
+        "https://unpkg.com/react@18.3.1/umd/react.production.min.js",
+        "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"
+      ],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/react@18.3.1/umd/react.production.min.js"
+          }
+        },
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/libs-react-leva@2026.12.1/hel_dist/assets/index-D60xLYlF.js",
+            "type": "module",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/libs-react-leva@2026.12.1/hel_dist/assets/preload-helper-BkNK2Nkz.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/libs-react-leva@2026.12.1/hel_dist/assets/shared-runtime-Cs3x3IGT.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/libs-react-leva@2026.12.1/hel_dist/assets/vendor-OcONOW9g.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        }
+      ],
+      "bodyAssetList": [],
+      "otherSrcList": [
+        "/@melt-js/libs-react-leva@2026.12.1/hel_dist/index.html"
+      ],
+      "srvModSrcList": [],
+      "srvModSrcIndex": ""
+    },
+    "html_content": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>libs-react-leva</title>\n    <!--\n      react / react-dom 被 external 成全局，独立访问本页时由这里提供运行时。\n      data-helappend=\"0\"：宿主通过 hel 解析本页时跳过该脚本，改用宿主注入的那一份 react。\n    -->\n    <script\n      data-helappend=\"0\"\n      src=\"https://unpkg.com/react@18.3.1/umd/react.production.min.js\"\n    ></script>\n    <script\n      data-helappend=\"0\"\n      src=\"https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js\"\n    ></script>\n    <script type=\"module\" crossorigin src=\"/@melt-js/libs-react-leva@2026.12.1/hel_dist/assets/index-D60xLYlF.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/@melt-js/libs-react-leva@2026.12.1/hel_dist/assets/preload-helper-BkNK2Nkz.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/@melt-js/libs-react-leva@2026.12.1/hel_dist/assets/shared-runtime-Cs3x3IGT.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/@melt-js/libs-react-leva@2026.12.1/hel_dist/assets/vendor-OcONOW9g.js\">\n    </head>\n  <body>\n    <div id=\"container\"></div>\n  </body>\n</html>\n",
+    "create_at": "2026-12-01T00:54:58.207Z",
+    "desc": "this version meta is created by hel-dev-utils@5.4.3"
+  }
+}

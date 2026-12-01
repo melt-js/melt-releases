@@ -1,0 +1,91 @@
+{
+  "app": {
+    "name": "comps-vue3-3d-ui",
+    "app_group_name": "comps-vue3-3d-ui",
+    "git_repo_url": "",
+    "online_version": "2026.12.1",
+    "build_version": "2026.12.1",
+    "platform": "unpkg",
+    "create_at": "2026-12-01T01:34:41.967Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "comps-vue3-3d-ui",
+    "sub_app_version": "comps-vue3-3d-ui@2026.12.1",
+    "version_tag": "2026.12.1",
+    "src_map": {
+      "webDirPath": "/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist",
+      "htmlIndexSrc": "/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/assets/index-Ch-YSDO_.js",
+        "/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/assets/preload-helper-jaFaB768.js",
+        "/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/assets/shared-runtime-D5yuoLjn.js",
+        "/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/assets/vendor-Dgk8SOGf.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [
+        "https://unpkg.com/vue@3.5.45/dist/vue.global.js"
+      ],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/vue@3.5.45/dist/vue.global.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/assets/index-Ch-YSDO_.js",
+            "type": "module",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/assets/preload-helper-jaFaB768.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/assets/vendor-Dgk8SOGf.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/assets/shared-runtime-D5yuoLjn.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        }
+      ],
+      "bodyAssetList": [],
+      "otherSrcList": [
+        "/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/index.html"
+      ],
+      "srvModSrcList": [],
+      "srvModSrcIndex": ""
+    },
+    "html_content": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>comps-vue3-3d-ui · 三维 UI 组件</title>\n    <script data-helappend=\"0\" src=\"https://unpkg.com/vue@3.5.45/dist/vue.global.js\"></script>\n    <script type=\"module\" crossorigin src=\"/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/assets/index-Ch-YSDO_.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/assets/preload-helper-jaFaB768.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/assets/vendor-Dgk8SOGf.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/@melt-js/comps-vue3-3d-ui@2026.12.1/hel_dist/assets/shared-runtime-D5yuoLjn.js\">\n    </head>\n  <body>\n    <div id=\"comps-vue3-3d-ui-demo\"></div>\n  </body>\n</html>\n",
+    "create_at": "2026-12-01T01:34:41.967Z",
+    "desc": "this version meta is created by hel-dev-utils@5.4.3"
+  }
+}

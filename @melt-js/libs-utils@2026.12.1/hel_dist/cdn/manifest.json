@@ -1,0 +1,34 @@
+{
+  "name": "@melt-js/libs-utils",
+  "version": "2026.12.1",
+  "entries": {
+    "@melt-js/libs-utils": {
+      "specifier": "@melt-js/libs-utils",
+      "esm": "hel_dist/cdn/index.esm.mjs",
+      "umd": "hel_dist/cdn/index.umd.cjs",
+      "exports": [
+        "default",
+        "lib",
+        "myMod",
+        "num",
+        "regs"
+      ]
+    }
+  },
+  "resources": [
+    {
+      "specifier": "@melt-js/libs-core",
+      "esm": "/@melt-js/libs-core@2026.12.1/dist/browser.mjs",
+      "umd": "/@melt-js/libs-core@2026.12.1/dist/cdn/index.umd.cjs",
+      "vendor": "/@melt-js/libs-core@2026.12.1/dist/cdn/vendor.umd.cjs"
+    }
+  ],
+  "imports": {
+    "@melt-js/libs-core": "/@melt-js/libs-core@2026.12.1/dist/browser.mjs",
+    "@melt-js/libs-core/browser": "/@melt-js/libs-core@2026.12.1/dist/browser.mjs",
+    "@melt-js/libs-core/demo": "/@melt-js/libs-core@2026.12.1/dist/demo/browser.mjs",
+    "@melt-js/libs-core/demo/browser": "/@melt-js/libs-core@2026.12.1/dist/demo/browser.mjs",
+    "fflate": "https://esm.sh/fflate@0.8.3?external=vue,react,react-dom,react-is"
+  },
+  "styles": []
+}

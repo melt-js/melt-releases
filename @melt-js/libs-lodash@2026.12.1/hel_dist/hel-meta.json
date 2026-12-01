@@ -1,0 +1,72 @@
+{
+  "app": {
+    "name": "libs-lodash",
+    "app_group_name": "libs-lodash",
+    "git_repo_url": "",
+    "online_version": "2026.12.1",
+    "build_version": "2026.12.1",
+    "platform": "unpkg",
+    "create_at": "2026-12-01T03:01:43.337Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "libs-lodash",
+    "sub_app_version": "libs-lodash@2026.12.1",
+    "version_tag": "2026.12.1",
+    "src_map": {
+      "webDirPath": "/@melt-js/libs-lodash@2026.12.1/hel_dist",
+      "htmlIndexSrc": "/@melt-js/libs-lodash@2026.12.1/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "/@melt-js/libs-lodash@2026.12.1/hel_dist/assets/index-CwoWcERy.js",
+        "/@melt-js/libs-lodash@2026.12.1/hel_dist/assets/preload-helper-B0dWRjKp.js",
+        "/@melt-js/libs-lodash@2026.12.1/hel_dist/assets/vendor-B-hfKpnX.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/libs-lodash@2026.12.1/hel_dist/assets/index-CwoWcERy.js",
+            "type": "module",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/libs-lodash@2026.12.1/hel_dist/assets/preload-helper-B0dWRjKp.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "/@melt-js/libs-lodash@2026.12.1/hel_dist/assets/vendor-B-hfKpnX.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        }
+      ],
+      "bodyAssetList": [],
+      "otherSrcList": [
+        "/@melt-js/libs-lodash@2026.12.1/hel_dist/index.html"
+      ],
+      "srvModSrcList": [],
+      "srvModSrcIndex": ""
+    },
+    "html_content": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>libs-lodash</title>\n    <meta name=\"description\" content=\"hel 远程 lodash 库 libs-lodash\" />\n    <script type=\"module\" crossorigin src=\"/@melt-js/libs-lodash@2026.12.1/hel_dist/assets/index-CwoWcERy.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/@melt-js/libs-lodash@2026.12.1/hel_dist/assets/preload-helper-B0dWRjKp.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/@melt-js/libs-lodash@2026.12.1/hel_dist/assets/vendor-B-hfKpnX.js\">\n  </head>\n  <body>\n    <div id=\"container\"></div>\n  </body>\n</html>\n",
+    "create_at": "2026-12-01T03:01:43.337Z",
+    "desc": "this version meta is created by hel-dev-utils@5.4.3"
+  }
+}

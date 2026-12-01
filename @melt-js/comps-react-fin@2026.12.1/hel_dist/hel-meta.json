@@ -1,0 +1,94 @@
+{
+  "app": {
+    "name": "comps-react-fin",
+    "app_group_name": "comps-react-fin",
+    "git_repo_url": "",
+    "online_version": "2026.12.1",
+    "build_version": "2026.12.1"
+  },
+  "version": {
+    "plugin_ver": "4.3.20",
+    "extract_mode": "build",
+    "sub_app_name": "comps-react-fin",
+    "sub_app_version": "2026.12.1",
+    "src_map": {
+      "webDirPath": "/@melt-js/comps-react-fin@2026.12.1/hel_dist",
+      "htmlIndexSrc": "/@melt-js/comps-react-fin@2026.12.1/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "/@melt-js/comps-react-fin@2026.12.1/hel_dist/static/js/runtime.72d8bb04.js",
+        "/@melt-js/comps-react-fin@2026.12.1/hel_dist/static/js/vendor.d63fb4f9.js",
+        "/@melt-js/comps-react-fin@2026.12.1/hel_dist/static/js/main.6965076a.js",
+        "/@melt-js/comps-react-fin@2026.12.1/hel_dist/static/js/739.4659ef84.chunk.js",
+        "/@melt-js/comps-react-fin@2026.12.1/hel_dist/static/js/891.8470eb13.chunk.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [
+        "https://unpkg.com/react@18.3.1/umd/react.production.min.js",
+        "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"
+      ],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "link",
+          "append": false,
+          "attrs": {
+            "href": "/@melt-js/comps-react-fin@2026.12.1/hel_dist/favicon.ico",
+            "rel": "icon"
+          }
+        },
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/react@18.3.1/umd/react.production.min.js"
+          }
+        },
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-react-fin@2026.12.1/hel_dist/static/js/runtime.72d8bb04.js",
+            "defer": "defer"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-react-fin@2026.12.1/hel_dist/static/js/vendor.d63fb4f9.js",
+            "defer": "defer"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "/@melt-js/comps-react-fin@2026.12.1/hel_dist/static/js/main.6965076a.js",
+            "defer": "defer"
+          }
+        }
+      ],
+      "bodyAssetList": [],
+      "otherSrcList": [
+        "/@melt-js/comps-react-fin@2026.12.1/hel_dist/asset-manifest.json",
+        "/@melt-js/comps-react-fin@2026.12.1/hel_dist/favicon.ico",
+        "/@melt-js/comps-react-fin@2026.12.1/hel_dist/index.html",
+        "/@melt-js/comps-react-fin@2026.12.1/hel_dist/manifest.json",
+        "/@melt-js/comps-react-fin@2026.12.1/hel_dist/robots.txt",
+        "/@melt-js/comps-react-fin@2026.12.1/hel_dist/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg"
+      ]
+    },
+    "html_content": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/@melt-js/comps-react-fin@2026.12.1/hel_dist/favicon.ico\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"description\" content=\"Create Remote React Comp With hel-micro\"/><title>Remote React Comp</title><script src=\"https://unpkg.com/react@18.3.1/umd/react.production.min.js\"></script><script src=\"https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js\"></script><script defer=\"defer\" src=\"/@melt-js/comps-react-fin@2026.12.1/hel_dist/static/js/runtime.72d8bb04.js\"></script><script defer=\"defer\" src=\"/@melt-js/comps-react-fin@2026.12.1/hel_dist/static/js/vendor.d63fb4f9.js\"></script><script defer=\"defer\" src=\"/@melt-js/comps-react-fin@2026.12.1/hel_dist/static/js/main.6965076a.js\"></script></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
+  }
+}

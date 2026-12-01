@@ -5,8 +5,8 @@
   "packages": [
     {
       "name": "@melt-js/libs-core",
-      "version": "2026.11.28",
-      "folder": "libs-core@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-core@2026.12.1",
       "outputs": [
         "dist"
       ],
@@ -15,22 +15,22 @@
         "THIRD-PARTY-NOTICES.md": "65d20cc019448f8c638bad395c2cafa6037f4df3e1f536e99a31c923bb981704",
         "dist/browser.d.mts": "7cc316dbef1f6d9f16763e3c754c2f8f57bd5777e4715ea9ab0417bc7c3bfd5a",
         "dist/browser.mjs": "65c044a22f0117536a565bacd2fd4d90a7ddf35ea292a043ab344f4072f814cd",
-        "dist/cdn/browser.umd.cjs": "185dcc22814edb40d2d546092d6bd48cefd63d03c29f2108124995d57ab155f3",
-        "dist/cdn/demo-browser.umd.cjs": "013014930c3ca59db90e676aef1273b248f1d341432d3658399bd848c6dbb625",
-        "dist/cdn/demo.umd.cjs": "a0d3dd41a7021dd2333c9036f444695649547de1bd76ac7118c878dcbc4f5707",
-        "dist/cdn/example-esm.html": "68bf36754f642477c959c57d65f89a51c618c936596a30544b7bfd0696a52bdd",
+        "dist/cdn/browser.umd.cjs": "925f1ce9bfa3f5d8688aec2c486096c6d93ef66fdf6cdcfc61483a1ea16e0cfa",
+        "dist/cdn/demo-browser.umd.cjs": "252672fe5ce5ec58003b2f546562d1cb105c5c833c6c8b994e7d7496ee12a09b",
+        "dist/cdn/demo.umd.cjs": "8b8cfab925b3ebcf6603b92c598fbcfc77020653aa68b7a0b257a77cf6c6286c",
+        "dist/cdn/example-esm.html": "015e4dd02b8a940368a6ddff47e8d188a25bea630d88e88b3646860cc24fa1e6",
         "dist/cdn/example-umd.html": "22fb73380263c39f07af305dde33df9f6df8dea740d9c1bc911e667cd4f9cff2",
-        "dist/cdn/index.umd.cjs": "4112d15971afedf19500a15e70d87200cc5cdf7215f10e853121ae429086f287",
-        "dist/cdn/manifest.json": "468c61e2f92cf636b218382dab9863f6c3fece976bcc7df7a3d647893997e9d2",
-        "dist/cdn/vendor.umd.cjs": "c51a6011a8fae483b1914e3304d478a1576d77c8b642b402bde0341dc61af3ae",
+        "dist/cdn/index.umd.cjs": "68b7094de44c50e40779bcfabe44d05bb11d726b2e4177f3b765bb514fcca456",
+        "dist/cdn/manifest.json": "bf53e0406d759322489312ef782e63333eaf43210c5b0a98f4bd8a17ded5bdae",
+        "dist/cdn/vendor.umd.cjs": "4a6255025c4ce08e7d8bb78e3026d0b5533726de44f89d88848a09a67747c931",
         "dist/cdn.d.mts": "eac41571e295b15676f66fec2bda80bcd6212c754a6222d5a3b69bfb4289d8b1",
         "dist/cdn.mjs": "f3c38ec676ce26007b1ae0253fdad3dcfa16603014caa061cb7ca8b56dc55e16",
         "dist/demo/browser.d.mts": "40b8f6f2156953b63d15a6e66c3c1a4ec9759f30c7ca45ef3287e514a527c7ab",
-        "dist/demo/browser.mjs": "d6aaf1cd468e7ac4129dd9faaa280a06145c98c1044f5b5952f9d6d941684458",
+        "dist/demo/browser.mjs": "636d275ce3094b5cd34a15498afaed7fe5e991ed54bfc514291e696f5aaa556d",
         "dist/demo/clipboard.d.mts": "622254099275c0c8924552d126c582cd9e65c5b4ba09f924c47bb6985afe5cf7",
         "dist/demo/clipboard.mjs": "051c087ca8ac043fa03f9dc2af113b2a8594d17e6ec71a0dbc9602c8c0634c47",
         "dist/demo/codeplay.d.mts": "486a97d3b942e1bbb1dc01d04ab6bc0745c2277645ae2ac6470a0d321c06a1f1",
-        "dist/demo/codeplay.mjs": "86c67dabeb644a1e44804e12342f299e49289151303f59e4d6e32fc198dfb7f2",
+        "dist/demo/codeplay.mjs": "fbeb797f423fa1f287cd9938de097481437d827ac294fb221b757b77bc857f88",
         "dist/demo/docs.d.mts": "00e6f2729fd72542d7ed87aed66ad2dd9faa46e5acfaf4b5ca79449ec62a3a5b",
         "dist/demo/docs.mjs": "4fbc073f80ca12adb22abc8f08743b3998e15a4fdcc5d41c3e490305e63dfb1f",
         "dist/demo/download.d.mts": "070b144206c3ba7215b00be0768aefb5d2ab974d9648ad44331663bc6776b85b",
@@ -59,7 +59,7 @@
         "dist/index.d.ts": "3acc9d26e984173816f6770485345db3d8eb069436c0726f8662b3b04ee3b83d",
         "dist/loading.mjs": "9964068e90a1c0ef969dd86e5eda4eff76880056464e3c89354933ac8c3a408c",
         "dist/qa/demo.mjs": "98747c37dfda62609ee6de5ced7049e43216d296d1d5e2fad948339b71d16c26",
-        "dist/qa/new-window.mjs": "3ca1653a8b48ccd0c4b53ec7cd8ba866d579b4ca446eda582f7708a4d3e6fe90",
+        "dist/qa/new-window.mjs": "b8f080c159769ec092b4038a42e327545e0226faf80ebd8bf69f8f9b2c612f33",
         "dist/remote-address.cjs": "ac1dc420386b9e60906d5f4cfa57ba03586549b1ec769363ff53b1240da2d1a6",
         "dist/remote.d.mts": "7f0b0046e0fe0eec30fedbc89d4ecc257272320cd7bef58fd194aa555cada843",
         "dist/remote.mjs": "2542358a018ed062ae5624f1662b65ab7718e464f077bb8ff068f162ff5ba193",
@@ -69,51 +69,51 @@
     },
     {
       "name": "@melt-js/libs-shell-tabs-vue3",
-      "version": "2026.11.28",
-      "folder": "libs-shell-tabs-vue3@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-shell-tabs-vue3@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "a8269ca6fafcbe4bf3e583e96d49e1a469d11bcf35b0cc218b78b0c7c902e6b4",
-        "hel_dist/assets/index-hAOy8tDp.js": "b372159428f2601df21b2c07929f64b4cc7e9d7b80cfe4e037f24dc581d32b7d",
-        "hel_dist/assets/index-hAOy8tDp.js.gz": "062f08ea993be9cef84ae5b606ee2055ec942dc6590bea031e1edc8a43e47947",
+        "hel_dist/assets/index-hAOy8tDp.js": "9250a0a09679582b384e7b850f885763f3fbf14aef4f2795e15a6f052f918977",
+        "hel_dist/assets/index-hAOy8tDp.js.gz": "bccf5eaa94334fb829e7e3b77eb1806f71f07cf0859e77103e337eb73acd7b74",
         "hel_dist/entry.js": "e0639c23f7152f4d1e207a179cc8b7a58587bea85534cdddaea501104c402926",
-        "hel_dist/hel-meta.json": "17d99572592489f0a2066998d59d9af448c88d4556652737bbfb1b5ddfac6279",
-        "hel_dist/index.html": "10ed89470ae1bdea2ace5de9a93c74a856785e2d68d5b575cc4204af1242d853",
-        "hel_dist/vmp-boot.js": "8d552a548564e486aba4bddcb12870299060bfe87dedb659caffcd4707192c14",
-        "hel_dist/vmp-boot.js.gz": "c2d404b2d56b9a0fc171399f516ec0b9f90dbd276c4dda11ef7bf78c8fa289a4"
+        "hel_dist/hel-meta.json": "5980d773a854a946f8050d7ce441830276703dbb3a4e655db009708983284f40",
+        "hel_dist/index.html": "b949a016d0cf74c931a2e16c961e3403b7b671cfe0352ba6016da81b8aa93ec5",
+        "hel_dist/vmp-boot.js": "dfe63910ddb40ba97a76d8bfe8655120609e5d690b20f2915045beac6b82a461",
+        "hel_dist/vmp-boot.js.gz": "aebd5181a4c1b127d4abdf10445f513a4a72085d01832817f9e10305aa7218b7"
       }
     },
     {
       "name": "@melt-js/comps-art",
-      "version": "2026.11.28",
-      "folder": "comps-art@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-art@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "652e146956c3e6f6f8104c7ad72f02b2cf0c622476e75b7bc1643f1cce9d669d",
         "THIRD-PARTY-NOTICES.md": "d05f813ec8531e106c15fab4798277d895c437552d19bdbfa8c286333d113dc2",
-        "hel_dist/assets/index--PqQiTow.js": "6bf4d780739a9124e6fb977f9b983fee7e1a5af9904a2b6a53233031ad78331c",
-        "hel_dist/assets/preload-helper-DYB5MWC-.js": "6cc24667f8d56a7314c915c582c2b223c491fdb75f74c172d731a844dbd913b5",
+        "hel_dist/assets/index-CyaYhzDN.js": "dbe7678e3b08d992a12beef28964a62be25888f6d5e5231df033adfdea7bab90",
+        "hel_dist/assets/preload-helper-BfTVRYnB.js": "0c14b8767eac95c0472cbfc3592b359caf71e90b99765d6ec03ec5f5b392cc82",
         "hel_dist/assets/shared-runtime-Bw7tYAdG.js": "cda83f036956ca9b102d467a00b6728f9b3d87943890cd3118766bd4b72e37dc",
         "hel_dist/assets/vendor-C40WCe10.js": "d7e5367f34ba9aab820cd111a573253e5396cfa5db98311ebbb599bde1bc3d2c",
-        "hel_dist/cdn/example-esm.html": "6959654364d070b5342e7ddc3c13914a95f4f4cac53e3fa56a254ea8f6d6fbaa",
-        "hel_dist/cdn/example-umd.html": "59347fc0f1f4683c558b73fcc9512211f8bcca3c0df1240e62faa282d8273549",
+        "hel_dist/cdn/example-esm.html": "f66f5c1c2c8d6d9704ce11ecff7d755cc058cfff61841467eb58c15992c4a59b",
+        "hel_dist/cdn/example-umd.html": "7ec012ac5ad1e6caf8fafb605d339d4f73e50381960c1c413fa95d0ad90d3ded",
         "hel_dist/cdn/index.esm.mjs": "2c4374bac860fac307a350883b597176d777e673372248b7c0227f83e59f85af",
         "hel_dist/cdn/index.umd.cjs": "b9bef38d057b8cfab89883440add5cf37da3aa7f06d5ea8e261b9abf05d9ead6",
-        "hel_dist/cdn/manifest.json": "16da9ba8fc36cef9ee1df6fc5a771cc4570487273b3b5039a58ca7b89be37232",
+        "hel_dist/cdn/manifest.json": "d6addf4fa4f6589563a4e857f5de590a947ab69e47616082224f46dd17759d1a",
         "hel_dist/entry.js": "b9bef38d057b8cfab89883440add5cf37da3aa7f06d5ea8e261b9abf05d9ead6",
-        "hel_dist/hel-meta.json": "b050bff489d3440153367e81f97ef34b1f82fccf541192e09e7544549b33f195",
-        "hel_dist/index.html": "70cf93b86a6c073bce99e5a984a0c239bffce48fc8c3e2c517b268eaf5663077"
+        "hel_dist/hel-meta.json": "39ec49bd0080f68379b42cae53dfa32271471a531472275d5c5cabe7b887761b",
+        "hel_dist/index.html": "4affed2840e6220c04632fb44c82bfddf32ae05392744420e2c467b221399621"
       }
     },
     {
       "name": "@melt-js/libs-fan",
-      "version": "2026.11.28",
-      "folder": "libs-fan@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-fan@2026.12.1",
       "outputs": [
         "dist"
       ],
@@ -123,11 +123,11 @@
         "dist/browser.js": "c0eaa8f8c8f1de3422e37fd8a75508a390afbb543bdb602e566c90aa62450921",
         "dist/cdn/browser.umd.cjs": "742b1be12cc764b108978491fd234bf89a8ca72018b10e6bda01524f48101edb",
         "dist/cdn/composables.umd.cjs": "3f45b7cd6305c7855389ea7b7f53d9c77f127d97e93e892917a52d8bd6ec5014",
-        "dist/cdn/example-esm.html": "7b61d41b40681e2acfd4f7193e1665c89f429a386fe0e9210430a7e431963654",
+        "dist/cdn/example-esm.html": "a2db73e5ff7071b306c24e2f210051acf756158e7a12a143d4a0c1c089b015cf",
         "dist/cdn/example-umd.html": "18855a3e35907007bd8d699b3b563d390d779954c0bbacc5d39bad8e2c10e8dc",
         "dist/cdn/hotkeys.umd.cjs": "3abbfe588d66b1cd410dc92b73ea4e586368cb100dda4c99a6b01670aa4c25e9",
         "dist/cdn/index.umd.cjs": "404625c126f17f817981e419177239ba17b110b33d139d54aabd9c4a589df3ba",
-        "dist/cdn/manifest.json": "fd2e8b8d3e99217ca8d9c03d736de7d57bc33252b38fb29f9c229c0a13f43f00",
+        "dist/cdn/manifest.json": "e4275cf197140d73a3379bddab81dfb3a896565d8ec430862e77eaf8aa558cc8",
         "dist/cdn/settings.umd.cjs": "0e0dcd4ca6c1812aa266bd12e5f6bfa305739a85dc991ac3f2ea3f1ca6aeac95",
         "dist/cdn/themes.umd.cjs": "30e208f655a03f224bf01948a84c4782073cade0a0e0a2b54c69f3bde33370b2",
         "dist/cdn/types.umd.cjs": "016e7f96d1c99c4e2c001ba25cb47ee0298480813b01e768fd346563c1263a41",
@@ -163,222 +163,222 @@
     },
     {
       "name": "@melt-js/comps-fan",
-      "version": "2026.11.28",
-      "folder": "comps-fan@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-fan@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "f34849059923d849ef6914d008d2f17a0eae1b543a13e0ea556ce511d72374fb",
         "THIRD-PARTY-NOTICES.md": "38c8b6f59bb63d2c89a5f809bce49ecfd66146f2f5cc368895ed9f9b4db9e359",
-        "hel_dist/assets/_virtual_comps-fan-uno-C3B46OZf.js": "0656d77b1510367ee505ec4193c993c65ee96e2760df14a6e6167092d5b262c7",
-        "hel_dist/assets/index-BJVCoCkK.js": "681be8ccc0f69759fcd685bc7557a85caeeef0ad0815f1e1d58327579e8672e9",
+        "hel_dist/assets/_virtual_comps-fan-uno-D-t0DTjs.js": "426b0e9410e9432f476291a7953ee5cde267ebe494f32d41347bb2540482e019",
+        "hel_dist/assets/index-DaPqP8Bh.js": "f0cb530f9e516b3a8c2426c5d1ce511fd35a6a29f7b2a122ad8ccb600322d236",
         "hel_dist/assets/shared-runtime-hsFVeZ6W.js": "18e72aeed4bce18693db9873b3dfabf302ca4725273fc1714a6e2e71b3136579",
-        "hel_dist/assets/standalone-DZsC-kRw.js": "c3a08cef00fbdce14b347ab6f6ba479d012761d512b455d6fdf8c64b8f5fbe44",
+        "hel_dist/assets/standalone-BtSB-yG5.js": "ddc230a70abbcf60d4651a413a292d33eb4205d72a77a57f7a3bf46708cdd9ce",
         "hel_dist/assets/vendor-Bu9odYRA.js": "6520c9ddf1f791de3b00884abe6bbebfabe62f50e9da10d4c64e741fb575edbb",
-        "hel_dist/cdn/example-esm.html": "530301f69bee44b0a4a8919174175be8544766df9c102ef11bd3125663e76bf5",
-        "hel_dist/cdn/example-umd.html": "be521aafb8ba4000a96b72e684310ebddae12a9ff2e3fd90b9678fdde4054111",
+        "hel_dist/cdn/example-esm.html": "5124e574a8dc994c85aec0ba07d8d83f600805fcaca72d6dc3f78ef3f379427e",
+        "hel_dist/cdn/example-umd.html": "3a3c3eb182cece2e538e2bfb2c456ab80fe8e5ba7f0854075d3344d80b331d34",
         "hel_dist/cdn/index.esm.mjs": "8a8bcf985ff1b3b26bbe985b0415908dc59b369140ce70a5c52793e203c7c209",
         "hel_dist/cdn/index.umd.cjs": "e56ec291c6c48096f5352f4ff1cbaee68910faf97e197cfd329395a76f67c9ba",
-        "hel_dist/cdn/manifest.json": "cfccab6a0ca4b81c8d4397fe62062285a330b5a455f999d7f12db6fed935c4e7",
+        "hel_dist/cdn/manifest.json": "0525430a6c169622cc6cd12d625cb5b9c9533f02f231f7c692476be032673bbd",
         "hel_dist/entry.js": "e56ec291c6c48096f5352f4ff1cbaee68910faf97e197cfd329395a76f67c9ba",
-        "hel_dist/hel-meta.json": "f2b48c55d07cedf9521b6a6850f5aa7f74f334ca231c1356b9f853705f84a70b",
-        "hel_dist/index.html": "84673dc6ddd4cfa1d9db3b22cf041c91545db9ebe0501548764dc9159a5e3666"
+        "hel_dist/hel-meta.json": "fcb05abb1f2dca7e0529c980c8424eefa73b76d1bbe9afbe223313ea575326c9",
+        "hel_dist/index.html": "dc62ccbd0220b12009c2105913735edb2b8c7a2b7e6d93c62a093d0c30eb1985"
       }
     },
     {
       "name": "@melt-js/comps-fanh5",
-      "version": "2026.11.28",
-      "folder": "comps-fanh5@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-fanh5@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "9760a5da2e3ed617c8928fcb87fe1f9627de6e5d00f137b9aa274f711adab7d4",
         "THIRD-PARTY-NOTICES.md": "d504f4f2d588055a3438821b4f8cae3675eba38b6494a7e6977b935fa6bea9c8",
-        "hel_dist/assets/_virtual_comps-fanh5-uno-CrG7DtAl.js": "44309e1a6c468c57679b2636f6a6c47e0a6f8d5a9eb79a9bb14252801a4319ec",
-        "hel_dist/assets/index-BqCWUJcz.js": "466bd5af2602958db3e2e5f70785543c648ba05ea4983722da01b613839c77e7",
+        "hel_dist/assets/_virtual_comps-fanh5-uno-DgvAYKhh.js": "34d15dbef0f3c25f7a9b7f88d11a6b245faa9e9f0c6d3948b585b1aa3a036b33",
+        "hel_dist/assets/index-Da8Ga32l.js": "12bffcc01a88c6b5100745c5f77f71180474a51bef67f27c8feb1c1774e02f4e",
         "hel_dist/assets/shared-runtime-RWKxtomL.js": "4d08ef4d7b839ced092fe1dfcda6c8681ec0fd225fb404004e0cdbe74f18a203",
         "hel_dist/assets/vendor-BnJiPvVu.js": "195e721e80a8614682be6e93f35bc54323a9e6f0047d6ca4e850b53ef5b82c71",
-        "hel_dist/cdn/example-esm.html": "eac8e448f1379a95bea225a736146ec7cee4f7a01759b6962f53c47ec0d60c41",
-        "hel_dist/cdn/example-umd.html": "1d5c9b99b0fc8aed3be71759806b804946f6bc6abd348d95ff61ad0e7c29c008",
+        "hel_dist/cdn/example-esm.html": "e8c71896d9345f153a9110ecb2c6f83a09f5600d45db899647684d2d1617b98e",
+        "hel_dist/cdn/example-umd.html": "7c92a56ef29fabe0841f6c059ddcd3343ef6b25056909c7dabc3541b8a861db8",
         "hel_dist/cdn/index.esm.mjs": "933b58c41c0dfb680d7e6b2725d269a02a7668f6fb1289ad2fa1a3b146ef82e8",
         "hel_dist/cdn/index.umd.cjs": "cfddeaef44f47ec27ea673880ca25ca1c6078ad4a4bf31b970ac1ae4ca9fe272",
-        "hel_dist/cdn/manifest.json": "b97b9ec146bcaa7aaf8719342a6b27fa6cd98b117b153c55e77625eb05b4e1fd",
+        "hel_dist/cdn/manifest.json": "73c65d6640bbf7a8ac93f04d917464373211ce5c9b4bcfc37e1d38dc00616021",
         "hel_dist/entry.js": "cfddeaef44f47ec27ea673880ca25ca1c6078ad4a4bf31b970ac1ae4ca9fe272",
-        "hel_dist/hel-meta.json": "bafbf746ac382371c50c271f00af64511659b5b53b56ff2dc66cda0615a33829",
-        "hel_dist/index.html": "3e01a0816471046c409da3689d3f67d210a6475db24e27b1f787d5c9a9d27d9e"
+        "hel_dist/hel-meta.json": "e7cf9657e7583cdaf5e420a3e1615f2228971654babea1c8fb4de7036e17c7a8",
+        "hel_dist/index.html": "8eb2b7e33cf1463f666a0922ec754740388c22903ac5f939f911f58e6018b576"
       }
     },
     {
       "name": "@melt-js/comps-pure",
-      "version": "2026.11.28",
-      "folder": "comps-pure@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-pure@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "c19c2b1c3e31609e05f85b70f57a1a60e9c3c8299db0d049bee5e816a5fb24ca",
         "THIRD-PARTY-NOTICES.md": "2fb508d56feff31d0aff8927981edfb3400f1ea56e69493b9ce1409cfdf62b0b",
-        "hel_dist/assets/__uno-DlYrnv5N.js": "8a53f126232217595a1c0ad79f2159bc2db15f899e7b2b2b929204ada1305835",
+        "hel_dist/assets/__uno-DlF2K1D1.js": "dac42203bbdf63481dc0863d78b34cce9ba6fd4f1285f88f4d45778840b5e06d",
         "hel_dist/assets/__vite-browser-external-D7Ct-6yo.js": "18c7eb5102634686ac6062381a09b4ddb18933678e599ba74a2e33d690f97134",
         "hel_dist/assets/iconfont-Dy7kOYXq.svg": "69a6ca065da4ab007bdcc7301c960d04a4331f1d3588bb5fc46a7fa280b5df9d",
-        "hel_dist/assets/index-oF_Bzu8B.js": "d512d0611f354560001df83396e640880f51108b93156fd5eef397907c0be1f9",
+        "hel_dist/assets/index-DRdwGO0o.js": "eaefe8bcdf81fcc8720cb178e6826b536725d7135ee0f1881f9cb277d4641ae7",
         "hel_dist/assets/shared-runtime-mbUSy3wh.js": "1ef90ce97cb078a2ca31b80a6682464e4199a4fe47dd886fbab9df30cea215bb",
         "hel_dist/assets/vendor-m57lq1yK.js": "1f0e53f7e88a70a4ce42f41bf821dfb8559db8a8efcfae402e2b6039050bf92e",
-        "hel_dist/cdn/example-esm.html": "995b26f15feb0d0dc89b59179e60de150fa5ba7ac63be1e3e0127ffffbff0c8a",
-        "hel_dist/cdn/example-umd.html": "9c4874accac5f1aa5bf443cccf12a3e5057cc592352dc13367e905e35cd5bb85",
+        "hel_dist/cdn/example-esm.html": "affcfaa1e5c395a64d6b54774114b6d59564ccb00885a12eac547c36783eff41",
+        "hel_dist/cdn/example-umd.html": "e08ed652b2b8b9b0f143fca34c0be80f7e36d7cdf5ff80e2f13cef5ad250f35c",
         "hel_dist/cdn/index.esm.mjs": "6d6674523fadfae748138a9a7188605d604233d5bd531397c1607f884e803e6d",
         "hel_dist/cdn/index.umd.cjs": "77a0cea8bdfd1224de44efe240e0c042804e26a8c3eb0fe75361012a56285d80",
-        "hel_dist/cdn/manifest.json": "fbbaecd17d0274b5426cc0eb72777cdc268b89a46b6324c20894bee4fcda2fa2",
+        "hel_dist/cdn/manifest.json": "d76e99d27dafe5bcf70586a82d3558353c26d832284ffd6601676d0320fe4bed",
         "hel_dist/entry.js": "77a0cea8bdfd1224de44efe240e0c042804e26a8c3eb0fe75361012a56285d80",
-        "hel_dist/hel-meta.json": "d8e2e57b12bc9ce50881ea0f732d3284a187f296301b80d352612b5bd8fe7a00",
-        "hel_dist/index.html": "dd36fb4ffd358cffdd4e71076c6da637809c8c99dcba6b5dd981f386676199c2",
+        "hel_dist/hel-meta.json": "8ac7dd4564ffd5686b6de8f810e1a08b135384fe92dd4405ef1dabc9d889512c",
+        "hel_dist/index.html": "7aa5355b25d603bcbc58a322d58d512fbc09952ee4a02cbdf75083e8ee1b1c9a",
         "hel_dist/static/bg.png": "7b14eacd21b9b6502a2e1f1117a535532d54cfc16cb36852b24c58a897af5553",
         "hel_dist/static/user.jpg": "04e1f268cea1a244d99d4b9bece3d59b83bcf6378ea62a9732a1d9f3d5738f5e"
       }
     },
     {
       "name": "@melt-js/comps-react-antd",
-      "version": "2026.11.28",
-      "folder": "comps-react-antd@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-react-antd@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "33a3b7bccac0fb5c21a67994cd65513aa63cbc2c365dee8d09f8c6d23786edb7",
-        "hel_dist/asset-manifest.json": "e8df0adba81625f7cf32e7930077afd81da92157ad0808d72d9ed51be3ba450f",
-        "hel_dist/cdn/example-esm.html": "907917fd55dc8322345b53f7357891f6af5ce5ab0046eb95f88c8fce3ebfcfd5",
-        "hel_dist/cdn/example-umd.html": "17ca5a299f97f6149637675aff0d1b7ec0e83ddd0264f0c13e2cef41e282f3b5",
+        "hel_dist/asset-manifest.json": "9d02a7d8674d8efe888b4806693e7b19f7b2174efee54e4111ef4e3a8f8032cd",
+        "hel_dist/cdn/example-esm.html": "4555cb048b5c5b1829ef51afa36d9d938992a7aedb680892920c9a6a477f1562",
+        "hel_dist/cdn/example-umd.html": "980d5d72f4243dd8d11da3bfec1e2a28ae4c42d9763952b2628986e03a968c6d",
         "hel_dist/cdn/index.esm.mjs": "e2a20b7f72216eb5365814a2ee40276e393a506e4c116fe43f3c4340d782d540",
         "hel_dist/cdn/index.umd.cjs": "bcfbea2df7ed2e108eb77bf0d2d7ccf5e65757e516b15a9212ff4993b793f2aa",
-        "hel_dist/cdn/manifest.json": "0171be7daa872bcdbaab754db65235ed42fcc5d17b029048473477f490d213c1",
+        "hel_dist/cdn/manifest.json": "073accd91b1207b900fbea3d4ef9db0599b359cb2828eca93807fa0a8547f951",
         "hel_dist/entry.js": "bcfbea2df7ed2e108eb77bf0d2d7ccf5e65757e516b15a9212ff4993b793f2aa",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "28103cc0869520071cd0c7bbf48514dd3efad8336c106747591205e9bed5c4b9",
-        "hel_dist/index.html": "0bf1fb6ef3bb48d989ec653a10d39c62f5e1f9419b4f15fee419296776d4ebd0",
+        "hel_dist/hel-meta.json": "f628e328b187f98adeaafda125e7e20c6e625c235fd4893fbc44bd2c3d31739f",
+        "hel_dist/index.html": "2dbe0f34b686396bd6007f8dcb7f4885f08200c7fa97d25f794566cfa0edf1ca",
         "hel_dist/manifest.json": "1aea1a1543646dd435b93c8b8fe43ec6ae3397fbaa51291b3dd1a58553a28483",
         "hel_dist/robots.txt": "90d24bc3bf698ac1e173739502298ccca72adf1f564fab05f484b8c48d1cadd2",
-        "hel_dist/static/js/739.41d119e3.chunk.js": "d81170d6980a073699a7bb4b9e96dd804a79a6e82473fb02389843804316fc28",
-        "hel_dist/static/js/891.2dd2f4ef.chunk.js": "6c2a6414a23b3ce58a0fd40ebeecc3fd5154807f65e59765e684aee61ed8223b",
-        "hel_dist/static/js/main.302187a3.js": "a24ec1895abb3839a95e9085d311171c44de89d74a6cb72c0e91d5b262a765c8",
-        "hel_dist/static/js/runtime.9b141929.js": "972230ab92f1d3758f58e07e023600c9d1c31ea5d91f7ddfc5f057ced55b9207",
-        "hel_dist/static/js/vendor.00e0cbb6.js": "8b2bb7247f97b806e5eedc9b5ffd1a7428cb7e42634fa13e3b0c63ad7e29f4ac"
+        "hel_dist/static/js/739.dca283f1.chunk.js": "026525ca604da57a7e49a6fbc5738216b8d79096abd8c0f844f88335066868b8",
+        "hel_dist/static/js/891.4d95f6d0.chunk.js": "1e6d468b8d1e75732b54d3c662a927443b861d43238681d3cbafa97ceb0b1a0c",
+        "hel_dist/static/js/main.cd49de2e.js": "0b8d5a3b01e7965cf06fda449c1b9cfe20174a46336d99819db746cb8163cf15",
+        "hel_dist/static/js/runtime.cfb3a6eb.js": "616421fa0ffcf7aa0eceef202009db3da0c78acdc21d8a65b87c556058f374c5",
+        "hel_dist/static/js/vendor.d31aa355.js": "c28e194bf3f54bcbdd1ce0d9c0faadfd2b88182fc259ef23a9b75c9b5405c509"
       }
     },
     {
       "name": "@melt-js/comps-react-fin",
-      "version": "2026.11.28",
-      "folder": "comps-react-fin@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-react-fin@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "f7ad6a44c7b8d44cdcca6b166c5785fbe46c0077ed69f737c98a15ccb10f1c70",
-        "hel_dist/asset-manifest.json": "27d2eb77f6fd1df90cf58723010879bf2f24009196cdc59ea9c9c82ea1bc8294",
-        "hel_dist/cdn/example-esm.html": "0ca7db61b79c5cf125ab1b9882f8e87a46272ea64432f8ee985922bebbc31a40",
-        "hel_dist/cdn/example-umd.html": "879953df9224e23c52314ec609fe8317736f0f7425224154446677c799c849d8",
+        "hel_dist/asset-manifest.json": "e018847502f1e39b462cb008fade4961f0a4fc1d4af14a87517aec1aecf99a12",
+        "hel_dist/cdn/example-esm.html": "779ab9d786c56ed2f65e324d2fd211a3a589542a93cae8328d8a520769a882a5",
+        "hel_dist/cdn/example-umd.html": "f404e3de782690174ba49ef6b64c7a170883c3171149c32e1ceb077bf3fe00c4",
         "hel_dist/cdn/index.esm.mjs": "c08ec8f53fbc06eb4bc5f49df707018e1255372dfc819f65760a1c372e58a81c",
         "hel_dist/cdn/index.umd.cjs": "c5355249a0b394b1ac87aa8dd0e0d19c18339f17c1dde147fdc56bb1f00d4b3f",
-        "hel_dist/cdn/manifest.json": "f6a8073b4c88ca8de2395974d1157a8623105479e3d28c749425c50b5d961f94",
+        "hel_dist/cdn/manifest.json": "b2c08268e976c69f32ee728b1e961957fe395e9521f0d70c9aa86900e46070a5",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "f3722080c6e40562a0df953a99e9959cd696ab95c6acc4a97de104e14c84fd39",
-        "hel_dist/index.html": "0592dbf50e8730b74893b278901a7b3b277d029a5408ca472673b3e7cce1f558",
+        "hel_dist/hel-meta.json": "d155c2363ef6fc4053578ce1dfb2d4959ac5f418df39f6dc34ea70ccfdd68960",
+        "hel_dist/index.html": "073c680e06efd600c339a2df8b7d641185b7f0fcacd35a6e6b62b6e869403aa1",
         "hel_dist/manifest.json": "1aea1a1543646dd435b93c8b8fe43ec6ae3397fbaa51291b3dd1a58553a28483",
         "hel_dist/robots.txt": "90d24bc3bf698ac1e173739502298ccca72adf1f564fab05f484b8c48d1cadd2",
-        "hel_dist/static/js/739.a2e8f26d.chunk.js": "9dfb2cae4f7d7a7ff8b57a474318d7e629b69c9df83ecb4542e2c1785f2b15fb",
-        "hel_dist/static/js/891.21be4be9.chunk.js": "7ed41c2226b315db0650df1ca25c46c91dd387eabb76325f7f7afafc0f4ac13f",
-        "hel_dist/static/js/main.c92c514e.js": "438346f7104c63d1b4e81509c7200db5c3d9eefcf3698c80234575fcb75bbd02",
-        "hel_dist/static/js/runtime.10c930ea.js": "7e6079676256f571b28ebd0db72d202b3eb4a024290f2347565e5e1ecf7229e3",
-        "hel_dist/static/js/vendor.368602d2.js": "04eff06d2560bd4214bc7f36cfa68f3b0e444c2be0b8d24c06c7436e8ccb5632",
+        "hel_dist/static/js/739.4659ef84.chunk.js": "e6d3ac27388fd6b21e8cae2077a26d3fb4922d8325292651df3a12b8694de1c0",
+        "hel_dist/static/js/891.8470eb13.chunk.js": "6e40bcec114002a772b5ade104ed0cd26b17b60d63938ad7e27ae2d6f1a2f54c",
+        "hel_dist/static/js/main.6965076a.js": "f58edcfcf05928ac7d0314948f71018539e8bf6d9facbeb7f9ea61fe4703c9b9",
+        "hel_dist/static/js/runtime.72d8bb04.js": "26f46ae7ba9afcca2ab11e2461a04dde2e60e8cccc62465ca1e6b288a2fd74e6",
+        "hel_dist/static/js/vendor.d63fb4f9.js": "434e8bf83bd22d3046effb8ad5b35492697e4823362c34b9113b399d70859d07",
         "hel_dist/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg": "6000b0e9b0b05b3f112de04f0d039768a1db63588ff9b6ef7099dbd71632f383"
       }
     },
     {
       "name": "@melt-js/comps-react-tdesign",
-      "version": "2026.11.28",
-      "folder": "comps-react-tdesign@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-react-tdesign@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "3fe7fab481530e9412e65f3097535769451fe9f11777b62863c4f98412c10d0d",
-        "hel_dist/asset-manifest.json": "bcb46db5b636deb11e2dbf2efcaa7ad963c7b2e377853019b9b8b6180cbe25aa",
-        "hel_dist/cdn/example-esm.html": "0e33adc640a42ee0c0e2577969aa62ce3eb0c92c67902db36c2a3227953283ce",
-        "hel_dist/cdn/example-umd.html": "9661320d9e6d522233cb035f6e03811c820c8db364b8c4b4cff62ffdf808ec58",
+        "hel_dist/asset-manifest.json": "a6340000fea542bff2c18a8562df9a914db3bcd92cd6b7fceef76d3a6141a637",
+        "hel_dist/cdn/example-esm.html": "e096b8e8b02f6741adfeb82f3798ef056fec18f94f5a2f86cbc362d0ecec643e",
+        "hel_dist/cdn/example-umd.html": "a2bd046f4127fd9a7ad2e435855cd041cab3d8c330e85a4d3e47c05b49a95c94",
         "hel_dist/cdn/index.esm.mjs": "1d65d85d21a24e7d24a9665b2ad31cf8de7e43bff9311d5ddf7a57f3638d4ab1",
         "hel_dist/cdn/index.umd.cjs": "bde8a86b290f600600a57f6597091a75ad711fae02c7afa162bade03f11296a6",
-        "hel_dist/cdn/manifest.json": "3c83d4572203ee56d016bdcd48399c48ec3b0f35bcf0cec42ecd25f525713046",
+        "hel_dist/cdn/manifest.json": "ccdb7bf6c1e1c7dfec20c293748b96bd15d777d1a3c7bd853ea9515f37902e67",
         "hel_dist/entry.js": "bde8a86b290f600600a57f6597091a75ad711fae02c7afa162bade03f11296a6",
-        "hel_dist/hel-meta.json": "0bfd9c4f42a45c54c23d9862273fcc1aa1ddfbbaf969f4004ec004fc354ef6d9",
+        "hel_dist/hel-meta.json": "631e59cbd449beb22b185f953509f2422acb289bf9bc2fc3b92ac0dc267416c2",
         "hel_dist/hel_userChunk_1.js": "0bde8b1826add289756e34cca4455ea36cc1d853ebb050be717f101ab589c517",
-        "hel_dist/index.html": "df8c95aca0e1bd007fc4a334ca5049ad602569af996f795b200b6e9267c24a8f",
+        "hel_dist/index.html": "89509c855059cfbef3edecd7104aeed4d51569bdf59b3f33bdc270521ea55fc5",
         "hel_dist/robots.txt": "90d24bc3bf698ac1e173739502298ccca72adf1f564fab05f484b8c48d1cadd2",
-        "hel_dist/static/js/3.7bab3db0.chunk.js": "5d30e3de4c3bf9ed8e8e5dfd971d8b4a26721c4eead74d43d2a0973ad1dc7bac",
-        "hel_dist/static/js/4.84dad95a.chunk.js": "7e49e704f125b68dfa9cd87bf20aaf434813a7ad471f426c6dd9366050ebc8e0",
-        "hel_dist/static/js/main.d0e75aae.chunk.js": "76007a50bbc028afe71d3e4e6b3bf6613a0da6ccefa24d7c04b1b9c1b66334ad",
-        "hel_dist/static/js/runtime.5f0334cc.js": "8be25f91368d3533281b959f0c6337065b80c1d8cbd838fd3a79948144e72b5c",
-        "hel_dist/static/js/vendor.62578094.chunk.js": "e935d3a9c61889f611b5916c0e71ea0ef1ab7259e48a6ee01a8cb8c2797fec5f"
+        "hel_dist/static/js/3.7af8ec00.chunk.js": "efce2f2dab242b0373c9cf675c015199e0ece09ac50f574dd0c139dd2e4d788d",
+        "hel_dist/static/js/4.2ee507d0.chunk.js": "66db2a5254a26ba41a6fa1b639547862a16ea72ad7bb7ceba1a1e5614c22c9cc",
+        "hel_dist/static/js/main.dada0c90.chunk.js": "6854f392c12a3b0da021c3c324297b734deebafb1ba6f23acdb2287d75b0f435",
+        "hel_dist/static/js/runtime.a827fb95.js": "a8d4b7c3ddb67776e03f2137080e8dea6402e5d4ed9dbac477fb96a477305d0a",
+        "hel_dist/static/js/vendor.1fb799b2.chunk.js": "81a5914fe460e4091fa3d66f1d2555acf5d9ed300b8983b3ad1f03d47dfaff27"
       }
     },
     {
       "name": "@melt-js/libs-react-leva",
-      "version": "2026.11.28",
-      "folder": "libs-react-leva@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-react-leva@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "85268462970364b78c84f7295d13a7320fe8501b4eac787b83a65bd7c156caaa",
-        "hel_dist/assets/index-B1381Rij.js": "56c56f9a9c2db46d6fa8e6b30dd2bbe8721349925ab722bcaa00785bbe6fbf69",
-        "hel_dist/assets/preload-helper-CJMVOcXr.js": "3fabf8920b7e1c1e677fc618c406ed70c35cd92d4c816478a2c7cb3e5c2db08a",
+        "hel_dist/assets/index-D60xLYlF.js": "966d68e79bf75b1d3405f87fde90cc2f3dd04e2f0ad583a017ce85c394d13850",
+        "hel_dist/assets/preload-helper-BkNK2Nkz.js": "69b434f01ca26379e0a9bd2d621aec66927c7d3b15495e9ec14110ae4eda4b7f",
         "hel_dist/assets/shared-runtime-Cs3x3IGT.js": "e3e932d93841a2d6137e6afb5678c5c74e62f111ef3d3d95124b8e7cc99d55ef",
-        "hel_dist/assets/vendor-DAOTi7bT.js": "b485574fd5c6e7cf4ddd32a0d670318865332ed8014bc99a7b7efd6c9d180ccd",
-        "hel_dist/cdn/example-esm.html": "62a2f4e19b7f9f1dae6abb8251bc59709058ea5fd65b020705c7d479b51d1c43",
-        "hel_dist/cdn/example-umd.html": "6c6f80030711963e37c089da34a8588f71388e4a296551e64ba9ff189bb088af",
+        "hel_dist/assets/vendor-OcONOW9g.js": "ea1efe4e80748990e268e61ace9b15b59edfb1f5116fdbacf3e10166c9fc17b4",
+        "hel_dist/cdn/example-esm.html": "09c731ef5175df6e34fa0fb8c9c58ad3689ae5bfd6a2029a9ad3568b82820cbf",
+        "hel_dist/cdn/example-umd.html": "597646c0b66b96e2669a4b0f83b8f240ac82cbad518441f77132252f040e8ad5",
         "hel_dist/cdn/index.esm.mjs": "f6342b8c185b91ca64fb75811d9a1031c3cfbc405481e71a53fb668f5b937e65",
         "hel_dist/cdn/index.umd.cjs": "1cbaff4ccdf962f6f3439cc75816f1c683dba31a9342a9f3c91fb18d2df832b4",
-        "hel_dist/cdn/manifest.json": "c75b26b427997d5fa8a5586f013c48991369f75c661dbf50fe30a4fdb2ea4895",
-        "hel_dist/hel-meta.json": "e00bf5121ad0bc83d08aca7796aeb97577753077b2dc06e900171d996dfc74a8",
-        "hel_dist/index.html": "c78504ad7cf42b082918a625d81b3ac091140340320ff0dc47e56a5758d48bf0"
+        "hel_dist/cdn/manifest.json": "1ee36972682224c5977ce52cdd4a8be73babc86427675426d4b94bd35bd4021f",
+        "hel_dist/hel-meta.json": "eee7e5305cc7b55cf7ae9b87dd0da03ecbdaf6387a487712496c64c07bbc5eb4",
+        "hel_dist/index.html": "437ac5e459d09a40ec4937e87b7bc4fbf30716122a4750307fe5c12bbcbb5761"
       }
     },
     {
       "name": "@melt-js/comps-react",
-      "version": "2026.11.28",
-      "folder": "comps-react@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-react@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "ddb0bc8419f9ddb6eaee65d34143bb0834af978124dc2758305e75cbdd19b44b",
-        "hel_dist/asset-manifest.json": "3d0cdf8a393c0aa1fa0780254c23cd10c0a41330d9e08406218037e6b6254a09",
-        "hel_dist/cdn/example-esm.html": "873cf6a5cf191e42924655ccd233399a9fcde3aa4b4eda1f662486522cff726d",
-        "hel_dist/cdn/example-umd.html": "b179e7d2b4141fe765550c2504013dee24a70dea38a9ea596fdb996e47f5924d",
+        "hel_dist/asset-manifest.json": "fe86b060e1880f0ca76fd9d910b887b01ee99f67af820b0b9fa09e9d9ab0fdc9",
+        "hel_dist/cdn/example-esm.html": "720a93f25bac7053190ff479422e6c5fcb34ee8143fc90210f54ba72b2c6e401",
+        "hel_dist/cdn/example-umd.html": "2b7d1e47b65b0752351d79b46e2972665ca6bd74296cbe0df7c81d4c03b2871d",
         "hel_dist/cdn/index.esm.mjs": "d894414773e9b026fb19a41948c7d6850a5e3b454fe30d0146260c737d2a0954",
         "hel_dist/cdn/index.umd.cjs": "12d4d8665aa79789e13ff83f9bbc921048f15cc96635115928779d552dc4b2b7",
-        "hel_dist/cdn/manifest.json": "345113cb77e62e98266852457fa6390f7706d0130a3f699ce3c6fa31f182c11f",
-        "hel_dist/hel-meta.json": "385b94e074bf7c7c2139bb2707bf842f445dd05a336b2d10783c9eee5cc1eb59",
-        "hel_dist/index.html": "152ae65a022d0e1d8c4370cc5539dd3e9d831bcba2afc4da7d96310243457be1",
+        "hel_dist/cdn/manifest.json": "3c43f268b257fab1e3c3df010febdd03e20e764453bd805cfa23a01075f33b19",
+        "hel_dist/hel-meta.json": "ec9623e9dc218dff930bc7a92d392541aff92e0f4943428546c20c32ceb9a520",
+        "hel_dist/index.html": "68421a7a8ed1482161be1e9d272f80fccd6005d32ab01facad076e126e36893e",
         "hel_dist/manifest.json": "1aea1a1543646dd435b93c8b8fe43ec6ae3397fbaa51291b3dd1a58553a28483",
         "hel_dist/robots.txt": "90d24bc3bf698ac1e173739502298ccca72adf1f564fab05f484b8c48d1cadd2",
-        "hel_dist/static/js/235.b2207843.chunk.js": "4486014deb8a42b28e16d56753a9fcbff24bc5512b835b4e21913836da15adb1",
-        "hel_dist/static/js/921.d4be1322.chunk.js": "87706f90d1af90e21909760e2da8dbe7de4676c40233f1af6fa1e0413960654c",
-        "hel_dist/static/js/main.7196fc31.js": "cd069da60ac6c278038a9fd86cb00d6b2d22c20b03e69c4cf0eccdd1a48b779a",
-        "hel_dist/static/js/runtime.7b1afb17.js": "b5684f2152682a0211048288e28251651ab4f8cc3a347b44404ea56e3ad92dd6",
-        "hel_dist/static/js/vendor.373c9fae.js": "9895faf07ff4f838ae703c90f5aa8c0141fcd5afe0b2968129d629d2a00ad654",
+        "hel_dist/static/js/235.a273b20a.chunk.js": "d34a85582c3fabc62e0ed9f918e3e4a1f0ddb908cd82830fc00db0049f8d6c08",
+        "hel_dist/static/js/921.95de68bb.chunk.js": "7f28981336d73df6b39f3caee73ca79b5cf5dfdbfc81feb55ad653ee45d58e4b",
+        "hel_dist/static/js/main.7a027d35.js": "20f92783f24d12222d2478ca0f230000e99f78b945cb9f74867951e868bcffd1",
+        "hel_dist/static/js/runtime.a1060f17.js": "2422db43b5fda1410857bac66b1e9c164adfe292ffcad8f693904c30d969f363",
+        "hel_dist/static/js/vendor.ff4fed54.js": "892dcf2c8030c2e234a9547db92afb2f65937f479b2b5a5164dba179e143122a",
         "hel_dist/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg": "6000b0e9b0b05b3f112de04f0d039768a1db63588ff9b6ef7099dbd71632f383"
       }
     },
     {
       "name": "@melt-js/libs-vben",
-      "version": "2026.11.28",
-      "folder": "libs-vben@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-vben@2026.12.1",
       "outputs": [
         "hel_dist",
         "dist"
@@ -439,12 +439,12 @@
         "dist/cdn/core-preferences.umd.cjs": "abd53a34e3c93730656a83e3c042586b1c4dee8b7341d28fa4ef8b77d6ea2b96",
         "dist/cdn/design-browser.umd.cjs": "3a5c76475585a350344ec14f70880aa230640727c895ce36fdb54ae9b2cac5c9",
         "dist/cdn/design.umd.cjs": "3a5c76475585a350344ec14f70880aa230640727c895ce36fdb54ae9b2cac5c9",
-        "dist/cdn/example-esm.html": "8fc4e23ec12d390b1dea21a190945edc308d5a2749ecc7a46c5ba460011478b6",
+        "dist/cdn/example-esm.html": "65996eb19671cbf9129425afd9689d2d736fc1d1ae3fcd956f8e696f6e219037",
         "dist/cdn/example-umd.html": "64738074d9c59237d9de5132ffb9c926657d0bfe0ce0d8c20ccbdce56ced0bca",
         "dist/cdn/hooks.umd.cjs": "728e4a886272ef201d41bfc5efbecf1b9e62e5ae30268d0888bfd48325b13784",
         "dist/cdn/icons.umd.cjs": "e1dd0e815c97248bdbe814faf0e8915ca1d50f7175e64cf7133c94ec5126f6ab",
         "dist/cdn/locales.umd.cjs": "eb93766d0baf7c108d0034ae7faa8d31714778169bdba28f66defbd03a9f2f9b",
-        "dist/cdn/manifest.json": "1e5408835f1fd2cc1931ec71df8726d3d53c9de931c69ebf87a892c962612242",
+        "dist/cdn/manifest.json": "d0edea0a84c27577498ba978da28a26f12c9f5a1d4a02bbfa3930998878016f4",
         "dist/cdn/preferences.umd.cjs": "8af12f5b920772186727a4bbcab66400c9b147685018a99f29467e912d5b68cc",
         "dist/cdn/request.umd.cjs": "debfc08f95f1e906d6970940075dce6d7801261ee5e3dc976ac044f4b346d3f9",
         "dist/cdn/shared-cache.umd.cjs": "8395a06cda62d906d387eb7b015fd5d842e63c9b1531fb94054b5036372c8872",
@@ -624,445 +624,445 @@
         "dist/types.js": "7e3c8b053b6a41fd9bcb186113ad05095e93700a06bab0d09cf29096240759e0",
         "dist/typings.js": "06c8ee25aabdcfc4e2a079e65dbb4b8452c7bafa56f9636f2bf8625737634acf",
         "dist/utils.js": "7f605f354b59e1636ec533c3d68150768dd3dec0b4a08e655279d805e1c4525b",
-        "hel_dist/assets/classPrivateFieldSet2-hlYNyj-E.js": "4f34cf0a5000ef21e91fdfc454b58d081518e02b40d924737924317287b08488",
-        "hel_dist/assets/components-DYgqwtck.js": "1b140df654de8fe68d07389ba2e9a34696a4cb9281a5b2281933ccb49f4bca41",
-        "hel_dist/assets/hel-DBKIZiwA.js": "484f4dc3cc1c4f1f6db4ba2578fdf267a2795181f2d00972f5e9182f245d244a",
+        "hel_dist/assets/classPrivateFieldSet2-DRgblqth.js": "7da1a0c8d196fcaeb70ba0ed2d60ad33313230730b0cf0e387aa854633f9392c",
+        "hel_dist/assets/components-BvhT1lL3.js": "1cafc7ea4f4395c586883faca5e772ffcbcf6b7608d2ebf40017c3b465c9b2f6",
+        "hel_dist/assets/hel-DLTFAxWc.js": "d0085a16a9358cbbec24d6ac0f06f01bf8aefd2b5f61c7a772edfada1d013db8",
         "hel_dist/assets/rolldown-runtime-Dwys_PaA.js": "52ccd861711f0eefbefa68d2a756a57048da9461a49651befa434fbdcc32c188",
         "hel_dist/assets/shared-runtime-w1XXoVy4.js": "34680d21b35f7fba27d064967c98cf93b87945673771570f5db54b1875951357",
-        "hel_dist/assets/vendor-7pS1kIM_.js": "f54204f9385388d5b22233e71468c2588a366a22c7ab67efa35ea89a0481717a",
-        "hel_dist/hel-meta.json": "0969fdab9ced154b045a301e029bc6efce93d225c3e24fe0dd54eba7fca557f4",
-        "hel_dist/index.html": "118cb99b0a5edee5b160e6225c2e6831f72062b0d36c8e5b649ff63abd51b952"
+        "hel_dist/assets/vendor-DLFwhBdg.js": "4e429b3709922efe459d8b4ca010008f1407e8b6e9754422d29e686e02c97178",
+        "hel_dist/hel-meta.json": "af9bf2fb8ff1d4a912197ada3f587d0beec3c14337ac6634c79a817c24a27a1a",
+        "hel_dist/index.html": "0f94b856367e19ffd85d181eec1203bf8e86202e47d1763f2141f031b1b3967c"
       }
     },
     {
       "name": "@melt-js/comps-vben",
-      "version": "2026.11.28",
-      "folder": "comps-vben@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vben@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "03bca4ec1776de69ebec61fd0f296ec8478bd165883072144c4b0ac04dd60077",
         "THIRD-PARTY-NOTICES.md": "f34d9d1270fbe8341f9793b1f2b14c64af41451068a5fb69c366939b4aac4163",
-        "hel_dist/assets/__vite-browser-external-wVEI_8_K.js": "3e75ebd99b115d4e6841b01f3d8d3c0c624b5fd4e0861dfe5008edb2bd9490f8",
-        "hel_dist/assets/components-BjA-oUd-.js": "a41439320bf1688c8d5d81f054741defe321eed87f09d6a6695039dd6f161089",
-        "hel_dist/assets/index-BPStOlZA.js": "4e7bfa9e144dcafc2c9c8b04d41d654dac2745f558889ad4f0e5f49c4f54e86c",
+        "hel_dist/assets/__vite-browser-external-Cp1PYZ-L.js": "10c62b2b6225502a92e20c3e2e6c4482070ed15632b1a36698a26bd699ba098e",
+        "hel_dist/assets/components-DqsS6zWq.js": "701241833281218d6445fc79af595c339ff209d6d8d305962e7ceb1fc65c7f5b",
+        "hel_dist/assets/index-si8xBs_Y.js": "ee88ebfa1354a8475dae239f408d927bf64a861d66ab8fb59ba34eff25efa5b2",
         "hel_dist/assets/rolldown-runtime-Dwys_PaA.js": "52ccd861711f0eefbefa68d2a756a57048da9461a49651befa434fbdcc32c188",
         "hel_dist/assets/shared-runtime-D0va8guD.js": "11b57dd51b68fe908688a82f4d000a6f6fc54de261aca7c98f21ea98e86f484a",
-        "hel_dist/assets/vendor-CK9pjsam.js": "7b7d4a67cf4208976481de30f4e582a0ae1ac30cbdf34854cdb1346a1fb869e9",
-        "hel_dist/cdn/example-esm.html": "8969cec80e9741407f7d5851423cec34c634283cfe47809f517cdb7bb817de56",
-        "hel_dist/cdn/example-umd.html": "3dff0525921d7d1ec850320471f01db9036121edd8fe08c0279308ada8394a68",
+        "hel_dist/assets/vendor-CO-8I4ri.js": "97bb0c6f665ade974d17cdf4ba30543f738e9ed5316c71e08868f569a848718c",
+        "hel_dist/cdn/example-esm.html": "fedc7d6705e2457ca3fb1250e802fa30bc1bd1cf68adcb9f16f3b4bceeed3106",
+        "hel_dist/cdn/example-umd.html": "7a2fc871a9129076083c522679e41f73eb167ddec236dd95ea7d8f111763baa8",
         "hel_dist/cdn/index.esm.mjs": "612c5cfb29218c23b0a56fcc22b365d2ba09f6afbed67d4cd78c8517cfc93426",
         "hel_dist/cdn/index.umd.cjs": "648506f5568bdc37c97e99ef2958215fce8bbdee4c5065773597130e6d58851f",
-        "hel_dist/cdn/manifest.json": "6aa1d136b61ec159e346149e6391aca50588bddc99561c67b08b742b4c590b5b",
+        "hel_dist/cdn/manifest.json": "a102b4d1c84d9d590b5da2b7c0e5df7c4c49a935938d97e18e7e3a74266aed50",
         "hel_dist/entry.js": "648506f5568bdc37c97e99ef2958215fce8bbdee4c5065773597130e6d58851f",
-        "hel_dist/hel-meta.json": "d0600398e02ae5414f3600d73a8929f71b2e4ba4bdcbfa3acbf73d131d983abe",
-        "hel_dist/index.html": "52693af27dc53b881f8648ba37fe62b5081c40810a76df40f4842fae3d34d930",
+        "hel_dist/hel-meta.json": "018db6c9c49211a2696e1c6050bb607d8d62ac231ffcc076fd2a12ee6d065df0",
+        "hel_dist/index.html": "a3d2e199b29e455fd8af6ae07216da3c6aad047458e9d9307915b76ffc2140d9",
         "hel_dist/standalone-runtime.js": "88172038268adb26535ed8ef54232cbbc86dabd251f52af12660465b17d4b516"
       }
     },
     {
       "name": "@melt-js/libs-vue2-leva",
-      "version": "2026.11.28",
-      "folder": "libs-vue2-leva@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-vue2-leva@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "932ca89cafd0fd35d3852ba1bb37520c52b383ec35a4a9eca88a55a833526c1d",
-        "hel_dist/cdn/example-esm.html": "0f2aeeb5dce5f6fa24bd0a0ea934cb3d02bc903bb122c8174d525e430c437d8c",
-        "hel_dist/cdn/example-umd.html": "244651a4d231beb48c7335333daced6001c62851e0bf5b58de8e922a6cb701b2",
+        "hel_dist/cdn/example-esm.html": "8cefeb9b5294f18a503384017f4f1b7b5069fc732cb23eaf5d37a60f51758387",
+        "hel_dist/cdn/example-umd.html": "3662644c82b3247643fe45b4ee20a3d0cbb1dd3784d4a9b679fc5db2cffef029",
         "hel_dist/cdn/index.esm.mjs": "08e9bb44a872bdd77f2e16be04cd1de4813a8b4bb390fa17d4cbd17f5e36f963",
         "hel_dist/cdn/index.umd.cjs": "7ffaf1d047bfa2394800603f25cb78b0ed97dd7432fd5ddb8bf9a3d144f91297",
-        "hel_dist/cdn/manifest.json": "4d11bbd2fc4ffe3ab3b5cc979391b0c55c943f748249e42837a2ac66662ff1f3",
+        "hel_dist/cdn/manifest.json": "e5fecdac959b90e048152dc64b520c47cba292378e9fbce9c15d112958037246",
         "hel_dist/entry.js": "7ffaf1d047bfa2394800603f25cb78b0ed97dd7432fd5ddb8bf9a3d144f91297",
-        "hel_dist/hel-meta.json": "1780849ef371c0c3982fefd8e117122e559d48cde88081a7731c61c87e21a611",
-        "hel_dist/index.html": "82d02155ae7cb1a205c1a2953b797f882ddfcc08f6d3da4d4c00a566498dad00",
-        "hel_dist/js/app.4b7026ab.js": "d5a5816aa013fbd96cde54307a677cae75adb20ff00caca1c7b4c3ab46b84359",
-        "hel_dist/js/chunk-59b89aee.f9cf52fe.js": "7d016925449a69ff8cbf646b671b23f9b50a8aa2a016e0642dbea28ff409dd80",
-        "hel_dist/js/chunk-c6128d00.5db853a7.js": "1e74f6d293e99a97442dcbb5cf14e914219cc2532278782501b7c1d42193173b",
-        "hel_dist/js/runtime.7ebe9f49.js": "e0edf2b95962dd5cd1ad10f9e85e077f882d2c93122daac2b92405e0d37202db",
-        "hel_dist/js/vendor.275cc3bf.js": "71cf68f0e2d19175c11ba6df837813f5a9547f7981a7cd2a62f59cd5d2536b27"
+        "hel_dist/hel-meta.json": "1a991d12628c3b18baf381f7615354c4322e668d3e47f3a6911e0ade45ef0419",
+        "hel_dist/index.html": "57d39b9565e043d54289285cafe569cce8d49dcccf643b7f688bb6e49ef21e1d",
+        "hel_dist/js/app.852f69f6.js": "36d8a4e5fe3eeace88a992dd7cc63c8c67a49a26fc98f2d73f40fb876d14e74b",
+        "hel_dist/js/chunk-1b41318c.ac39d4cd.js": "a1b87e155b030ab5bfbe7963d5f5fb67d5df3c52bf7cf55f33f936a8df408700",
+        "hel_dist/js/chunk-879b239e.1aad17e0.js": "3a5b1650cd57b8939decc6c9e39700fdff6250a4f87dd42693b8c930ccade005",
+        "hel_dist/js/runtime.0dd3f31f.js": "2f007d7645a66f2343deb240fecbfbba3c91b4af5bc510bf52d6b66db904ae2e",
+        "hel_dist/js/vendor.759d04c9.js": "c374d8bf67798b25f320fd4b0529fa4f90fed66380eb5dfdcfd721d0d7663d15"
       }
     },
     {
       "name": "@melt-js/comps-vue2-antd-pro",
-      "version": "2026.11.22",
-      "folder": "comps-vue2-antd-pro@2026.11.22",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue2-antd-pro@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "cdc8d609375d27bc37e0da1392a46eda861f1cd2bccc27bbd2a4e41185bb98f2",
         "THIRD-PARTY-NOTICES.md": "ffba364bcbf53ee4a6e551e4ee3abe3368dd4907d57ed6d381ed52c1b3d73228",
-        "hel_dist/cdn/example-esm.html": "89515459ed0437cadf8f1d3992dfc69d6ddbe306a4c0a426b8c6184207b9d0ce",
-        "hel_dist/cdn/example-umd.html": "126e4b077cb8a00fbd8985230466972f5be82dcb1bd4eaa0d78f5bb3e61e2806",
+        "hel_dist/cdn/example-esm.html": "2f989beb4fc924a2b0eeff522de370aaf34ed35c597551f1fef1a5b2be806a10",
+        "hel_dist/cdn/example-umd.html": "3afac2c22c0327e695afcb7ff60a790e232ebcb35ecebd8be6173d011a7b8453",
         "hel_dist/cdn/index.esm.mjs": "cd20d6629ca954ec32ff24e859c7fd861b62f6114937926d4e61d9275f3aab26",
         "hel_dist/cdn/index.umd.cjs": "dce2550706c4707be2f88ea0115b7826c0386f7b4f4adab98f46cbbe5c52281d",
-        "hel_dist/cdn/manifest.json": "a37db43ac5cd5ba8b597af2561161df875ce2bedc8354c3063153400bc9f7560",
+        "hel_dist/cdn/manifest.json": "7343762899d04c3e9454b8aaec10050ac13a6487ced2a3530aa79545b1aa7452",
         "hel_dist/entry.js": "dce2550706c4707be2f88ea0115b7826c0386f7b4f4adab98f46cbbe5c52281d",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "63ec6e5a29ccccaa3a05e863c9b4eea7365576f2fa6f29327249c6725b4aee3c",
-        "hel_dist/index.html": "f40d07349a25aea131a6a49e6bdf9caa24c3dc688beb04ada8cd6dbecb7e0024",
-        "hel_dist/js/app.a863bff5.js": "7f9514cb3f01d14e4ff5dfcb8fda320cd18beb0dc1d30b8e5472b406fc7ad39d",
-        "hel_dist/js/chunk-219c1318.f8082bc4.js": "36d27178ca13e18e7eef9ddd20cb85d5602a2b830abc9812ee7e3a28acaf1e43",
-        "hel_dist/js/chunk-58749cca.3b7b5fd3.js": "c175d81052faca13d77c59bcfd78f89dbbf2e2701f339aeff0d648e1783466ed",
-        "hel_dist/js/runtime.f7244a3c.js": "3fb5318bb094c60bff95f5ee23f3f7ccbea835f60598c7514af74828856a4eae",
-        "hel_dist/js/vendor.696dd376.js": "aba304de8171113b9f13a0dd627214a9fca0e34530b8dd903c10b126e6b5a174"
+        "hel_dist/hel-meta.json": "a2a8ff1f02192f6bc9e115999a22e3b6ea80e082c9187637d21f41105161d7d1",
+        "hel_dist/index.html": "a4440d148fa32bff9c36cbe82eb1a725436046a93b93c12229c507948372181e",
+        "hel_dist/js/app.29c41405.js": "e769f2214bb0389b61ed7dee7ef11a0706c7966682445a0824c8a9024663f0d1",
+        "hel_dist/js/chunk-219c1318.27818ff9.js": "631cfd6c861c3f21ebf2b907919e78e2df448324c3f6a6122d9c8346e088e6f7",
+        "hel_dist/js/chunk-58749cca.0cb2dd40.js": "522fd151e99bd9e8a3326609600e794b362cae4f1d2b08361e0ae89fbe202bf7",
+        "hel_dist/js/runtime.1cda6799.js": "0a40c044b83de384b80c24195aa9719905b16bd640ca00fce1ad8bdd11a20d6b",
+        "hel_dist/js/vendor.9c8706d2.js": "d5cc3fe05195997cd94e3af009776a38ff6f08fc78c9e1a402e14d77001f99a3"
       }
     },
     {
       "name": "@melt-js/comps-vue2-antd",
-      "version": "2026.11.28",
-      "folder": "comps-vue2-antd@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue2-antd@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "08e7e96bf092b381a8f0f790770ed2829d1eecce27ca620445c445547a44aa1b",
         "THIRD-PARTY-NOTICES.md": "15301cbf40588542669a31b93ba1970bfcb88b10f1c3df0cbbe2b180862f87b9",
-        "hel_dist/cdn/example-esm.html": "3f7e59ffddf273ac47bc8afa7e570ec189885606a6696841cf46f0287df6ad51",
-        "hel_dist/cdn/example-umd.html": "444b0bd1cf61d888fbee320f59c0103a917e647469158f49f91d6b05486ff1f4",
+        "hel_dist/cdn/example-esm.html": "ccd76e5c0bc63ecfdb6da84f4ea4d2dff3f70331dc1fa1fac28eaa87c1b16a4e",
+        "hel_dist/cdn/example-umd.html": "ef7b14cc499fb89585af3f022587e952632420937220267d91590851506a0edb",
         "hel_dist/cdn/index.esm.mjs": "e6405075088de52657930b268c2911514e7c79c923867c16f3cbf54e525b7e20",
         "hel_dist/cdn/index.umd.cjs": "417134826cbed519274c5986867f73c46eef0b4b91de2e79d2c14a9fc0fbf59a",
-        "hel_dist/cdn/manifest.json": "bb9da446a624e6ed53db0452caaf5fc0cb08a46eed39c70ef3ee0e3d7e2c82ef",
+        "hel_dist/cdn/manifest.json": "64afeb944ad5714f6b63fbdb12bf060cb2b6e484e836990716a3c1975b0b72ce",
         "hel_dist/entry.js": "417134826cbed519274c5986867f73c46eef0b4b91de2e79d2c14a9fc0fbf59a",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
         "hel_dist/fonts/iconfont.7755d09c.woff2": "18e1df03b1e513e62e848adc9f613cb16fab0b0bedcbe70d22bcb01b798744c2",
         "hel_dist/fonts/iconfont.b33ea423.woff": "795f4ef546585d423791939d1d00d1e63dbc3010cb4e86ee5fca1e54ec0680eb",
-        "hel_dist/hel-meta.json": "1c663d0afaeb686079128cd06d0f9f417fdc4469fa3b881babafd849a1647afe",
+        "hel_dist/hel-meta.json": "f6c9035c945bfbf5ae0600c15399bebd00386f38eb49e779a8c1f2b375bf35b0",
         "hel_dist/img/actions-star--filled.32d83b4b.svg": "6c5f5401cfb045c9ae75557a81205e15f3977048b8832c7bc622a20039f153c7",
         "hel_dist/img/all_nav.5695634f.svg": "f6debc1e83d2cea337c49f52c59a7fb7d73f004deb134642c3758b9e820ce2d3",
         "hel_dist/img/arrow_white.0659402c.svg": "10dd974c9db92c06317c91d29d977a056dde2ce704913aa94aad06a5f569cf96",
         "hel_dist/img/empty.56c6d75d.png": "a88e34e46ee862eb7c24fe108f769c2ec626f37e58501964874ec9dc3d238109",
         "hel_dist/img/logo.82b9c7a5.png": "03d6d6da2545d3b3402855b8e721b779abaa87d113e69d9329ea6ea6325a83ce",
-        "hel_dist/index.html": "acdf30d078b59b76a3d252c4328b3e41a9f98472d1096da84891b8633904aee7",
-        "hel_dist/js/app.caf6846c.js": "825399857b20cec364c616b17940102e06da2e73b87be494d6744d7efd0216a2",
-        "hel_dist/js/chunk-cdfb6018.5fc6ab2e.js": "c0e4eb5db846d702056b0f4ff7202dcb47faae610e8b508e8bac25d9b3295057",
-        "hel_dist/js/chunk-dc04a66c.7ac6fd8d.js": "5977f83e841eb2e1bd8e0885608e56af4aae5dc579c8350e53242e500cc9efbf",
-        "hel_dist/js/runtime.43b78aff.js": "d291a53ce0748dd58c422e4a6ae4a8d0ba5b0fc8e2e0abb4749ce124789944d4",
-        "hel_dist/js/vendor.fbd81675.js": "69d49152014a3b7db0384d937e65b5d3f89c324f52dbf34b24198d9782e66031"
+        "hel_dist/index.html": "42cac75a6410c5a64c9013c08e5a28a0a3c316f0d624679993e4e63f8656f81f",
+        "hel_dist/js/app.a13ce751.js": "e79288ee518b34e2f8233b3928a17564283e672dc0b34d963f357b5062d346b1",
+        "hel_dist/js/chunk-cdfb6018.46309291.js": "4e2592b779e1d1a565bd5009f76f4e7f759ab954f04f54e11c64b6fb4bcfebbe",
+        "hel_dist/js/chunk-dc04a66c.f5da5381.js": "a0912ac52f8029c4a0bea5ebb8ba3c421d1d26a79c48e0133230540698946bc6",
+        "hel_dist/js/runtime.c58e7a68.js": "42e65c9a1d76c767c12a8a22d4177a304aceaa5a19d43bd2bbd80d8c15037955",
+        "hel_dist/js/vendor.003f13ca.js": "aa8915339fc87b8cd36cd6577d50e82bcefcc69dca42a266ffc52319638a6c61"
       }
     },
     {
       "name": "@melt-js/comps-vue2-ele-pro",
-      "version": "2026.11.22",
-      "folder": "comps-vue2-ele-pro@2026.11.22",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue2-ele-pro@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "6c58431c6d651345443a27af255470fe0cee90bb696ccc278ffb5b5fd986c466",
         "THIRD-PARTY-NOTICES.md": "2002d27453a77b5cb052228a4b48b03f29392c0753db87474b825b46daaef198",
-        "hel_dist/cdn/example-esm.html": "c843fdd327fa4e6086524af288958f269ad5278f41f1f7ffc57fd8ef27a31ad5",
-        "hel_dist/cdn/example-umd.html": "3cf95715c5a2c5c789c3fe71d106e5de0cfaa1da6e7ab8b9b435f1a5e084cc45",
+        "hel_dist/cdn/example-esm.html": "59798457c10275aafcacdad2949cc095a157e9798ab3e8b7f668e20c4556e44b",
+        "hel_dist/cdn/example-umd.html": "f9253ee63d15e1644d90eacbc77dcb2b850c92a27910763b6ed793d348ced27d",
         "hel_dist/cdn/index.esm.mjs": "f0ec33f758bd645bf7b345943f543533adc9362fb1570862d6c2e3eee01453cd",
         "hel_dist/cdn/index.umd.cjs": "7e2d684107b99e3e9d81992c7221c5fbd758ad4f48d17f75e459ea3e488021e2",
-        "hel_dist/cdn/manifest.json": "a709a85bd56c4647dfa6f42bd3c9e076046368e484a37b7ac7b8ad2d71ab9900",
+        "hel_dist/cdn/manifest.json": "d35cfa859765eaf18281614a9c385e110c1b1a9e046aeaf91c29be008570b738",
         "hel_dist/entry.js": "7e2d684107b99e3e9d81992c7221c5fbd758ad4f48d17f75e459ea3e488021e2",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "66da8b749441bedc4e9af09acc637c0635b72654761ed9205a19c101eec60bb1",
-        "hel_dist/index.html": "e289869b627b807f15d183e7721604032b10e4d8d57ef3d5b5490e411630f201",
-        "hel_dist/js/app.d85e35de.js": "5d3ef5cb2f41856ae7fdc4e233f3e0e43acc0a3ca65db45c431fcd5c1863538c",
-        "hel_dist/js/chunk-0da031a9.ef912a02.js": "90951c87b3c065d3829d8d123f9fd3b970b2a9a5bb4b712d2001ced622f2dcf0",
-        "hel_dist/js/chunk-631ae372.887e4e1a.js": "23bc852a8c9dc6e0783489b5b75c0507308f1c07ac32ea5fe1ddf3b21beed7a7",
-        "hel_dist/js/runtime.4b196cc9.js": "4a6f5247fa221165084df6b354b61e085806f5d5b865b8e00dd4c0ecbbc94100",
-        "hel_dist/js/vendor.895a8272.js": "05dd00d7cd9d2f24bb935efc3564856e1ed9d46d0b28a5908fc76933dde7dc26"
+        "hel_dist/hel-meta.json": "b0c274219ea64707e608c280e19cecc899b16f9d206ff75b1957b21f02ceaef8",
+        "hel_dist/index.html": "b8d6b36886ee9c3c3510d71b72c3ebbeb154cc0e16a44e30ce7df3350ab5b1d0",
+        "hel_dist/js/app.c91377c5.js": "71962dd63ec92328a572c360f0f5f8bb6cb8a299dd5517a70fbcd963dd123676",
+        "hel_dist/js/chunk-0da031a9.e24289b1.js": "e68062dfcb1d5daaae562cb0b390d057871e75de4611dae54912a2bf6139605f",
+        "hel_dist/js/chunk-631ae372.db9b2a43.js": "791a600b8cd245f56eb4fcd5c2811b1d9f9e57a763fac93ac5d1cd212f328534",
+        "hel_dist/js/runtime.3ddc317d.js": "efcd7d4bd6558087b4c9abca44b712f2747693747ef57d73a42e140838fd7ce2",
+        "hel_dist/js/vendor.4bfd7ad3.js": "ce0366fa5e3c88d4e52e7798fee69a6b1c9c4a5f702e66b70f49ed5ea0ae6e77"
       }
     },
     {
       "name": "@melt-js/comps-vue2-ele",
-      "version": "2026.11.28",
-      "folder": "comps-vue2-ele@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue2-ele@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "c2d1cf74134fcdb757ad47b85a51f70af8d1b05669a15c1a8324dda236cb700e",
         "THIRD-PARTY-NOTICES.md": "79c0a218e6a5c5fa5663c79bea008114c15bca21edc0fef6509a5e9635ba8a80",
-        "hel_dist/cdn/example-esm.html": "ffa60b5d34f1e60563f684d3272f49c524d9672586142472e0535f81d1399cb1",
-        "hel_dist/cdn/example-umd.html": "c686de01d1fd75c077605b3a19313d671a7712085f0b6eb30b14390feffbeced",
+        "hel_dist/cdn/example-esm.html": "d345080ba49cef915f311e792c7d702347f9e7140d922459f2454e2e3163d662",
+        "hel_dist/cdn/example-umd.html": "6db0fb08eb28dc050c44235f7e7f09841f5d683839f6305289af5d47ca8ce175",
         "hel_dist/cdn/index.esm.mjs": "384a7bb408c9413fa5c185023650a9a4ea568c56936f977edf7c88a4022aec8c",
         "hel_dist/cdn/index.umd.cjs": "26cd302079de22b58a583cce0a490d3e4f1af8c4050e8a574bca67bebc908449",
-        "hel_dist/cdn/manifest.json": "473020307bf154a866b1dafba55583ff053b05f19e2d9ab988254f603489356a",
+        "hel_dist/cdn/manifest.json": "b137711e8a7fc960ba240cb3daa2d87a0fc28d906e9f275fb9696e2d411d2828",
         "hel_dist/entry.js": "26cd302079de22b58a583cce0a490d3e4f1af8c4050e8a574bca67bebc908449",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "1a074b50a799fe724d0ae06e997162e2d70b2d69c5367a072c4ceb690a2af14c",
+        "hel_dist/hel-meta.json": "271515b48004c3a26fa924014bfa5e3f949c053310bb64ee73b827b4c8fed107",
         "hel_dist/img/logo.82b9c7a5.png": "03d6d6da2545d3b3402855b8e721b779abaa87d113e69d9329ea6ea6325a83ce",
-        "hel_dist/index.html": "8ce94ac7520c173f1b1c14c9a6e6975af524b3e553f5f595beedd32bfaa0c1d4",
-        "hel_dist/js/app.ab0ca051.js": "b78a3105ecdf38b7c0aba2deb17e7e09b7ccd06ee860be25a50da8344cb2023e",
-        "hel_dist/js/chunk-41422b9e.c0299d4e.js": "0f6d64e677073b54770347801a21a626f5dd72920d74c50946667e53e314f1b8",
-        "hel_dist/js/chunk-5549423e.f429f5e3.js": "f806991df2be68b0a871c54993cd60dab697050d153514356839df3b0ca42b5d",
-        "hel_dist/js/runtime.f6df96a9.js": "df82e7d2cf14b693521f3bdcfad98678f9f5aff9a5523ae3ff572cc614e0da81",
-        "hel_dist/js/vendor.442d1c82.js": "e9670d9cec11a872f2d550f0499bb5fb534550ab1ae212aab167fff64e3047bb"
+        "hel_dist/index.html": "e5a9c0aaeea5a708a63cd7a03ffc0a50e0b243163fa835e027799b7f608482d0",
+        "hel_dist/js/app.b0b28b46.js": "c5e7cf4a89f833223580f9e7b8e3c25c02016fd709a19c20b9bf5f8970163b89",
+        "hel_dist/js/chunk-41422b9e.709f7b93.js": "3a8de277c5c3a8381205b7e47bda9566a811b4f4e99cc0bbf00b31f8d7d25514",
+        "hel_dist/js/chunk-5549423e.a5817b48.js": "345a48eb2178dc8d7b237b05abeda101f3bd6878e05e4a00309531ae322e09be",
+        "hel_dist/js/runtime.7e3ff056.js": "cd483a2ae0096ee9674a6bef8f8f6ef52fd3644c135d310a9f55ef2f7befc662",
+        "hel_dist/js/vendor.55ce5039.js": "2b0f917b7e92f5f50d72cd3523b982431104c4536e96ef483da268529c7e6862"
       }
     },
     {
       "name": "@melt-js/comps-vue2",
-      "version": "2026.11.28",
-      "folder": "comps-vue2@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue2@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "220c6b63ea56eb860d17098d3a0b259cb11599a4bd3aa4c04942b91d6a43d229",
-        "hel_dist/cdn/example-esm.html": "615b87b5841dcde8ecbf2d88f94664d86344af8d79ba6f18151f6789d1a96303",
-        "hel_dist/cdn/example-umd.html": "c16cc104f83d3448d3a09daa36cbb05780f85e870bfde5b0f2b1991561a2eead",
+        "hel_dist/cdn/example-esm.html": "3499ab28f60ad7c3009bacf5d13ec2353477aae6015c3cfff0d6d625c0318a25",
+        "hel_dist/cdn/example-umd.html": "3c2b906ed9829f059a3227305af35fdc6a1030a1341239faa246e725020916af",
         "hel_dist/cdn/index.esm.mjs": "498386fbbbfcf5177a627365e093a966c2b4d660791490c32bbf70a944e4f100",
         "hel_dist/cdn/index.umd.cjs": "4ba33cdfeac63672b6ff02b77a354a5946e3a4b4002ad65437c68bf999748e04",
-        "hel_dist/cdn/manifest.json": "a6e0c95eba1511ee13302de3baee35bf9636ad81600b385bdc5f927d96fe1877",
+        "hel_dist/cdn/manifest.json": "fae8f4f239e9d20b77ebc4140c427459e5b807d765712eaeb1a167a2aea679c7",
         "hel_dist/entry.js": "4ba33cdfeac63672b6ff02b77a354a5946e3a4b4002ad65437c68bf999748e04",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "bee3830f234506f0f3e767e9d57e5ddf48ac2129369c5457063e8d0743ce8b31",
+        "hel_dist/hel-meta.json": "def14cc3ac7017ed9d96a8cb35cf9fe5fc73f97c58095ea78683170fa9a98181",
         "hel_dist/img/clouds_back.d1a6739b.jpg": "17b56474825e1f669cce2fe577788ce88bd253518e5bee10155952412cf94fda",
         "hel_dist/img/clouds_front.b35c0bd4.jpg": "73d26a80b0f1f7faa9f2407577d2167d0ac77538f6df40428ce2e7fbac9e6fb8",
         "hel_dist/img/clouds_left.4f5664b9.jpg": "29a90413001da1695dc0729d210cc7b8df205d491c7bfe10a904c35c6cccf674",
         "hel_dist/img/clouds_right.0e9ec637.jpg": "5da58627115de8d9e9944c6f3e4fdf99b6bd85c49e26d32fb204a910bb72bcd7",
         "hel_dist/img/clouds_top.31039c75.jpg": "1109d2adb14f8b2ce3f5d2a496297771b1e14ef1136d357690f95f0de115a8fe",
         "hel_dist/img/logo.82b9c7a5.png": "03d6d6da2545d3b3402855b8e721b779abaa87d113e69d9329ea6ea6325a83ce",
-        "hel_dist/index.html": "ad6bd78f49efcd45012b614e0d0ac2f0cbfd5e4936d2a53fe5d283e525d0b341",
-        "hel_dist/js/app.a0e38ed2.js": "384258dbacae9bb438157345aafcbcdf9f019c9c26b4ca73b0215efa51877803",
-        "hel_dist/js/chunk-27fd77c4.fadeb913.js": "809d5d2158f3ff0889fc0a8ffc050f9489670a718938827c78affb66227ecdb0",
-        "hel_dist/js/chunk-5228b55a.3b59a193.js": "dcff23ee0ef58c690ea60834dab44c8c210dc33bdd4ab7d867eae115fc10531f",
-        "hel_dist/js/runtime.c712cf38.js": "539946a3e0c2c9a1b1ec2d5f6137eb914c0b73bc3e7660c3d6068eb04c183f5f",
-        "hel_dist/js/vendor.32a55e0b.js": "b7853565cc90a903da4a92bfb2f282f5ddb34536224520dac0fb9daa708746ac"
+        "hel_dist/index.html": "b72b0dfe9d084daa65a568d81ef68c42401830801479fac160801e669f858d76",
+        "hel_dist/js/app.14a170dc.js": "c41c7991e461b41cd4ff0fe0ae3a2a78c7f5f801d2eff131410cbab4aab45d1c",
+        "hel_dist/js/chunk-27fd77c4.fd3c516b.js": "133ae3bc58a1819cfcf0a1db45a5cf019d7c00df72b2c0cfb212b42c7caffce1",
+        "hel_dist/js/chunk-5228b55a.cba37274.js": "656a19e74e88028c5cd99aead098ec2a023feb6e1fb17773a685cd56c1fb72c6",
+        "hel_dist/js/runtime.d2f4dc75.js": "8fce9b93fd8b15b2376456780db73336ab7a20734e0f9b987b37accb03163549",
+        "hel_dist/js/vendor.b176cec7.js": "dba093f124ef51f6d9c612c636c57f0ed99cf0fc702036cea4d4dcbea7d56cae"
       }
     },
     {
       "name": "@melt-js/comps-vue3-2d",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-2d@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-2d@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "958eed49393ff35047c7a5f53095f460b4a5d3695145902a2f3d12aafdc8fd28",
         "THIRD-PARTY-NOTICES.md": "b2592c7db651ecc2e52b2b3455e930e839e9cea8fb612b04996286d0d67bd5f4",
-        "hel_dist/assets/index-BvsfDV9Z.js": "e32c17444db711c512b7a6411f5d002da6a362255b240c5e5fad75f91186657b",
-        "hel_dist/assets/preload-helper-CFSCgJvs.js": "b13ccb58ee622f3ce7de471407a35341696648ba17691e703c8a60bc0b62c580",
+        "hel_dist/assets/index-BJgcqaUO.js": "b5f6a90c126eae016699e028f2eee0178e4b67684bf5495ffa162918ce60dfd9",
+        "hel_dist/assets/preload-helper-BIfDgTP-.js": "ef966b9869cf30bd6df9f4482fb0a5b45ae48f1efb71a915a79f56a61dfb00f0",
         "hel_dist/assets/shared-runtime-B2sagl5_.js": "96131eb8711d098d42fdb68aee3d4d3d7890f5eab29674264921a3ae6f35d35c",
         "hel_dist/assets/vendor-Dgk8SOGf.js": "ceac89db226e26d43d5c4c55ab66ca46ba2fc06191067b75169ebe7cef181151",
-        "hel_dist/cdn/example-esm.html": "732f72a3f154b7aa2d3e07f7321d90cf848e14f1bc0a6c32e8b7ead0e1614282",
-        "hel_dist/cdn/example-umd.html": "9ad2fbe3a7489e55b59edb71d3bb4791af3c7529e7229386aab0dee8c39b0a5a",
+        "hel_dist/cdn/example-esm.html": "77f7b079c141a658547f50efad3798d05cb4b00ddcaf997c084b6e20e49f1abe",
+        "hel_dist/cdn/example-umd.html": "78c1abd2a3dd9cfbe2b155803ed4ec862527a1803ff83c06cc2058f1b89dfc8a",
         "hel_dist/cdn/index.esm.mjs": "69ac4c0cc4c09723eb0291ff0b643832af6ca29545ad37404634a90371cdc05f",
         "hel_dist/cdn/index.umd.cjs": "1c61e111c7b458a0b1e904e89e5186396c13e686af1a1110d1a7ba0ad9d913e7",
-        "hel_dist/cdn/manifest.json": "312e34a08ea3f02be9cc7f8d33ee0806988bd7e09f74e5cce61d67cf2d2d598c",
+        "hel_dist/cdn/manifest.json": "dc9aa7ea5284618d73a36b55a5a383ab2f49a4a395991864cdc798ccbd55b0c7",
         "hel_dist/entry.js": "1c61e111c7b458a0b1e904e89e5186396c13e686af1a1110d1a7ba0ad9d913e7",
-        "hel_dist/hel-meta.json": "079e75e4ceaf8a3532abced4e9ca42f459e1fd89f670d662daf3c778499c8999",
-        "hel_dist/index.html": "8ef6b6f08b7231c51cc80829a69c3f37fef678a72c2d350b249208b6b04678ee"
+        "hel_dist/hel-meta.json": "a71c1d1e6f86b62872df16640987685ab37720b4c9c879bcc6f66d924f55f3cb",
+        "hel_dist/index.html": "4cb7beb15e4155c0087b322f9e7741f24cd2953107e89e04221ef23327c0c4d6"
       }
     },
     {
       "name": "@melt-js/comps-vue3-3d-ui",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-3d-ui@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-3d-ui@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "958eed49393ff35047c7a5f53095f460b4a5d3695145902a2f3d12aafdc8fd28",
         "THIRD-PARTY-NOTICES.md": "4def09104c977aa746aa65778cfe803a31fcbb8693e47e17774d6395643fc8ac",
-        "hel_dist/assets/index-BiSKaHkR.js": "eec36fe16710856171186e3d679c7783c8907fb923585802545acd5c0bc1444e",
-        "hel_dist/assets/preload-helper-D8oLU9Pk.js": "6c9e21495b3f6cbee4baa9cef8a1487a281bc03bf15adc959b78daa4dd97a176",
+        "hel_dist/assets/index-Ch-YSDO_.js": "9944b23fef722165b9921a5ab3db41285cb3ba6c1e74cd941f1a92ed51a7f0f1",
+        "hel_dist/assets/preload-helper-jaFaB768.js": "7e444496f3f74e3cadee1d2e82f5315103740afaa9d2ade6a65593a119fa33a6",
         "hel_dist/assets/shared-runtime-D5yuoLjn.js": "7693158d988d3b2302ea341c098f3aade0be3fe5a69454a884e6a9d24f3be340",
         "hel_dist/assets/vendor-Dgk8SOGf.js": "ceac89db226e26d43d5c4c55ab66ca46ba2fc06191067b75169ebe7cef181151",
-        "hel_dist/cdn/example-esm.html": "706ff94490bef5d1de00e6b5d0913103ca344e528aa6fe7102a725338a253aab",
-        "hel_dist/cdn/example-umd.html": "cedda638a6055ac648803783f9238cdd08a620a24782baee9405074376b984e9",
+        "hel_dist/cdn/example-esm.html": "564cb8d0b733eb98a7a30d49d397b9674d96178300a5d2680287d4f44adf8693",
+        "hel_dist/cdn/example-umd.html": "37324565754dd60aff4c76a1f4eae50f0f6b59811899378f5974977f7336b858",
         "hel_dist/cdn/index.esm.mjs": "155b08a5a100a838b821e26fa386e2131919ac4f162cba09e0ab158c590f4be6",
         "hel_dist/cdn/index.umd.cjs": "880521b80f3451ec59e39a5b5ffb9eea5139f11b2257daf42d8841478f61fa29",
-        "hel_dist/cdn/manifest.json": "2bba753cb3eb73c9d7cd2aeb2fd054f2bbfaf1d26f2887307277f7d5f2c31b87",
+        "hel_dist/cdn/manifest.json": "e4f0efdbdd0b3ca6c76b296ab64524d960b85172791e3acacdfbf26b9d386306",
         "hel_dist/entry.js": "880521b80f3451ec59e39a5b5ffb9eea5139f11b2257daf42d8841478f61fa29",
-        "hel_dist/hel-meta.json": "0ed1fc8daac51bb3ad2860e619b5a88bdc6f95cd17cfd329bff1d6850d20e9f5",
-        "hel_dist/index.html": "9fffe700c8a43fa566428f662a3ef2dfea7017e36f5ec49efabd6f5bb4ce14e0"
+        "hel_dist/hel-meta.json": "ae2a0b436de6dae453141dadd92184ca54aa394ca807a7a04abe108391f3673a",
+        "hel_dist/index.html": "0f39b2eb63d3fd95e533eb4f033807b4f5ba65f41edb7a965d7fb762f63d4d70"
       }
     },
     {
       "name": "@melt-js/comps-vue3-3d",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-3d@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-3d@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "958eed49393ff35047c7a5f53095f460b4a5d3695145902a2f3d12aafdc8fd28",
         "THIRD-PARTY-NOTICES.md": "17b9c95160b9e32715275d73c7c60b15540833b3558494cb09f68d060d62e35f",
-        "hel_dist/assets/index-BFgxBUuC.js": "7563eee03c7504fd8e4b9abb6e789a376876468520e3be33e6e41e70b1bc633a",
-        "hel_dist/assets/preload-helper-DLOpF_D2.js": "8b12b3ff28cec5d126621dfa388053b3cb91de9c7ca4248558005c5b54bf100c",
+        "hel_dist/assets/index-BlqNHG3k.js": "76a6f93d9a1512134f3ffcef81d8bf48d7cfab6e022f64eb16647bb2b2bbac1e",
+        "hel_dist/assets/preload-helper-DJAHUz2-.js": "df3c1b982f303c3cf0da442d56c74fb837bf198ebf7233fde625b59cf3318c70",
         "hel_dist/assets/shared-runtime-BccNjjx_.js": "e9c6ed2525dc888fd4fa7d11d31021516d94d804e65cf509d81158b665eaa280",
         "hel_dist/assets/vendor-Cv5ELhEm.js": "337d89e9a7fe2a481be3530220817d252908464eb53354418fb8e7d8331f3e0d",
-        "hel_dist/cdn/example-esm.html": "7e8035dd818989146fb419d5448c934fb98b01b25361f23f754ee3cb608fe7bc",
-        "hel_dist/cdn/example-umd.html": "b920ba7ed505433d42d39637c825dab82d4dadb608c3936e99f934606160e2e8",
+        "hel_dist/cdn/example-esm.html": "503a51b0015fb9be4083a1179064cfaf4b0398ca94dfd333788c30e07186704f",
+        "hel_dist/cdn/example-umd.html": "4a5cede330f65502cf64828d586cafb6a20302171897136a14275120d59cb037",
         "hel_dist/cdn/index.esm.mjs": "4980b6487b56ab48a826a6ef5b2d7e6584311443208e361e2e0cd0b4812a7ee3",
         "hel_dist/cdn/index.umd.cjs": "1925fde92c1c570e50a4dafb48252a9aded5ee4dfa492f7035b3ce9f10db8462",
-        "hel_dist/cdn/manifest.json": "f15428f1022fab474a04f4f7fd1cc16c1a6bdbc377062e852f4fc30659997ea1",
+        "hel_dist/cdn/manifest.json": "5213e90708f6305bc8bdc007adbb5ae087a23a3e8381eb8137654e8a782f22e3",
         "hel_dist/entry.js": "1925fde92c1c570e50a4dafb48252a9aded5ee4dfa492f7035b3ce9f10db8462",
-        "hel_dist/hel-meta.json": "d80f1aebb0b221970e34aa0b871abd160766174ba59d7f43ca702404ef213378",
-        "hel_dist/index.html": "a331da0ae895745819e4ea1d977eabb9667d4bee9e05ab7f80963f6c20e192f8"
+        "hel_dist/hel-meta.json": "9a5e68d996a7b7e12dd427489d7eef436c20e3420f8265cd464e8b225c070cd4",
+        "hel_dist/index.html": "c22ef615cbfd29d2e0d9c320a6ff1ad565e705c15650370fca61faa1721585e4"
       }
     },
     {
       "name": "@melt-js/libs-vue3-leva",
-      "version": "2026.11.28",
-      "folder": "libs-vue3-leva@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-vue3-leva@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "12797e4812437ea46c13915f492451cef443ae7e01658e0a6ebcc15623131d66",
-        "hel_dist/cdn/example-esm.html": "680f41c4b50adeaa9c84e5607460c2c78f33755e4cfa27ba01f601dd375182dc",
-        "hel_dist/cdn/example-umd.html": "fce164847a57ca5d3f5cfe09bfec5ab7f4fc2fe925b710c218037a7f4bbca680",
+        "hel_dist/cdn/example-esm.html": "97f5ddd65dc4a60a029af5135d88b983fee8adef2ac04bbd97b214d9513786d0",
+        "hel_dist/cdn/example-umd.html": "70a4d1ea378f6eaafe64260321daf4a5a45eda841dd57fa33b465edd9111a90e",
         "hel_dist/cdn/index.esm.mjs": "27fd2fb4b93e46ad40c724cec3359726c3884f424f555a3582e1cfc0fd39ae31",
         "hel_dist/cdn/index.umd.cjs": "2aec56981e029eff27626cf374f19fe826e010fd35eb733998beef7631348399",
-        "hel_dist/cdn/manifest.json": "977d7a1d7ae78a257350c326de076a381fe5a5d6256fd1a0efc18580dd331b05",
+        "hel_dist/cdn/manifest.json": "1b7e41488b95c03ea8dc067e88c4fb3c6e9c7ac2695e3e6d460cc0bfe810b95e",
         "hel_dist/entry.js": "2aec56981e029eff27626cf374f19fe826e010fd35eb733998beef7631348399",
-        "hel_dist/hel-meta.json": "412d7174aee46d4e0927ba27d6f3da7b5badfd526b7e76197f36b01b1c7f5211",
-        "hel_dist/index.html": "1247b2bf24ead24865b86420aeb0061c0663682d28a9edf7debf805363099bd5",
-        "hel_dist/js/128.ae6cbfed.js": "1f3290e1115822f6f58cc4b254f3124c26dcf61c67257e8678f73c055cb7f611",
-        "hel_dist/js/629.e6c6db49.js": "75b765c7f00ced74d8e220358a2f5c819d4f59150a4a7b18f2445eb607484c5f",
-        "hel_dist/js/app.476026ea.js": "b3c1b1605b70e098455e1cfa21fd68ef3829d8bb33b2e524c2e2ce3962066e1b",
-        "hel_dist/js/runtime.8945fe29.js": "1338bed90300f1ad7c4d58ba10f598d31cd834cc9bdef6966c8f5b96af5cfa11",
-        "hel_dist/js/vendor.72c6d515.js": "cb2b1cd538ec8bac184d4c3a47030787787edcf3858079d3d0ef2ef86c93923c"
+        "hel_dist/hel-meta.json": "63e8a5f88becd46ab82c9c981f5556fb7f1f0065ca53693ca4aa184a4898b778",
+        "hel_dist/index.html": "d2f1b3baa7eb5f0a1a8ea03cd0f04291be7181984a14b4b4505241835bccde1e",
+        "hel_dist/js/128.9847b01b.js": "9cd7ff50bc85c0c03c5e3c5e91aff6c195e573d25a0a757c9c051beda4222032",
+        "hel_dist/js/629.0b6c6e01.js": "4f1010114ad79951c2a0de070a89ef3f8deb1f7f10affafe52dc7c57339fdfb9",
+        "hel_dist/js/app.78f5747c.js": "6ffb1bf3bc32ba09fd7a2a5997fb2ada48681f516d77074ec7c6198a9db14528",
+        "hel_dist/js/runtime.4898a5fd.js": "d40d26982286191ae8ee4133886336df507cb9dcaed95a4af0834a22420915ac",
+        "hel_dist/js/vendor.886df302.js": "00ea14f6628bb8234c1bf527d6e6f892c946cc7c2f9b0457cb5763d2bd7600fa"
       }
     },
     {
       "name": "@melt-js/comps-vue3-ai",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-ai@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-ai@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "9f9f162f0680998dbc1f0cd124fd85e6d82bc88b48f12580c3407876ae48e430",
         "THIRD-PARTY-NOTICES.md": "aede2ded742ed249a102c8da681fee5ae653f34f4af01ae9580775ca6e9ca2d5",
-        "hel_dist/assets/__uno-BiC4Indr.js": "97cbcecbbe9770b16a101e1d9ef1518023f0441fafa10521e0870e4cb5b0abf3",
-        "hel_dist/assets/index-DdU3KuRt.js": "2d0413ec6452efdad4616edb0beba0d767e9f4fd2e98381ade6c093f802fac1a",
+        "hel_dist/assets/__uno-D72WV9oy.js": "f10c0877052c20d9c70da8418adbe2f3073a624d3494aee6b974bc3e32e63cdb",
+        "hel_dist/assets/index-BetRT-pf.js": "bd59ecfa9cbc15f0790207442b8a8f74d7f93e916a282bda02e852cbb1d04d59",
         "hel_dist/assets/shared-runtime-23QAYCGG.js": "8d0565b9546c1728b2ae956e8bd1f09e0762a1075d29fd06073e8a4fe251e2fe",
         "hel_dist/assets/vendor-BVGTQ2dr.js": "57d2cb386fb2ac8e86bea02bad9232af08977be158706f86658c1ea0bcb3e7c9",
-        "hel_dist/cdn/example-esm.html": "907633762d07874ae16c60bfae098344da478a9013a35976f452355b83052913",
-        "hel_dist/cdn/example-umd.html": "173e349c29a2f6d9ddd9fb210ad7fe804d6229c910bc184a33e88a12dd8692e3",
+        "hel_dist/cdn/example-esm.html": "bda8d594a38d59b98738afa449cb930a9d7958b471c6f466ca0965d10f6f90a3",
+        "hel_dist/cdn/example-umd.html": "3c6844652e83f79254b7d6ab72fc5cb0631231087796ca23c12bd05eba215e76",
         "hel_dist/cdn/index.esm.mjs": "6143f6f3ea4b119148538e453ba89ef13fa8fc1a2a47ba9606065aa037b79936",
         "hel_dist/cdn/index.umd.cjs": "d3cf1922d06860e89f3c13565de9231808dcc2958631ac77da23b850bf8f8a1c",
-        "hel_dist/cdn/manifest.json": "b33bb188d6c2effcd30ab92c34262c806b088b74715cb3e25d91904803bf646e",
+        "hel_dist/cdn/manifest.json": "e75060438a9742f161d5c16ffe9b34032f4bc3b756f49523d2c0e50efa4f9b4c",
         "hel_dist/entry.js": "d3cf1922d06860e89f3c13565de9231808dcc2958631ac77da23b850bf8f8a1c",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "291622229f30b974491dbfa8fe93eeb64c3b7f47faf5a67f6659c86c049206cb",
-        "hel_dist/index.html": "2459a756082ddf50a57c11aed6b7b8c2dffaa03f938fd50cc3f40e0df4d6512b"
+        "hel_dist/hel-meta.json": "a2c3dc055dd4db3e4739ec76be2638f486a540cf7115e19a7cbcb6b97f9a6e7c",
+        "hel_dist/index.html": "166b41a87c243efcb3f8a855ab0151c6631a79e51b122e18acbbebd1b604027c"
       }
     },
     {
       "name": "@melt-js/comps-vue3-antd-pro",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-antd-pro@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-antd-pro@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "7b2e3b4a4cb83c91e29ab5b943aed36982170ac39ee1c935b0fae749bf1d11f5",
-        "hel_dist/assets/__uno-3XcsPfNs.js": "c1dd19c9f3ab8403a52787b4523d8f379f667ffe5825374dd7ab9e14cf860664",
-        "hel_dist/assets/index-BH9mAWsQ.js": "d3cc6d11fc2e9fe08402871e4f2bd9364663362fcd326bd5bf33da9a76364eed",
+        "hel_dist/assets/__uno-BYj7m2X5.js": "9b82c1c73906ff03c531a0d476e281e9118838a5b542469753af4c8bdba38c73",
+        "hel_dist/assets/index-CNLKs6PS.js": "e7fbe0f53ccce8a85fb79a4da51d1bcbd933763d42d7928890b0ec4e5e877c78",
         "hel_dist/assets/shared-runtime-CoD6qXeo.js": "c8f04274c526a56917420ba270e07a13875809bc85031b4a15fd1b81c69805a1",
         "hel_dist/assets/vendor-CB1nQbtT.js": "02ed9bbf2cdbb9377c13da5d5a30db3ef247479345137ed91aac6021f76596dc",
-        "hel_dist/cdn/example-esm.html": "d90db75f0e50cfd6d73bfe91b6c87339ededed3f45a7ce84136a9e9fb3bafbfd",
-        "hel_dist/cdn/example-umd.html": "4381c6d3fafe705ab7ba738f375736ea829d3ed0956eb3e1a0b15c1530394ff6",
+        "hel_dist/cdn/example-esm.html": "c9273c3ca8453cd5a1c59a12c64b734b24c69a193f6157a0d5eae12037046baa",
+        "hel_dist/cdn/example-umd.html": "c9b53826bf7604e86aaaa927af5eba8f24e7375d30165ae935b13265c81aacb0",
         "hel_dist/cdn/index.esm.mjs": "53321145a262297df53ca71b7cac0ad1fcd9dcaa49300784aeaa3e3fb812899b",
         "hel_dist/cdn/index.umd.cjs": "07afc3978dd52882c4a2eb003e6593f827541fdae8f49462730a333d9b8462d7",
-        "hel_dist/cdn/manifest.json": "14e7fecf8b47126eba14e49225ce032e0d26d0d1bc71191e807a263e32644526",
+        "hel_dist/cdn/manifest.json": "e68263a0b3027e525008cea115e45e048a8c3f4081c594aaf926cd25410e8449",
         "hel_dist/entry.js": "07afc3978dd52882c4a2eb003e6593f827541fdae8f49462730a333d9b8462d7",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "ee86ad296fd4f1374407cade762e9010d4a700c6952c29d7bcea1cf0319e1466",
-        "hel_dist/index.html": "f9d91b548885cf3bcf994a9a961cebc1e8923f39b036a0689ba4d93186d14bb1"
+        "hel_dist/hel-meta.json": "ac2b356603ead82dd226e0c9f93a220d3d09454611975f84305c4dc63e6210b5",
+        "hel_dist/index.html": "d25056ddb87356eecb8ff24256bfa64d7ead38499b14408713958f6f94fef031"
       }
     },
     {
       "name": "@melt-js/comps-vue3-antd",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-antd@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-antd@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "3c52ccbf13af55269875f8f9a44345936c55d871ed2753aceb7344fa34f8b869",
         "THIRD-PARTY-NOTICES.md": "1ac322b6b4539568d46aed3e5842c6f7034aadfe023329ccb54e11383260f77b",
-        "hel_dist/assets/__uno-CHMhA2jY.js": "38e1033e76863d0894f74be91dc65b85c7d6795aaea91e66b274403e6491cb81",
-        "hel_dist/assets/index-8gSl9GAT.js": "195a2cef42810c2e36f180eacdb6c9586eacf9dbefde1d9aa60ec9e023b9d12d",
+        "hel_dist/assets/__uno-DNpt5jnF.js": "c912a87d5ad1b8a82b86efa999a0dfe773113c624100fa8b36c296fffac43054",
+        "hel_dist/assets/index-CQ7lCZ5u.js": "ba776e84e13700171245965aa1a72559eb533f23460f59fdc6342ac7e4719be3",
         "hel_dist/assets/shared-runtime-D6lS0Sbq.js": "c46a852ccfe5a2413ca0a21e1a66e348ed96f189930918db9ab5c8b432b0a93b",
         "hel_dist/assets/vendor-CHVNII2l.js": "37aef6d6e692f6297579a208118b26f9d71f9926827f5517fb21bf0d60a01ab1",
-        "hel_dist/cdn/example-esm.html": "fbf217f5ff46f8ff6489525d9edb3929148a02a5d661d4ed9c10e7ca2e096a7d",
-        "hel_dist/cdn/example-umd.html": "fcbe850722fe2e3ea6aa5debd219dd88f5d6d2c27e7659590400c8a5e0dce05f",
+        "hel_dist/cdn/example-esm.html": "f25085c7868f035c4e2189aa821e5769d9fbd10ce24ae4fec2816d38a3714994",
+        "hel_dist/cdn/example-umd.html": "9c14f73d83e27db3003d3ab4d4981d0a72fb34dc6bba26bc1e03704d4b314869",
         "hel_dist/cdn/index.esm.mjs": "f7c90abed6a79f11e12c4f0d4a34dadee3e8d227eabf84fde0f362c5d8937dc8",
         "hel_dist/cdn/index.umd.cjs": "7b0bea4149d7d471358481134822f3735d96747608fe366b90d4b1dd707b164f",
-        "hel_dist/cdn/manifest.json": "b206659a8aa798c898212f6fdef2051a2797f3e3eb1ba28c8bcb1561ba6be731",
+        "hel_dist/cdn/manifest.json": "dc48dff4166d7464109ccc292ee1a9983fbe704216eccb76ea5bc8167af03352",
         "hel_dist/entry.js": "7b0bea4149d7d471358481134822f3735d96747608fe366b90d4b1dd707b164f",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "496e73dfd4fafdd27e24c9e25bf24c3133e519110aad1f93af8fca3f6c9781ca",
-        "hel_dist/index.html": "e95c60335085f4d102d025b834f4a06c42b8b06610e9728b7780093273d4b71e"
+        "hel_dist/hel-meta.json": "a06d7c9e9992f350d3fd372e7302efb164d6dd2e2cf70df47cc00a00b3a03fdb",
+        "hel_dist/index.html": "af9c396f211f649cd30fcec158959e06dd6eb7a2576b28482d08e3b2ec331f18"
       }
     },
     {
       "name": "@melt-js/comps-vue3-crm",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-crm@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-crm@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "23a528c08f0ac6cfba8151aba734a294bfd22e31dc13b69bcf4f499be85c1844",
-        "hel_dist/assets/__uno-xaM-3Pmx.js": "9a4436bbd4518f43f5d6a06cca46a3fe42f4ff4ca643b724bbb4d2c58ac49b6e",
-        "hel_dist/assets/index-tQ0d1et5.js": "7fdf6d71909bfa9e172bade60552d30f422a1317b4300ba29cf53bd5b8f7584a",
+        "hel_dist/assets/__uno-De1DOv7r.js": "c9e3cd348ba864febd34f069f612074605c33a77358bf681df2e850f19f91818",
+        "hel_dist/assets/index-COnMxfa2.js": "a5fe07a18e22421b0c2552a5a834442e6902c436fc5b3c63ec634b434e84d320",
         "hel_dist/assets/shared-runtime-fe4AdFql.js": "57bbf9b902ad66d88fc4593d69d06a121dada2389987667d840c89e03a84cca7",
         "hel_dist/assets/vendor-Dgk8SOGf.js": "ceac89db226e26d43d5c4c55ab66ca46ba2fc06191067b75169ebe7cef181151",
-        "hel_dist/cdn/example-esm.html": "31197e72fd21c68e7badbb03ba3dfc78178e26089f3858a8e7f117012c1caf58",
-        "hel_dist/cdn/example-umd.html": "f123fcda6f03dcc4a0268e85a40afd6f1ced64d0cd8be054ef5f307b6aaa2b8f",
+        "hel_dist/cdn/example-esm.html": "37f87579f5d042642e464e19c4211b2c12fc8088a804f9d2691142a536fc727b",
+        "hel_dist/cdn/example-umd.html": "785b023174501d1f6b6018c2222913ca619d09366ca410c4c6ce6952d6c7cafb",
         "hel_dist/cdn/index.esm.mjs": "3dbcf9096783dfce0030dbcb308106f3bbbe2f786f0da144340be1d23d1f13e6",
         "hel_dist/cdn/index.umd.cjs": "47045d486675a4bb06c31b28b62f6767bdb3b8e83da74bce79bcdd6e6dacdf55",
-        "hel_dist/cdn/manifest.json": "e4bd4d29a8a4109393989aeb8aa236c45cfdcf3886121917aededce7e5646c2f",
+        "hel_dist/cdn/manifest.json": "8444d271ff03c1ea9a136ff083eed4485ae8f2a0f0fbf04e8d1358a627fa94a5",
         "hel_dist/entry.js": "47045d486675a4bb06c31b28b62f6767bdb3b8e83da74bce79bcdd6e6dacdf55",
         "hel_dist/favicon.ico": "ab7933eb6dae3d204b987cdcf6ae4afec8dbeae5bd269c56676df2f4b2d171af",
-        "hel_dist/hel-meta.json": "eef690bc58ec1da4796211589b0b6340e0393e58740e2740ad3be5befc104894",
-        "hel_dist/index.html": "8aa4f0e03e72bef26f78a0b79bdc97e352185c5e3c582de1fff51f1ef9bfdfb3"
+        "hel_dist/hel-meta.json": "d572315dc57f162fb810aa4b8c6a2beb0c0fe428b2a6f248e9642c0770d57275",
+        "hel_dist/index.html": "666c069bfdc6ae0bffef4ad1808f30d8149cdf5b8181badb487ccf21f487624f"
       }
     },
     {
       "name": "@melt-js/comps-vue3-datav-echarts6",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-datav-echarts6@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-datav-echarts6@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "9f9f162f0680998dbc1f0cd124fd85e6d82bc88b48f12580c3407876ae48e430",
         "THIRD-PARTY-NOTICES.md": "28554854cc75a1ba3e645f17072cef0ddc7b760f126fcc2e8dd6dfe6ccbf1865",
-        "hel_dist/assets/__uno-CHWczNyY.js": "1816620079a31156ab261c49e4e87e686c520c6f5a44c7dbe7b8fb7a5e57e4fb",
-        "hel_dist/assets/index-EYcvSRWC.js": "c2e1a4a0218b51d806d6642d118b72fe36415d6586a8f2345dbdb743e5a2d994",
+        "hel_dist/assets/__uno-iYVkg3Fh.js": "5bea7215c73bc846ba7c5b1e230bec439cd8022c764b07874e9ed46a71a7854f",
+        "hel_dist/assets/index-CnV_nlYS.js": "dd8bdb537f183ae7a88385d8afce82e71f50a3438c04ff35a5770e6cdc1afd28",
         "hel_dist/assets/shared-runtime-SefLBJs_.js": "1df914b7539429a4e55e121a5010b1afeecbc60abd7f64b767aee7662367baa8",
         "hel_dist/assets/vendor-sXcP65yR.js": "fca67724616263a83a706fa363bde363a3990e9b68baa1cb4f433b728ca0b39b",
-        "hel_dist/cdn/example-esm.html": "e1d6748439a65870f8b4950ea48305a81107bf8a74682976eace15de263aeadc",
-        "hel_dist/cdn/example-umd.html": "3eb51d2ba0f240bc13e7a2f03ee92282f21ee991a363561ddd2d7d6a746a2d51",
+        "hel_dist/cdn/example-esm.html": "63bdfb8cb475a66a986d155ed1317a34c169cec50d00aacf8a97f81f0dcd5eb1",
+        "hel_dist/cdn/example-umd.html": "0ebd836f688701ebc24400daeaf11b0f3c51f21afee98441d79199b384347ce5",
         "hel_dist/cdn/index.esm.mjs": "c4427e2099788a3756a2b94e12dd61dac808d3c563d0ddc98ecfa5bdf305aa94",
         "hel_dist/cdn/index.umd.cjs": "f272236e1eeb988ffb89c7d43bb919e7478118c493eae85110836810b44f4345",
-        "hel_dist/cdn/manifest.json": "c7b2e5f0f038edfc5b83e934868ca0717015702cb5422458ccdecc6eb6a4d5bc",
+        "hel_dist/cdn/manifest.json": "f820d52a064620726b76277822c055be1b83c8b47a86b9c96c49a5565a88c914",
         "hel_dist/entry.js": "f272236e1eeb988ffb89c7d43bb919e7478118c493eae85110836810b44f4345",
-        "hel_dist/hel-meta.json": "ea58995d8d3fbdda105d4d2f26acc33b0a91c113e0256c4e650e5fdc88ea6566",
-        "hel_dist/index.html": "b73d277e685dac361b8026c423b1044065d4065490f3793a6d20f1a2081a21d5"
+        "hel_dist/hel-meta.json": "cf6048698f0d840502665089de5ceec32a3ee4c1d553023601ae4da8302b1fd4",
+        "hel_dist/index.html": "9248d79cfeb0f4ad1cd5f6776cbbcd609c58bcbdff58148031d330854aec6be2"
       }
     },
     {
       "name": "@melt-js/comps-vue3-datav",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-datav@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-datav@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "b0b111f12628fc715e245368ab692fe5f9d0eb23258d8d81c10311dd64ba6d0f",
         "THIRD-PARTY-NOTICES.md": "d8ef6acbca7178988d769d1772068d8967d6f717fc297b72c2e7cc083b7c69ba",
-        "hel_dist/assets/index-CvXvypMY.js": "939f3a556460d3a24736ae72a058cd5dcd292704d7e4e4dca0b5553b02fcd948",
-        "hel_dist/assets/preload-helper-lQwm8kNm.js": "5ba4ed41d5ca601de9dd00d8190277afdaebe24d6dc4417e4d56b6cb3e662f25",
+        "hel_dist/assets/index-Dwms62Up.js": "403a19de32c7779b79ecf969b260921bc3372b2f3f51cab3647b62624e90325b",
+        "hel_dist/assets/preload-helper-CFq36uj6.js": "c53427612e38f3441084537c613a709cb12fd8fe7aa799ce8dfe2a335e052746",
         "hel_dist/assets/shared-runtime-BRdfiJze.js": "0ae4d92bb0eb0df1a17b3d9f4ea2eda000a23ff08bb0ca2a5e954efcb7187cb1",
         "hel_dist/assets/texture_circle_inner-vRtEBE32.webp": "48279da45c688800155587c6fbfb460f187551d84a305068bf6feccf3b1a9345",
         "hel_dist/assets/texture_circle_out-Bqg8uUXT.webp": "1376fd9c32129834a66565e343bb7a512392179206b45125f6e117f3e56c9e56",
@@ -1070,148 +1070,148 @@
         "hel_dist/assets/texture_plane-7o1AHgii.webp": "80ac40407121e8d881d0011565f8b4abfc17a260ebb3c62bbb94953ee0b1879c",
         "hel_dist/assets/texture_plane_dot-fnWj4fZ3.webp": "bf68a7cc20a00145a079d5d24f68f6b8ba0be73a004d7f5af01b4197af5dd3aa",
         "hel_dist/assets/vendor-DgE0e5Tn.js": "7e79eeff58c8f60875dbbaae3610f2e4fd9520d973f5d269718cbc4be5001527",
-        "hel_dist/cdn/example-esm.html": "a7fe91c98d7dadf318588c6d38095bb6bdc130246b9772354703292e2db593b7",
-        "hel_dist/cdn/example-umd.html": "b3b63e948179039b95acb4a9b389fb9b89df5e69930690a20c83d6d0f53ea408",
+        "hel_dist/cdn/example-esm.html": "9f65872e8379f522b78245bba2c0a222b0e20a7cad1c84e1d2f4a68589dceeeb",
+        "hel_dist/cdn/example-umd.html": "efb4395e442c011d59e2a4d734513174c04d0ad238290f3f2a6a8c89aab8659b",
         "hel_dist/cdn/index.esm.mjs": "dbe724eb7890aa2c381d937e3dd07476f693176ee8e3790e5953db0acf61daef",
         "hel_dist/cdn/index.umd.cjs": "b3e31d45787bf3565a2a799c567be862967d06fc3a4a24ef480e3b7a8ad7dee1",
-        "hel_dist/cdn/manifest.json": "2a27736dca8e687f46e4a6331925f91d4cbb4e821869cca3b787d037f3d90fd6",
+        "hel_dist/cdn/manifest.json": "9453406c0e89884fa2565912de8d78327d46967816a4c04a6cac5f19e9002b0b",
         "hel_dist/entry.js": "b3e31d45787bf3565a2a799c567be862967d06fc3a4a24ef480e3b7a8ad7dee1",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "b485c2a50a07b9e27df1fc82635c3dc0d1c4220662c18de6fe05718153beba47",
-        "hel_dist/index.html": "d8509e81b8f7342dc27bf69f0066d0b351f29c7e8695fd2ef46e46ed0e2cdc42"
+        "hel_dist/hel-meta.json": "aadddf50a8ee6233e5d3c049d3e4b1e5e8abcdec5799a1e4b36fb4948a42042c",
+        "hel_dist/index.html": "012830d1117d265ae2bca5047ac21759b8f14c4c3096a2fe757415d0f8fbb5ac"
       }
     },
     {
       "name": "@melt-js/comps-vue3-ele-pro",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-ele-pro@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-ele-pro@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "bbcbeefcbaf5b50fe76081be9a8ee7f2682970944fda8f2c4f41d910913c02d3",
-        "hel_dist/assets/__uno-UslKVuap.js": "7785a1073880cdff3c4ffba76a941bbd205ad73d4f1dc99abcaa3e145ed84264",
-        "hel_dist/assets/index-C08NUFEV.js": "003137f3bd87b59711bbe6d45b32d3cff2b30ba02536107d6ca1be519e36af9c",
+        "hel_dist/assets/__uno-B-1kHB69.js": "a910d85f4bb92b89e44f6b6813564b00850dc21b07dab5d156b8389abfa3d9c7",
+        "hel_dist/assets/index-DXz9jW8K.js": "97a6ad9e1f11db45b0cb6a61fcdeef773e281d0aa49b19198bc864b74533e535",
         "hel_dist/assets/shared-runtime-BoiJ2uB6.js": "3127cc25bcbb43d2ad7c2425b0f0c4780bbf693e8ff7f4dd581bf500a9f57046",
         "hel_dist/assets/vendor-Qf8UT_vf.js": "c8ad1578fef041b6317691347af3902518f05940426a90ab512a431b95a22b88",
-        "hel_dist/cdn/example-esm.html": "0f12fe74fe308c440a0d506c8adb07257bacdbe87d1c8999ffe8ab67ac2ff92f",
-        "hel_dist/cdn/example-umd.html": "e65a33e517e62f3a3a0570c3bb7326c476153feca66bd250ba92fe90b263a18c",
+        "hel_dist/cdn/example-esm.html": "db3cb411bdee765c6452e7855e8542fe2c5cc338b21099e29747c2ced27d709f",
+        "hel_dist/cdn/example-umd.html": "da77eba540c15ad982375ec51950d6a34de7b5d0e59ee99e8c9ed7eeeb15e98d",
         "hel_dist/cdn/index.esm.mjs": "3f3441ba540257af6c178858962389b7fba4fb919dcc133f9d7f10260aaafb75",
         "hel_dist/cdn/index.umd.cjs": "0dd75d4361f1f479fc50a218578b2dd419e7681afbbc69d59d755ee9190702d5",
-        "hel_dist/cdn/manifest.json": "8d3164652e449cfc3cd6633fd8dca66029b7639c9785917ab4aec7967fef179d",
+        "hel_dist/cdn/manifest.json": "9447d51315bf6b7942a999537c494c0f3ccf571c4d0123742c04ec111d4ce730",
         "hel_dist/entry.js": "0dd75d4361f1f479fc50a218578b2dd419e7681afbbc69d59d755ee9190702d5",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "1064eb0343ac6f4afda7821471be6993d1fb979dd01258eda800b9acd182da91",
-        "hel_dist/index.html": "4b38309c1deca7c4cd66f21d851ac92c23f51a4422db49376da93cb9dbae970e"
+        "hel_dist/hel-meta.json": "353d311371a887cc95e0c1cd0157bb187bfe3097987be077972589e7b827bec8",
+        "hel_dist/index.html": "b3e0b378e148fe4e31049ac0edfd6977d2554772be0d3ad573b0a970aaf6b151"
       }
     },
     {
       "name": "@melt-js/comps-vue3-ele",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-ele@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-ele@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "3c52ccbf13af55269875f8f9a44345936c55d871ed2753aceb7344fa34f8b869",
         "THIRD-PARTY-NOTICES.md": "b68d693a8795e2a14a69a7abfcef235b54d515584c427532a7f2d1172a4bd063",
-        "hel_dist/assets/__uno-18Sj5PXs.js": "db70ee197e59d55dfa14ea5a37a887eb4874df302f34cf3f51805bc0be1c38b5",
-        "hel_dist/assets/index-YWqevSIF.js": "b3937f798873a19d15685e8ae9ba4003bd7110e6f88adb72b178866786f509ca",
+        "hel_dist/assets/__uno-q2QWOFBI.js": "543c46bb38c2143c1366d622a7c93e50cd67f46d4f4713e4c84a0a806265f08d",
+        "hel_dist/assets/index-BuppUW0S.js": "fb050ec1c97e20a84f77a268a479a3b346044e850a07dbbd168ee48fb0c7011f",
         "hel_dist/assets/shared-runtime-DhEv-cBK.js": "aaba10cdc313d08623e409b0dabc78644e0436cb6f7874e5889568c71ed860bd",
         "hel_dist/assets/vendor-BGyHGIyb.js": "393c5c1ab685f05c5cf871cfe2ec761414ce066929a65f796c6af66a592613fc",
-        "hel_dist/cdn/example-esm.html": "ecffaa52ca8ce241169a45efb2b8287deec6259408ed59f13e632e5c624d0560",
-        "hel_dist/cdn/example-umd.html": "94a9f9965df5c2a8f641966db69e0719a7c35b6523f4f4d36c29f75facdd7dd0",
+        "hel_dist/cdn/example-esm.html": "085624c895b5fbd206fb7412bbe41344b8d2d23a3212ecbdf5c79ed7e19cf7a8",
+        "hel_dist/cdn/example-umd.html": "99de3c85e29d7646ca2373d3e89ba4e8dcd4924cb801b6bff3af6cd8153a14d7",
         "hel_dist/cdn/index.esm.mjs": "d8cc0f8eb9ad98c68b69eff54184125033dc934d32830545a66e2534657318f2",
         "hel_dist/cdn/index.umd.cjs": "616720caeebb6b9ab1ba190f29178c709207e19735b7ac64791de8284edc6406",
-        "hel_dist/cdn/manifest.json": "e8eda2d734835b11bdd0a315e5761b131df8c3cf38a910aa47f1f6fdde76ccf5",
+        "hel_dist/cdn/manifest.json": "ecc8ea8071b30f6a982366d5a7bb96ee3dc829795ba80a64ec75c711ef6d7ae2",
         "hel_dist/entry.js": "616720caeebb6b9ab1ba190f29178c709207e19735b7ac64791de8284edc6406",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "b2a8c174babfb3e4fb234430984c30888f0e5ea5954f98ab65753948cc2e17bb",
-        "hel_dist/index.html": "43aa15d37d07abd40640804d3efacc7a00093738b5b1d57cee5b192b5f6c56c8"
+        "hel_dist/hel-meta.json": "bcde8c3249cc8c7170003c89e585141251760b28dfc59eb4eb8733eef08b2b33",
+        "hel_dist/index.html": "675b2c55ce1ee0a2421a9aab5f140462533c12628d37dc1ff89efe0809cbf78d"
       }
     },
     {
       "name": "@melt-js/comps-vue3-erp",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-erp@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-erp@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "8c2d48f187f64325cc5edf974e0cbbf5aa73d316ce820d5675e3a9e41bbe6cde",
-        "hel_dist/assets/__uno-ctA_9BYC.js": "67d33a18cbc9cc6958c16c424ec58c8be0d9c4a688a0ebc868aa394be74784a8",
-        "hel_dist/assets/index-D0cWul8w.js": "cb134ddad7ed5eda68a2c52bb6b601a36c2e6da81090a0a64b9321aeb443e96e",
+        "hel_dist/assets/__uno-JeoMr-eY.js": "96699bbfed797af169ee12284fe319b7dd9d47b7e984a8031ebf384078689e11",
+        "hel_dist/assets/index-BHBMkTrO.js": "1c32b5dd3519a24f7ea0a132b59378bf89e3c11fac07eab5d60763ca35516711",
         "hel_dist/assets/shared-runtime-17rfS2At.js": "5430e3a2622e2bb22b9bad5f185138d1db3644557a21ce843367d0e80f0bc788",
         "hel_dist/assets/vendor-Dgk8SOGf.js": "ceac89db226e26d43d5c4c55ab66ca46ba2fc06191067b75169ebe7cef181151",
-        "hel_dist/cdn/example-esm.html": "b75f5e91899881ef2396edf28978902df5c82a625cf83458426ba10f8fa925c3",
-        "hel_dist/cdn/example-umd.html": "736af269b8955135963890a6a389f978bc780e56375a07c86793db8a5ab91cc3",
+        "hel_dist/cdn/example-esm.html": "86bb79589edea7b30deb9a17854074d67991bde8783cfca8e3bccd8a331dd1d2",
+        "hel_dist/cdn/example-umd.html": "06bc551cbe598a830a5d856f4f23f131d01c0e43e3f32ddb26add7a81013b7c4",
         "hel_dist/cdn/index.esm.mjs": "1481a5d6f5991e8b870a84d9f2a1208b5e5ea2b24dadbdb351a79c100c14d325",
         "hel_dist/cdn/index.umd.cjs": "ba96c7a25688a4bdafc533a0350c0421bf9f1f4f5fa199e44b213eb24978dbab",
-        "hel_dist/cdn/manifest.json": "d220d23353c140fb4397e72cdf535a962ad9a43f44f10693fab106b342cc5cc4",
+        "hel_dist/cdn/manifest.json": "1848287dfca8d1cfb24a9e998165b08ff6541f3aa2fa216f0d4182083e583bb5",
         "hel_dist/entry.js": "ba96c7a25688a4bdafc533a0350c0421bf9f1f4f5fa199e44b213eb24978dbab",
         "hel_dist/favicon.ico": "62f8772f5253af0329949cd5e99ac57309749feb1475c76343b177c78c1277a0",
-        "hel_dist/hel-meta.json": "f2298bac636b0c08d8589f18045d2eca06b64f13080e822ad5760ea975e8af62",
-        "hel_dist/index.html": "9989d7a2673bc569aa96c897e5cc4a61071ac45df16ce971d06ebe6fec2ffc95"
+        "hel_dist/hel-meta.json": "20ded8f03ed91d940e23592a62a4e0470702b459e8e747d77fb141246c31141c",
+        "hel_dist/index.html": "b4f41411a17baed4a53d488d177ccd9a8cdbc8211ca91a0be8e3cbd7e6c5b662"
       }
     },
     {
       "name": "@melt-js/comps-vue3-fin",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-fin@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-fin@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "9f9f162f0680998dbc1f0cd124fd85e6d82bc88b48f12580c3407876ae48e430",
         "THIRD-PARTY-NOTICES.md": "3bbfaad682474b927de727319f74d01b124cc7ff8eb57c0fef6e0d43e0950931",
-        "hel_dist/assets/__uno-B7OdPy3k.js": "482e3f9553621511ffe5447e9f9ef7d6c5794566b3d30301f28d2801562bef06",
-        "hel_dist/assets/index-BtNtHu1v.js": "a7a7f438bb91a445417344c41b9bb408d03cbcb0974f3f24cac7d9b075327599",
+        "hel_dist/assets/__uno-BOwgpjDM.js": "03ac9ce044192b6e7389ac1e4ae9e1e8d9f971645cc67bca86d043eabaec352e",
+        "hel_dist/assets/index-C3tHDuLH.js": "f7e4692e9f23e10526406c6814d83b6624544898dff4e56bebe06695f8bb8556",
         "hel_dist/assets/shared-runtime-eRqOvQUy.js": "176f8de7b37ef0c4cbc3b9fc6963a1d48ca6eda832e1b671bc2d03097287abb2",
         "hel_dist/assets/vendor-Dgk8SOGf.js": "ceac89db226e26d43d5c4c55ab66ca46ba2fc06191067b75169ebe7cef181151",
-        "hel_dist/cdn/example-esm.html": "545141f052cee88a912150116355e7a5e2bf1299ca929af6928bcfeb3d2ae66a",
-        "hel_dist/cdn/example-umd.html": "db96c60d9422beebcddd4558c8503060af4f942365ed85e2dc93760336366646",
+        "hel_dist/cdn/example-esm.html": "74365c1afaa331f970bdd1d3cd915f58adbe78b2bb7f1e58ee5399439b53be4c",
+        "hel_dist/cdn/example-umd.html": "9803bab03bc017399d598e346a6f0fc6a85d04deec439a0e054d0c19c67a4189",
         "hel_dist/cdn/index.esm.mjs": "4808ded921a81d8a67291add4079458749712db56072da8aa4f11492a6807378",
         "hel_dist/cdn/index.umd.cjs": "60ca1d4e8c18c81ce686aa45a9592c3333a788203a732fcc5e2ce11681de1fa1",
-        "hel_dist/cdn/manifest.json": "0803312376cf90614a4d2e149c58ee68c6eb74f0088a471a0b04c7e70af17332",
+        "hel_dist/cdn/manifest.json": "27adc058779f5690747e2d930a4ae61b5828ab0c70f1fa15f747d0bb47df03e7",
         "hel_dist/entry.js": "60ca1d4e8c18c81ce686aa45a9592c3333a788203a732fcc5e2ce11681de1fa1",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "ac4ce435625bfefa449ca70492253304dfdbd11de4088ef4107e94a0acfc8482",
-        "hel_dist/index.html": "920c3c9f1a33acb9cc24c41721ecfda7b6c433ab36c8eeebee4a223bb55ed5bc"
+        "hel_dist/hel-meta.json": "a6b97d554f8e21f535b81457fe7e06d7241cf0062fb7fcf317e2299f27b9edb4",
+        "hel_dist/index.html": "650cfcc96c4770c4977f5f68bb7cec6895b66a71e11afe6af10bc8b1f3fb6c52"
       }
     },
     {
       "name": "@melt-js/comps-vue3-iot",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-iot@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-iot@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "9f9f162f0680998dbc1f0cd124fd85e6d82bc88b48f12580c3407876ae48e430",
         "THIRD-PARTY-NOTICES.md": "485410e77dbc542e62fd3ad4fec9e8515dd8bcbc460c2afcdd12b8bcac293bd1",
-        "hel_dist/assets/__uno-DHJTCVTB.js": "f01535fcbee98de0447bce47bc0145ba2de5b7395de1eb0f04061fca5784a67b",
+        "hel_dist/assets/__uno-CDr_9ij2.js": "275c82a11e34ff78af7d58a4e00527bbc8ea33c01792e14fe2d6610c30f4d17e",
         "hel_dist/assets/components-topology-Bv9b_x8W.js": "3f50c0d8324aee2bb9a967ac818b27502494d6f550f400593f1227d63ec48c87",
-        "hel_dist/assets/index-BKh1zpIp.js": "70d50790b58afd124a578d9b7e3da655553ebeb18a19cbd5fbdda36a4a500f89",
+        "hel_dist/assets/index-veFLo8Ec.js": "d3c12b688b2e10d7df098ea19c4c06abca3f0a1d61a60cc6fbbdc6d0e1eea072",
         "hel_dist/assets/shared-runtime-B7tbKMjx.js": "f7c9887a2e7c156d4a215f1421c1641b158fb6e7a9c1911f86c05497da06e254",
         "hel_dist/assets/vendor-Dgk8SOGf.js": "ceac89db226e26d43d5c4c55ab66ca46ba2fc06191067b75169ebe7cef181151",
         "hel_dist/assets/vendor-topology-DEwOWdnI.js": "d0f2a3ab7463dadf4a0848cede7a7209f8031a5c6dcc7e97b8215f37b7ec8a77",
-        "hel_dist/cdn/example-esm.html": "5c68f4fa8f439b25255fa5a7d10b1da184ab8688d3a53d7d6fd2d75e679fe23a",
-        "hel_dist/cdn/example-umd.html": "731bfe81976e3b7b8196093ecce0e5e3d04880bc7e53a54e1390eeb3c11bcbd9",
+        "hel_dist/cdn/example-esm.html": "dff2e34ff1891c9e247b49709daf035b064ae47fe07245677007ba48654f0f8a",
+        "hel_dist/cdn/example-umd.html": "50ba7ca7b3786d73735ca6a151251ae038946dbc509dae0eee89ce24a6632c92",
         "hel_dist/cdn/index.esm.mjs": "2103e20cec174c72c2e97f526baa34906d96a7f27542aee5ed7150fc7887f7cb",
         "hel_dist/cdn/index.umd.cjs": "7904a03ede14e3da04bfa00ed6579dd9b2dc96747012635ca8d451b89ef3130b",
-        "hel_dist/cdn/manifest.json": "7896c43c7bc55fbbb25117a3fc73b81344486b59118cbc5a837625eb02e753ec",
+        "hel_dist/cdn/manifest.json": "7ec18ca808d86493aa64392ecef254e4a761de52f868e95448f506567d97e853",
         "hel_dist/entry.js": "7904a03ede14e3da04bfa00ed6579dd9b2dc96747012635ca8d451b89ef3130b",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "7cb82a49a84e7f1752b09fbadd9f2b695f91b216f952d003e5a21e61991b63c0",
-        "hel_dist/index.html": "f5030f5a5993584a7785001b86060b50672c6de0bb6cca4908fef767609e6378"
+        "hel_dist/hel-meta.json": "6ec09a8c348b35027a116beb0639c54fe120895d0211369a065dc65ef302b14d",
+        "hel_dist/index.html": "c85c8b38343d40c437c0611adce5ebaa79de9cbdde4e55ad6d10e2e29c21ebc6"
       }
     },
     {
       "name": "@melt-js/comps-vue3-math",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-math@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-math@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
@@ -1278,18 +1278,18 @@
         "hel_dist/assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b",
         "hel_dist/assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa",
         "hel_dist/assets/__vite-browser-external-BIHI7g3E.js": "82507b0bb9ac4affaeb17c40968d830cbd6d14a2ffa04d8994faf1a78e58e1b5",
-        "hel_dist/assets/index-D7VAHGlp.js": "208f7b7b3c17bbff5efe1f50469db9971af6d032e0f504d5e293ae8941b82288",
-        "hel_dist/assets/preload-helper-DwNkGqls.js": "4dc3fd60f99120a9697d586bfdfeada284fc39e362af37c4b3723c32361af388",
+        "hel_dist/assets/index-C2-yDlrY.js": "27b4cc96c2aa0688ef7acff5d0d0deeb8fefb53bec439e93bdb5405fdc43f203",
+        "hel_dist/assets/preload-helper-ZTR3Nue_.js": "b32d7d98e33e7dd81911ad12d13994ed2345c7a5a49390fa457a37f91772ee0c",
         "hel_dist/assets/shared-runtime-Cd2_1M-f.js": "23ba9eeaff81494df2da0cb8af1442f2eec29d1e4bf514f06f77351628af3744",
-        "hel_dist/assets/vendor-C9WVQMEC.js": "12fc604a42e8efc1aa2d03163ab74ad11791b77d503fdc3967cc82a3d81e3dbc",
-        "hel_dist/cdn/example-esm.html": "7c1e1c2edaf9d02cca7599696b69cae42406c6d0f750261d2b8b23e0b0c216ef",
-        "hel_dist/cdn/example-umd.html": "87aa7ef8e2803c7a6c5daabe3522588eb30853a956482687e415cd840f124da1",
+        "hel_dist/assets/vendor-C9JuQVjB.js": "0d002e5044ff54d2c5beef5a8e757f4423f1cf9a33cf257683fa33a39ae6665e",
+        "hel_dist/cdn/example-esm.html": "3b4ebebb8165c2334b079047b19f1410c435c5df7e55b6e2366639288914f5ba",
+        "hel_dist/cdn/example-umd.html": "31fa31ba1f024847e9b8f66ee82f45578311552196529bba64fef5a5f1a1da3a",
         "hel_dist/cdn/index.esm.mjs": "11152313c7e54416aaaa6b6ba97e93b933a01453434c89ab5dc056d12bc2be43",
         "hel_dist/cdn/index.umd.cjs": "761484baf38e4258d182a11d6687fb89fe9c1340fe650784354eb595388e0511",
-        "hel_dist/cdn/manifest.json": "ccfba57f82a0f99a3dfb9baa72dfb605947149250f0df99a4c45b978060f73be",
+        "hel_dist/cdn/manifest.json": "7234e13e9b13e18b3e9976a6d21e2e637e14dd34a046081318c249edf4971a74",
         "hel_dist/entry.js": "761484baf38e4258d182a11d6687fb89fe9c1340fe650784354eb595388e0511",
-        "hel_dist/hel-meta.json": "0a584288586facd1ac3e4e7495bb19fda0211710c308a0e48262e1d6fa9ed67d",
-        "hel_dist/index.html": "7f7c8685a37b042288ba708bf83e4611aa705ab5e9a4a925cdccae505b0ed294",
+        "hel_dist/hel-meta.json": "670d44b27288f599fc532ccbd4a1f763e40605221a17dd1c3ebcca787a360fa8",
+        "hel_dist/index.html": "53424be4208b6461c0ec941db331fde78978cf8c2df0fb41376bcbe8a58a5927",
         "hel_dist/licenses/GPL-3.0.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
         "hel_dist/licenses/JSXGraph-COPYRIGHT.txt": "1f5461f8a0670654f320374367eb92bdfb2dffd07333d33a4bad5083c7e3a07d",
         "hel_dist/licenses/JSXGraph-LGPL-3.0.txt": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
@@ -1301,97 +1301,97 @@
     },
     {
       "name": "@melt-js/comps-vue3-med",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-med@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-med@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "9f9f162f0680998dbc1f0cd124fd85e6d82bc88b48f12580c3407876ae48e430",
         "THIRD-PARTY-NOTICES.md": "23328db2dab44b8dbeef60b36b8e9a975ec2ee2005bfa3bf2cd58401b2cefadf",
-        "hel_dist/assets/__uno-Bs7AJkbg.js": "2d648b93b07464fb4b35d5a161287548e806ac36febc2859fa386577821b6f57",
-        "hel_dist/assets/index-Dgh4o1MG.js": "438c406feb04228ec664945510393f393a21bbbbd884f761824b830beb98b23b",
+        "hel_dist/assets/__uno-CwnvDK3L.js": "07948777a97fb807f9d3c29812f01071c0df69a0f491983f8d1fe3fbdfa20862",
+        "hel_dist/assets/index-C9ByjVL6.js": "727b8b186aee64a403e2b0d94691d51579156278c304c198c50c83c1f0f03b85",
         "hel_dist/assets/shared-runtime-UfabnGqj.js": "ec2a1607de1e240cd23a4a35584abf036013d62e79ad91cca73cea084483e4fe",
         "hel_dist/assets/vendor-fNaPN5bN.js": "84cec176faf10240fa545501e0161b8ae4ed2f399d4523becd20772e63c5aaf7",
-        "hel_dist/cdn/example-esm.html": "f6a36305664885c3320615e0323b2409234e38eb888f17cb299c9fa72b3c6a24",
-        "hel_dist/cdn/example-umd.html": "ac06f5fdf465004edb38bf29149779387c416f323c9150716e0c1b80487fdf5b",
+        "hel_dist/cdn/example-esm.html": "205ecbbd0955626d0cd994a01771f60099f3578a909fe09df204dedb6fea393b",
+        "hel_dist/cdn/example-umd.html": "121272ea7e5b79d5e26b5ae9dcfa045d70319ff95b129b5362e0239c95e36238",
         "hel_dist/cdn/index.esm.mjs": "2a3e1cd06da702506e7349d90226511e27ce5c60a5f9c86eeea06e43e84dea4f",
         "hel_dist/cdn/index.umd.cjs": "68533ff24f31da5f797139f0a1a958c01b215ef36a212f8688a5e2a9103cfa47",
-        "hel_dist/cdn/manifest.json": "0ef166f3083f4b74d5d50c979482d7d79431396aac8a1c92a7dc4a7bc60a65f0",
+        "hel_dist/cdn/manifest.json": "eeca545365d82b7b1901ef03453989d7da92bc0aec7f1dc90305f5befa029290",
         "hel_dist/entry.js": "68533ff24f31da5f797139f0a1a958c01b215ef36a212f8688a5e2a9103cfa47",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "e126f7a6f87944b523b8fe0904f54368f336839fe294c77910506588fc85cc16",
-        "hel_dist/index.html": "0d717b01a7256527b5001e26d40f39c6d8263b1bd66dd1c0900a1072c71d07ca"
+        "hel_dist/hel-meta.json": "4c4b32b908b4f2b688fe0f4e77ce1dc20489f1addcfee362fb5afc3ad6612da0",
+        "hel_dist/index.html": "7d39b4ee8598506d0f8d073ce94dd6346d21cb45c64176211944d1076888ab7b"
       }
     },
     {
       "name": "@melt-js/comps-vue3-oa",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-oa@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-oa@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "54b548ed75aff213fa8c6216c36c35e188891ca26b95e819479d3d0c0884e068",
-        "hel_dist/assets/__uno-D3C0Aryb.js": "023c39efb9b1758bb817eb7c9c0029e608a09945ad97d4e07f8fa862de5c91bc",
-        "hel_dist/assets/index-wuZVZDZJ.js": "aa45d830c8cbc57068c52e11faadbf5756dd948be7bb61024adee2f240c25fe2",
+        "hel_dist/assets/__uno-BINhXcim.js": "54e044c261f691d47068a0f91e2747d31e1827806fc6bb75d8da46a1e3a69441",
+        "hel_dist/assets/index-DTkO-V7l.js": "b3dd4475688da90a12604dddfb76e73272d5f8c0c9afefabed8fa24f7e81da2f",
         "hel_dist/assets/shared-runtime-BghYPk72.js": "553c2fc8fc5275d5accb4c7f6a32afabbce1886b8956b454f88529346eb4dd9e",
         "hel_dist/assets/vendor-Dgk8SOGf.js": "ceac89db226e26d43d5c4c55ab66ca46ba2fc06191067b75169ebe7cef181151",
-        "hel_dist/cdn/example-esm.html": "6fc4a52d4f4127284fa6fd260144fb34a5fcfd9ca3b928f5f5fa993d4097d467",
-        "hel_dist/cdn/example-umd.html": "110cae4c3d1e0d5c2b7f9709723dfe25072ffd03487b5e4daf8c0ce8edb9c449",
+        "hel_dist/cdn/example-esm.html": "e914dc40cba37559d60aa1810cb80adcffe4db14d37f0d181796deae9c090dc1",
+        "hel_dist/cdn/example-umd.html": "3ee3bb6265b60da2cbdd901e050dac40af2776c380330a1fe9a4ff3f66210306",
         "hel_dist/cdn/index.esm.mjs": "f38a251e9ba2b08a5e9ff6f36f7c7e511ca6bb400d3305459f260ae7c783375f",
         "hel_dist/cdn/index.umd.cjs": "f5f8d86cce98bb5308088f71abe30159f3a488516509da64b17ecec9117972f8",
-        "hel_dist/cdn/manifest.json": "d643a0f18b68f1d001d2400867fb3f351e64da884326a31f19019e335000df44",
+        "hel_dist/cdn/manifest.json": "f8b0b66443c98a0af81c64c8a00e673f51a1164d878ca3cadacb6b9732e48bb1",
         "hel_dist/entry.js": "f5f8d86cce98bb5308088f71abe30159f3a488516509da64b17ecec9117972f8",
         "hel_dist/favicon.ico": "c0fd4de19cb9525bb22a62d9972df5d81396aa9dc8e1b7b9c7035b0ef42a046e",
-        "hel_dist/hel-meta.json": "feb27b698da50ff13092a35e11447426b423124ebc0be03963177b17ae93e192",
-        "hel_dist/index.html": "e35191c72f96ce7503757b5385323c5d3d11be88e59e46f7c8c406ed0220f29b"
+        "hel_dist/hel-meta.json": "03163cb3d5a24e08bb358f29c606ac3ffb33f24ab4f54c696cc57f7e2239ae17",
+        "hel_dist/index.html": "1d7ef8da266ae20edac88421dbe29122f91e08da3ecf0a603b0f5b3d08cbe1f0"
       }
     },
     {
       "name": "@melt-js/comps-vue3-vant-pro",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-vant-pro@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-vant-pro@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "8a395be7b7473341f1b6b8f46eefac0da33122dda1f8d61b3b85def6d70e8ec4",
-        "hel_dist/assets/index-DXb76GvG.js": "119fb8429142bc82d5c55f3c96bde17e1b7435a6397ca793e5b72110d3b3812f",
-        "hel_dist/assets/preload-helper-CQyl-hiC.js": "3d22607fa493079d05cb348cb331094b9bc494c7ce57318590eeec5c2e966c01",
+        "hel_dist/assets/index-BgKtcd26.js": "b31f2a64ca63f7f0c36d243b9fc5bd5511e7cf11828da9ec379b3d7d37b24561",
+        "hel_dist/assets/preload-helper-BY86t3Mt.js": "87b713d6c5103d98fb40f04ac21d05306ab2ea44059d79d69d8f0f93fab14414",
         "hel_dist/assets/shared-runtime-D668nHVp.js": "16505fd2a7657e1bfbbfff4e3e9c746ec3ec4f2fb67f7fd8f0fa88518819c42a",
         "hel_dist/assets/vendor-Dmh0AoIo.js": "373cece41b0ce2b304619ea4c5e3a2c14ab9dab933c80763eb0fec254a287085",
         "hel_dist/entry.js": "c4063f8ca98183f47195695dba9a42fd41c87ed6abdd5c9c53d2da6451ba4d5b",
-        "hel_dist/hel-meta.json": "de33da9f380affd7ac0abb4ab0cb7779061e8a71a0343b84912c59a3873412af",
-        "hel_dist/index.html": "d2824f608a98b569d217aaf858d2900ee04626711af079a6a612e21601497b38"
+        "hel_dist/hel-meta.json": "516b8b4ecda49cb92bec2ba3d8f8f508b6a7c81676eccefd6bf9528c673503ec",
+        "hel_dist/index.html": "e6c68d60f84bea86c952a83c366b817f871bc7bfa2b3701acc1a7ca97f362e7e"
       }
     },
     {
       "name": "@melt-js/comps-vue3-vant",
-      "version": "2026.11.28",
-      "folder": "comps-vue3-vant@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3-vant@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "e5734bf98b26047a62fc3643c707e22f0af85b91998803592fc721acee26ab65",
         "THIRD-PARTY-NOTICES.md": "1770cd59f1a4bb94f01a8b9b0d07f376dd4122f349bed6d8266abdd3f87dfd58",
-        "hel_dist/assets/index-DJyBrOIU.js": "4439904ed3f6859bcf7233fef807b9c6068305ac51b16ce47abe9baf9df26a9e",
-        "hel_dist/assets/preload-helper-DPRAyH8E.js": "cfcf0084165ffc39744727c4a6c1e777d1d78f4d7a236c238288db96744efeda",
+        "hel_dist/assets/index-BuwItSAQ.js": "01540e0daeb978b54bfb91c3fb2a1ab276719f6573ee048482f257c9316ded16",
+        "hel_dist/assets/preload-helper-D4gw6roc.js": "a01f0f7b5b526cc1f6e63211a6b023864d7f604220cdd260148fbde785690b06",
         "hel_dist/assets/shared-runtime-BV8Oig6u.js": "26ce4b0316cbbf2c66312de478e914dce954c4d5a31f2d84b917aacbad639b84",
-        "hel_dist/assets/standalone-DeQFPeN6.js": "ba5e26276e4e38825ab4eba707d5e65487a5f5b53adcdd4340cf6e7ea7c17d30",
+        "hel_dist/assets/standalone-eVWkNM1v.js": "2fe7c565da4332bfb85d525a7fc031441e1fe135a1cca7ee14f92333cff11ff4",
         "hel_dist/assets/vendor-BmaFqEDl.js": "f6d76c6e112d41580805b5cc03d43f258b0066699dd9031a5a1fbb30cf82c153",
         "hel_dist/entry.js": "adb15e1156654558c3d3aff66201be5ab3392cabdf71db4a039a79009f63a3a3",
-        "hel_dist/hel-meta.json": "301c708c43cc21a71ef8e6e49b2733f27021f6c128e5d5e9c8fcb7927d41de25",
-        "hel_dist/index.html": "42617a196ba2ff009d2fd9cf2fb89eeee732d2c723120c7a529d7d0bc22ede1c"
+        "hel_dist/hel-meta.json": "d020e52a6c5e0d84f97ae7bcbb3b51d8d420ae201d2b3489cec91aa8012c6655",
+        "hel_dist/index.html": "e0cbaf53f14afc11b307fb9e57b074b15eb7960518c69dd92156d6ae3f0386f7"
       }
     },
     {
       "name": "@melt-js/comps-vue3",
-      "version": "2026.11.28",
-      "folder": "comps-vue3@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/comps-vue3@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
@@ -1687,35 +1687,35 @@
         "hel_dist/bilibili/winter-5/f569be6834a5968c038bcc0fb0403f8f77e24c18.png@1c.webp": "fff9f92d97be8ab9707ed97eb70de6a5c6f195d4484f5b80db454e280f1ada9e",
         "hel_dist/bilibili/winter-5/fbfeb5de7e41fd1e888fca7ac76cbf2f8a42f3d3.png@1c.webp": "343d12755b905c3890375bdb99845f456b36d3c28625130883502ee01fa8e221",
         "hel_dist/bilibili/winter-5/logo.png": "bcaebad4f207236dc9e316491eadc26142ee5bbf4a4c7a396d35aeef38ef2006",
-        "hel_dist/cdn/example-esm.html": "58af442458b710ff8e9b41ca15fdd6edd6683fd8b1fe21a46a01ea9aad4e0208",
-        "hel_dist/cdn/example-umd.html": "3d77059dc3220f27fd5f509c1588a1ab3a99caf63c1b73000e6a21cba1cca68a",
+        "hel_dist/cdn/example-esm.html": "70caf81513fdaae35ad83726ec8602fd4e6a48e7c02684bfd927d2262af9383d",
+        "hel_dist/cdn/example-umd.html": "a5e8ea75f9ca3ca5b7f6d791251b42755418080018ce829c9926a8a9cded0198",
         "hel_dist/cdn/index.esm.mjs": "77b8632ecfd35fb6506aa0540e66da0bbfc70072253b5a76a86772ec8d0f288a",
         "hel_dist/cdn/index.umd.cjs": "ec8d9cfb4765338a31412f39f910ff518b1ebd877da9658ede3ba5f620ad9a69",
-        "hel_dist/cdn/manifest.json": "be964cfa3491ce8306feb99feddb60c352cba3bf0fe978c801fa0bb3958f941c",
+        "hel_dist/cdn/manifest.json": "e80500d5fb00706447f199c14b2c0437c6a20d7ab38b5d145c91963e304236f7",
         "hel_dist/entry.js": "ec8d9cfb4765338a31412f39f910ff518b1ebd877da9658ede3ba5f620ad9a69",
-        "hel_dist/hel-meta.json": "0da04c2018679c2e1d9fc37963149ee1726ce81506e44eae3e6f5a62aead110d",
-        "hel_dist/index.html": "2da591b6cef9108151046e53ed4c94ecb4a5fa6007bfdc319e2b2208b4f5ad33",
-        "hel_dist/js/app.2e7690cc.js": "6375c4d613d7fba617272d92c7f5165083c02ec5cef525c522445889f8bc994b",
-        "hel_dist/js/libProperties.d0f9a0bf.js": "a84f7bbaacadb53b1665ee5f18b4ffe588e74eba0b58fea9783a2a9c4c24dba3",
-        "hel_dist/js/loadApp.9ca7df25.js": "754caa827d2d23db7604cfd3bb38db5058564328dfc2e2b17f5fb6e05f80b96d",
-        "hel_dist/js/runtime.adf08eb7.js": "43cbffcaebe69876958d43ab14d3de21883aa0831ddafa1ec5ae93589909ac7b",
-        "hel_dist/js/vendor.fae79500.js": "3d8e66a1ee344608aafc0fc9aa41e6777ca73580e8befc8678fc6a13091b3715"
+        "hel_dist/hel-meta.json": "b68042994ced1afc3fa4c75c9af1791ce721e1e13a798ccf7b90cded898915a0",
+        "hel_dist/index.html": "3e3ca22253df532a84f6be9ea509751eb56e9b55c7174612c6f1f119fdc69585",
+        "hel_dist/js/app.9a661bbd.js": "d700b2289c82135f769e4593058ec4cd5f5e973b176c09cdc25af7d838def96a",
+        "hel_dist/js/libProperties.4f8d40e7.js": "993a695d715146bfec647e35c6c5d9b7930f084115785b21cb71fa55637e1541",
+        "hel_dist/js/loadApp.53d77efb.js": "c9525317379ab29ebc6c7dadbd709a6cc5cd344a5ca23ce9b5e20538175f58f4",
+        "hel_dist/js/runtime.8453fa57.js": "508b77349f74f5388b7b154046e3664b13b119a6d7bd43a67de14de2981a46a2",
+        "hel_dist/js/vendor.c5f4c00b.js": "4a320733627f34e4a441b19c9ae2b6423ddb696d815e1f0e1aca008d4537278f"
       }
     },
     {
       "name": "@melt-js/libs-core-react",
-      "version": "2026.11.28",
-      "folder": "libs-core-react@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-core-react@2026.12.1",
       "outputs": [
         "dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "7a85dbd902fac3dcf40dfdd96276d118ca1f433f73436951052254c2c1bfbda3",
-        "dist/cdn/example-esm.html": "530c936443ee0bcf2287daa378c55757d7d1641e5598b978eaca19fca99f6e20",
-        "dist/cdn/example-umd.html": "6ed04e51d5ec056ec4c841aeb8139251076877bb48f63f0333b69cd2d02672fa",
+        "dist/cdn/example-esm.html": "92d7edee8c09974c4699447214591a572b99a5e7f256f2bea4ee5258e5ca4922",
+        "dist/cdn/example-umd.html": "580ee6360265dca3cadc063595d3742d078c8134dcef0360fad565b5afd520a5",
         "dist/cdn/index.umd.cjs": "729b1406e96bfe0ebe1f223747504c350f8459626a75f1f6c2586de4cfc32f23",
-        "dist/cdn/manifest.json": "365f1946bc7566b6eebc0012612dc158924f8b05af3d2f4bbe4f2943c0a5400d",
+        "dist/cdn/manifest.json": "e2e93418b47aa262080d62a9e31369bae75bd00280eb4c8052239dc6d8a61c9d",
         "dist/cdn/vendor.umd.cjs": "5c17eb3ce29335b69774f76bb53a848ecf59fec32bacc894dd17ee1606f17992",
         "dist/index.d.mts": "975d0eee3c070454a1c3b783d4572e826ab8c78a508174385e01c063027be004",
         "dist/index.mjs": "33a03ce936ca3a98c9cbcd654aca2270af44fdfb207717e3742b06a02c928d7f"
@@ -1723,18 +1723,18 @@
     },
     {
       "name": "@melt-js/libs-core-vue2",
-      "version": "2026.11.28",
-      "folder": "libs-core-vue2@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-core-vue2@2026.12.1",
       "outputs": [
         "dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "fd49d3ce5b963b2fa5aa8e97d6881275ec18e465c54583ae12d928f80f3366d0",
-        "dist/cdn/example-esm.html": "c727e83209401c16fdb89518704760a1d547002da94d7f3b3b5835a69eebeac7",
-        "dist/cdn/example-umd.html": "8e760d887f430a50f25da3ab6084fcf20103744b74151dabfc79c1a24e265f3e",
+        "dist/cdn/example-esm.html": "8ddd8691af2473b46158fb1455b213f7bb38e198d224f1d7186c305cb7ca5497",
+        "dist/cdn/example-umd.html": "e5fcd3391249260cf9f5aef41ccd5c133c570566a519fd029c160da779200053",
         "dist/cdn/index.umd.cjs": "b1075244df2a0b9d61ee985e54d14d05d4183f82d975a5f5a8600974b540c040",
-        "dist/cdn/manifest.json": "30029ef247170d63014cb3faa2ae783d9d74f6684a3001b0bef4dbfbdd02e106",
+        "dist/cdn/manifest.json": "0722f9ea2118ff71ae5e212f70c60e1a345dce469b91a80059deda3b7eb05e71",
         "dist/cdn/vendor.umd.cjs": "dc9f130d0332fce264c0501b8562ccb1a2882248f1dde0bda6044795b24f154b",
         "dist/index.d.mts": "6dfa867d042b31eb6273a79e50f1bef22b5db9b796c43ad91ab96ed69d255aed",
         "dist/index.mjs": "ce75ab893541cf740edfc49c4e3a70a2479fc3e5ed1c8862994889652aa325c9"
@@ -1742,18 +1742,18 @@
     },
     {
       "name": "@melt-js/libs-core-vue3",
-      "version": "2026.11.28",
-      "folder": "libs-core-vue3@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-core-vue3@2026.12.1",
       "outputs": [
         "dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "725a1a0983d45a41ab9ed09e55587ad80d01fb573d4aec9965e3e2dfbdeff5fe",
-        "dist/cdn/example-esm.html": "6b804efdc7a4af7bc93f2b67bd39c551354866f99d14a595fa304e21e63aa2b8",
-        "dist/cdn/example-umd.html": "44a008ab543426797e5396a10cf3a9de805b0854b0ac97d9500cd9e886ef46ab",
+        "dist/cdn/example-esm.html": "7497774a93076e250e9926ce26ef12a7c4f7ae69f27535303c9d88d193ae0d38",
+        "dist/cdn/example-umd.html": "4b160a04e5a6137c6e11811cc12ca2e7708ebedbb5c2cb8dcbd51310103c4f6c",
         "dist/cdn/index.umd.cjs": "d7df19ec4ae46bd85537b1b6568878f844e40194a91c5a278df5259384179040",
-        "dist/cdn/manifest.json": "a9e2e3b43a534c330cedb2f139b7f92d9d7a1e538f6f2c2008e9d2e0cffa01e7",
+        "dist/cdn/manifest.json": "2d830a2e196d5f5593e32167b3583f702e6fac558bb7123a36001fc57d55e754",
         "dist/cdn/vendor.umd.cjs": "d911610fef8f8e339d7128ffd642c1e47822605107b1f53c900a2933195e80e6",
         "dist/index.d.mts": "199d18d033cda5a661817d1eb36f373b36baad5bdd36cd5cafcf121c50586ca0",
         "dist/index.mjs": "fa0649aa00334f5eac3e0b859d94de0b3f2d445855daa7b8ffa021639e1c6a69"
@@ -1761,8 +1761,8 @@
     },
     {
       "name": "@melt-js/libs-fanh5",
-      "version": "2026.11.28",
-      "folder": "libs-fanh5@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-fanh5@2026.12.1",
       "outputs": [
         "dist"
       ],
@@ -1783,40 +1783,40 @@
     },
     {
       "name": "@melt-js/libs-lodash",
-      "version": "2026.11.28",
-      "folder": "libs-lodash@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-lodash@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "3c52ccbf13af55269875f8f9a44345936c55d871ed2753aceb7344fa34f8b869",
         "THIRD-PARTY-NOTICES.md": "6385035575e770915f69747851cc251dcbb8d2ec74c8f2bdc7d8971d89bb2df5",
-        "hel_dist/assets/index-DzAC6evk.js": "f7c3f8c0f875c2920f434375486bd86dc83821e8da64b04524e87843b1dd2316",
-        "hel_dist/assets/preload-helper-Cze-1KZ-.js": "706e36c7250818b312eed0ddd879f0b454f90282dfe006d0404e7f6066620d4e",
+        "hel_dist/assets/index-CwoWcERy.js": "abd0f83b34469d05b4e80226412313bac407440e2c1443deca96bb227fd2b094",
+        "hel_dist/assets/preload-helper-B0dWRjKp.js": "0cb13c7a1dbdab9497222c687745ed57ed4cf8958c718bf68a7f156f95434597",
         "hel_dist/assets/vendor-B-hfKpnX.js": "641efa88a63840f408b2acd3d169b92224a53135938a0ca37fc08ca454c7d52e",
-        "hel_dist/cdn/example-esm.html": "33041111bdef5021112ac7a27c849b83f233b5a892dc8744a36cbc4281f72633",
-        "hel_dist/cdn/example-umd.html": "013d19f15cf1461cdcba6ff6f59b22db35b403fa17b2f14478348c1875eef79d",
+        "hel_dist/cdn/example-esm.html": "f3a7f999af804045f9cf63f44eda9deb1c5901fbd508e6f701a47261c4756935",
+        "hel_dist/cdn/example-umd.html": "0f3d597d96d0fcfe164676c540cf51f9d13970c322431c6ec86de945c66326aa",
         "hel_dist/cdn/index.esm.mjs": "ff3ef6a4dcd39771f2d2217b02917bd94b907a81d44c6c41edb40c446a6915df",
         "hel_dist/cdn/index.umd.cjs": "3f1e7528c4ffcfbdd501444464bacda69eb81e6a957509cb8d2919003d7ff0b4",
-        "hel_dist/cdn/manifest.json": "2e5408dda5fb047e333becff2fbc3952ecfd836e00cf649f60ff3056f1720081",
-        "hel_dist/hel-meta.json": "b5f7882342a1b97f6e75a3fc6753608696fd33cf6d7e3728b55cd4c629f1214c",
-        "hel_dist/index.html": "9b9dba3aa1a14496137e33526ac9f8a83799aaa2822342e1431f02ec4312bc2f"
+        "hel_dist/cdn/manifest.json": "e29f80bfbdaf84508ad66702ef299974eeae6686418f7006b09fc5a06fdb767b",
+        "hel_dist/hel-meta.json": "c67e79a8f03e9660a2809a1f49afc93d10edd5dbe3f5588a30c61f4997a03d05",
+        "hel_dist/index.html": "5bc77df9dff8f8c7bf8a5f06ad20979a49768ed0d0b6fa94af9abf9d5ee824dc"
       }
     },
     {
       "name": "@melt-js/libs-qiankun2-tabs-core",
-      "version": "2026.11.28",
-      "folder": "libs-qiankun2-tabs-core@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-qiankun2-tabs-core@2026.12.1",
       "outputs": [
         "dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "3046c6dd7d8e2a140cc142b8e70f6cce2b8d475c98c8d6d08b0f03d2cd775c10",
-        "dist/cdn/example-esm.html": "4fac29cb310dda488ef76f1f45925a71fdf9447cf03a5f5a3c9537497e8ee7e9",
+        "dist/cdn/example-esm.html": "34c592a47b6af26b3a98fafb8c11c1ce12fee4ebbeecaf9ba3c2a589ed392a6d",
         "dist/cdn/example-umd.html": "e624e0b698b24ea6de4887544ca2e1e5eeed0ce0619fa802d41abaed6bdfc911",
         "dist/cdn/index.umd.cjs": "23bdd06ca0fa31bc0091f1a21e4ed038805406c754cb3555833a4f846d54c22d",
-        "dist/cdn/manifest.json": "a3b0a8dc2faa8f6bc930a6e57afb6ef74ce6cc3cad7d1be89e50741645de5cb8",
+        "dist/cdn/manifest.json": "2d0671a9239bd7b1e4d6223aec903c4e66f3334a4ffdc451fdb935b1d668dd45",
         "dist/cdn/page-cache.umd.cjs": "772ca4b25eb6474a3b5ab839370c04d8b31bbd75c307c0af679b88f8e9419841",
         "dist/cdn/vendor.umd.cjs": "0b4cc56681949cf1ce7917f8cca5c67781a4325a3e842b1b0c3f794b6ffd3777",
         "dist/child-controller.d.ts": "c27109c7db9c9cde7c412c54d861b9def1c73995ab21875ef935123dcd41f723",
@@ -1834,8 +1834,8 @@
     },
     {
       "name": "@melt-js/libs-qiankun2-tabs-react",
-      "version": "2026.11.28",
-      "folder": "libs-qiankun2-tabs-react@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-qiankun2-tabs-react@2026.12.1",
       "outputs": [
         "hel_dist",
         "dist"
@@ -1844,10 +1844,10 @@
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "4128f232cb1b511300ff3781c8940f087e7dbfef7ed3d1806627b19cd513b2bb",
         "dist/cdn/child.umd.cjs": "35f341b9b7b03d36f7b443fd961aecfa665a2903eaabdbd6eec7bdf06d3cfd9b",
-        "dist/cdn/example-esm.html": "53fecd3465f53eb1ff7f8e5b3445bd0906233a6b6170265eab42ada70da2319d",
-        "dist/cdn/example-umd.html": "288137a01c07b4c328bb51a659c7eca94809681c095ef91b5e50c7f2747b80a0",
+        "dist/cdn/example-esm.html": "15639b6d099fae5395e7aa06da93c54fc028fee1a836ae967c7a9d6c4d5c757f",
+        "dist/cdn/example-umd.html": "6f00b4c82c9b17421c88a472be44eceadfba1f2d919d21313fd90c43a18b1dfb",
         "dist/cdn/index.umd.cjs": "35963584b7d796dbe4b047433fc7565ac2812a67b61df414232e929396decd72",
-        "dist/cdn/manifest.json": "6c87736e8824323cabe09b7b06460f926a8c86c4c393b4d0ab410b940a84ec4e",
+        "dist/cdn/manifest.json": "12800abf9d285854dd5fe9baed67a99a6659d70d8a5015e7731149c48ac6b0da",
         "dist/cdn/vendor.umd.cjs": "b314b3ef805241afe7d7d080ced8c5d97e5ac473a9c2ddbd0c888e390e528ad2",
         "dist/child.d.ts": "79fd1369bd16929f95cfcd8cc19cf5b6af212ded36c4b7bb16fa1217dffa4e87",
         "dist/child.js": "ceb8bc4d6870a3cf52df83d533b9f732f9c3265b063b5d09cdba6aad88bb46f8",
@@ -1856,14 +1856,14 @@
         "dist/keep-alive-outlet.d.ts": "8d0d664105dff74ccfad2640467978a697283e03dd110fca478ab050d0b74ecb",
         "hel_dist/assets/index-86gDAIhj.js": "f3a803008863bd9e2d75cb42fc251d6cf6aded3a99e68e462c084cd5132d5077",
         "hel_dist/entry.js": "368c558c24c2758ca7ea89a7984c4668f9eb075032f0da29aedfbf0604c8007a",
-        "hel_dist/hel-meta.json": "2aad8fbea7a10e2c4096ecf46f126aa07340f8fd47c4c4defdeb5ae4ab4a6c02",
-        "hel_dist/index.html": "f9004182ad6c0aabe314a9fe8104d1f88331e3a334411f3f594fce9792921689"
+        "hel_dist/hel-meta.json": "55e2dedf596d280c46fb57cba5ebb7b27ac6c2fb4ed66ea92cbfd2aa94b8825e",
+        "hel_dist/index.html": "49a7e3e0f34ee97300c2fc6af16c1669dc7a2eea079db66a8f5529ed8f18ebd6"
       }
     },
     {
       "name": "@melt-js/libs-qiankun2-tabs-vue2",
-      "version": "2026.11.28",
-      "folder": "libs-qiankun2-tabs-vue2@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-qiankun2-tabs-vue2@2026.12.1",
       "outputs": [
         "hel_dist",
         "dist"
@@ -1873,10 +1873,10 @@
         "THIRD-PARTY-NOTICES.md": "e0764efd3da76166c9d75ef63beba69c0585627381c9c83a5a6e13f5b8367e47",
         "dist/_plugin-vue2_normalizer-BG9YCeMP.js": "665de3bf791f685ea2ab185bed09077ce98508620fe92c5fd030bcdbb22efef2",
         "dist/cdn/child.umd.cjs": "7bd55830503f314b11147d5bb340385d7d3453996882de77b8d84c43dc99a232",
-        "dist/cdn/example-esm.html": "0ede88eec3a6c4ac76bc4b0f1e676575374076c9270d085dbb72c07f64f0b8e1",
-        "dist/cdn/example-umd.html": "5aadad1a32134eb822db8eeae7da01d1d00d97d2192234ddb0bf1e57f9a20637",
+        "dist/cdn/example-esm.html": "a57caf04c9f4b77efa6c0a961628d606e3b18a2c58156e356b133d05999d3789",
+        "dist/cdn/example-umd.html": "4f6f2d2734c1f1ccbc949bba6a17c6ea55a996bfa267d8533c5fd9401db329b2",
         "dist/cdn/index.umd.cjs": "f31ed9e16d55c291b479679b2e29bb62cfe2cd104d0f6904d9ce0eec936fcc7c",
-        "dist/cdn/manifest.json": "5326a6be0c863bcfbd039730cf5457162e37e96c093e9871c23ca4c66c59e1f5",
+        "dist/cdn/manifest.json": "eeda3518bf13d2f14a5c2a8ff2956c4ce7b5c3aa7437c78ef4dbc83915b42576",
         "dist/cdn/plugins-tab-url-sync.umd.cjs": "cefb80c0d86753c6ad4c08f1bf3592d45d0f6595a65389fe371cd3da0eb4ee83",
         "dist/cdn/vendor.umd.cjs": "b3c44ba732f131c244c9850906df4c7bac62cd0c34760226108f226a1dee9eee",
         "dist/child.d.ts": "65d179b6dfee0c6478e1eac18516250e2dd216d3ab9460d8e58fe510081f3fe7",
@@ -1959,14 +1959,14 @@
         "dist/url-sync.d.ts": "e7f2e450f54799d8f5b845cfa435b12bd64aac10d941ae0b6cf5dced4ac7f0c1",
         "hel_dist/assets/index-gwjZrt2R.js": "8308d9aedd91b5e84ef5d6a64826b11bb65bba6e5e2eeb5bbf29c483d9668a76",
         "hel_dist/entry.js": "6a0a26cfbf59f71490d9fb9b9f4f48b0eaa3b11c019637004b87b4e81c1868a4",
-        "hel_dist/hel-meta.json": "dd273a178bd21a04677110b61abb0869e768976ede78f5be30a0c5b2c86f6056",
-        "hel_dist/index.html": "c62979ef662e6c5d60e87ecd9a61276341c120ca2316e493d46eadf8d2db3f1a"
+        "hel_dist/hel-meta.json": "4426a754caae15754a8ce4a003478c7f5b7a17205102f1a0c84d4620c7c6c869",
+        "hel_dist/index.html": "519c8490022a6dc5b3c3c620366b2278e431e3452626080d13a5844721c4bc9e"
       }
     },
     {
       "name": "@melt-js/libs-qiankun2-tabs-vue3",
-      "version": "2026.11.28",
-      "folder": "libs-qiankun2-tabs-vue3@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-qiankun2-tabs-vue3@2026.12.1",
       "outputs": [
         "hel_dist",
         "dist"
@@ -1979,13 +1979,13 @@
         "dist/adapters/shell/qiankun-binding.d.ts": "b574c050efdf8a545682c5f67cbe048334a53369eeadf2323d057d4156de68f8",
         "dist/adapters/shell/qiankun-tabs-kit.d.ts": "81ba30c56bdf2463b9a3fc77f56fb6f2c3b7a5cd5b95cfd1446d1289602c5521",
         "dist/cdn/child.umd.cjs": "e0f16e051fa4dc5be8649bfc6cddc98c581bab4d124278cc85d60c6781e49365",
-        "dist/cdn/example-esm.html": "731c81cb9d3d2c8ec45bb4dec2d7f09f193e81a9194e4c8bfeab2dad37f748b5",
-        "dist/cdn/example-umd.html": "b74094e4dd66d19c3fab4cd26cfa8b390cb703d103701f0cbf2ed4c25892960a",
-        "dist/cdn/index.umd.cjs": "e5119914e32222c7dd9ca645d759f1bfbc1e8618b2affe25fd179ae0fbe0ede5",
-        "dist/cdn/manifest.json": "12bfd35b957b88fdb3f29c3ce4b19cd3d0e9679a8767f11881de429faa3d6af1",
-        "dist/cdn/plugins-tab-url-sync.umd.cjs": "2407c57809ea296c8b2c9698249531d99a57a23986a3f6994d239d13908459c5",
-        "dist/cdn/shell-adapter.umd.cjs": "c927d2733b1df0bd43502722ff86af6fe37e50981bedd3d753e2af54446b0a2b",
-        "dist/cdn/tab-router.umd.cjs": "b1d35dbc2efbd07a7a15dd7d4028cda468b2b291c6172e85380fe7825f11fe9e",
+        "dist/cdn/example-esm.html": "610038aa20a084da46b09a3603d1a857cd3447a28798a2de4e7444112955ce69",
+        "dist/cdn/example-umd.html": "f42ac6e0b0e55956d13a6d6e8fa16bd2a4687c7c0bfc8b62a906f4c768ca4bb0",
+        "dist/cdn/index.umd.cjs": "32fa134df4c1f9fd4d9098bf40ca1c0df2753f668af6ab51c28397f0cf761b35",
+        "dist/cdn/manifest.json": "0593fb3ebb9627b26c34a49bc3437c6e1a3a850b06e363b32f8d189e8136ce34",
+        "dist/cdn/plugins-tab-url-sync.umd.cjs": "ee818249ba469469f8f756ece94400ffd1b3364b9f38ff1c9344bd789df464d2",
+        "dist/cdn/shell-adapter.umd.cjs": "520d92c8f3040489d3e0445902b98d8e0970fdf2736e1c93d9ec1b04b860cdb7",
+        "dist/cdn/tab-router.umd.cjs": "4817e99cf443784f423a0ae49ccd1326399080192f161320097aec22d4bb9f10",
         "dist/cdn/vendor.umd.cjs": "cc5b8b18479c389a45fd371858dc7de7ed1cc9e4eb0d8ce8dbca893e27762df0",
         "dist/child.d.ts": "21387cf9dd2a1eea8010b4500118de430d304cb513b819cc0817403e6cc6c850",
         "dist/child.js": "3e0e4f1e1c4fb224cb9d9a2fe00f930b98774969a2b55e40b69425f0cc6ad82c",
@@ -2000,7 +2000,7 @@
         "dist/index.js": "b9dfd0bb5883851fd31d28046e1e1f31420b125d3921cf745d041dcc6c4fc8a8",
         "dist/plugins/tab-url-sync.js": "deb1437d1bfcc395ea55e90cf9efcac38985ecfe4de9e77668897527b0c2dfb1",
         "dist/shared-runtime-CHgC5LLL.js": "e1337ef2bcd349649af6dd51d0d36e2e1dfae7244975ab6c8dc8fc7f483c1d83",
-        "dist/shell-adapter.js": "3b4dcdacd3d2042a3ed1eb70117130d90d7aed7fff4d52ab9095e06af98d7cc8",
+        "dist/shell-adapter.js": "5153cfe8a5e03e937f672425bdd9f43d021768b61e394091a875d75de11877f5",
         "dist/tab-router/components/default-state/base.vue.d.ts": "af37cced9c61639e8c942363b53f2a10e1b9971e4469592bda79ee697a9cc916",
         "dist/tab-router/components/default-state/empty.vue.d.ts": "49347ea28ef89ddc9ab2c3382b81ddb1395be611141b9f3c9197e67fcff60bde",
         "dist/tab-router/components/default-state/error.vue.d.ts": "49347ea28ef89ddc9ab2c3382b81ddb1395be611141b9f3c9197e67fcff60bde",
@@ -2094,36 +2094,36 @@
         "dist/url-sync.d.ts": "e7f2e450f54799d8f5b845cfa435b12bd64aac10d941ae0b6cf5dced4ac7f0c1",
         "hel_dist/assets/index-zaiTXvPI.js": "cda8935ef3c83be9139613362e6cd6e4c85e0709633c49c9e13c80d1f8983033",
         "hel_dist/entry.js": "0571b726b38bac2031f4ac98a2161dd6f7741ad2ff40c9b952a9c50881744b27",
-        "hel_dist/hel-meta.json": "6e4105aa12795508391ad634bafac41c18477d9c622a47bd9f3b197f0d73e150",
-        "hel_dist/index.html": "a3d75e802f74b45aaefa6bff3e2b3ac6e1fface698261c316883f80b9e95cbe6"
+        "hel_dist/hel-meta.json": "37c36571d4b74cc813728eebd74b8cdafb225a6cf83fd6eccbfb643453538b30",
+        "hel_dist/index.html": "db139009ca33f43d564fa8110ecb06e0d998733a26d9272b0d278c0eced10515"
       }
     },
     {
       "name": "@melt-js/libs-utils",
-      "version": "2026.11.28",
-      "folder": "libs-utils@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-utils@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "e4c8ea7519f3dacb2dde8d092b6f3b4b0c3c63cba54431f09e3ede2e500d6f7a",
-        "hel_dist/assets/index-DAe-118F.js": "6bef787b547da6912e3c8cb0321e9360dec46c7b1f1c60a104c2c60180ec492d",
-        "hel_dist/assets/preload-helper-CKSbIaTq.js": "5a2c4fe1e732b83fdf01fdb66a4be64146b8f0fc2e1cfcdf36bdb0bfc7360e5a",
+        "hel_dist/assets/index-CfJwZuTG.js": "aab6cc0f3e973b30fcba9271233a015453595cd3deab151adeed0ad118bef86a",
+        "hel_dist/assets/preload-helper-DPFUdpyi.js": "ddc90de43b3722b732540c4e62398a8bee82437bd4f363ee78e9fcfb14abc3a0",
         "hel_dist/assets/vendor-DXFf4oeW.js": "16092fea898c3621ecbfb54365e2e5b4ff236c7a5c45181d25c6fea052eae394",
-        "hel_dist/cdn/example-esm.html": "1b73f5a60a9d95a0e37be436af66a765db735a415dc9d06e665990c51d050090",
-        "hel_dist/cdn/example-umd.html": "f348783f50e250d2d138a4e50786f35b72f6a61790f4393782182c131b779026",
+        "hel_dist/cdn/example-esm.html": "0428ccba2327d862367aaaf042599155749a3910156ad63e902ae1da896c4f18",
+        "hel_dist/cdn/example-umd.html": "08476c52e6757ec64c48540572d339833063facb18d0157cf821a0ff3ac92aa1",
         "hel_dist/cdn/index.esm.mjs": "4314f7413c50beda61a934f3345d2a0fb90730b638aaca7e47521a1b87605c73",
         "hel_dist/cdn/index.umd.cjs": "21b9aaf6dbc74d2145b76efe3ee026bd5eb4a73c9046ffd3224f6a3aadb3f82a",
-        "hel_dist/cdn/manifest.json": "d0abc64c49b70243bcc5b6f9c4aa292649e2dabf2810ff3defba8ff79377c9f9",
-        "hel_dist/hel-meta.json": "f2c200b3558f788cd63ba798094dc38c1e50ae6163b6273bcf4a4524f8dd5908",
-        "hel_dist/index.html": "6282d0c43393b98d6fb93243d9bcf534baa373fc6dfe5b251c460f5822eb2579"
+        "hel_dist/cdn/manifest.json": "339c38015b481dd3f70ba7c484c2fd923f0570436f4a804c4d01976434be0bcb",
+        "hel_dist/hel-meta.json": "3d25d5c3dabb288ed10a35e3268c89479ec952d17ee4b04a013106a2161f3547",
+        "hel_dist/index.html": "3d0a4a6f579a7726dfd49f9cec01fe83f5f42880ab6790a823f14fa0ca99138c"
       }
     },
     {
       "name": "@melt-js/libs-vue3",
-      "version": "2026.11.28",
-      "folder": "libs-vue3@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-vue3@2026.12.1",
       "outputs": [
         "dist"
       ],
@@ -2144,8 +2144,8 @@
     },
     {
       "name": "@melt-js/libs-wujie2-tabs-core",
-      "version": "2026.11.28",
-      "folder": "libs-wujie2-tabs-core@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-wujie2-tabs-core@2026.12.1",
       "outputs": [
         "dist"
       ],
@@ -2166,8 +2166,8 @@
     },
     {
       "name": "@melt-js/libs-wujie2-tabs-react",
-      "version": "2026.11.28",
-      "folder": "libs-wujie2-tabs-react@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-wujie2-tabs-react@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
@@ -2176,14 +2176,14 @@
         "THIRD-PARTY-NOTICES.md": "c505cc47faf25645ee1ecbe06f2be2560291245f18e478cbc30995c4b027febc",
         "hel_dist/assets/index-MGkqfGvi.js": "30692a7c6be2751fa5f9b573ce5895df704cc988d90469b8bab59325d1e9e93f",
         "hel_dist/entry.js": "28d28a3bbc2ee4e6365862557bfc4b3c96ac44299220b19fb6eea0269ac035fe",
-        "hel_dist/hel-meta.json": "8c1cff4b723fa74d9119b3db683f0bd577a8174e7b3fea2358e44427289e3f62",
-        "hel_dist/index.html": "dc85d444c53a51c7ae61e192a67e709a63f5b7de2e69974bb543b2498e75a79a"
+        "hel_dist/hel-meta.json": "284daf621e17ea53aaefb64171b5246f8024ce267adbbf3db4a0cfbe4a8c679d",
+        "hel_dist/index.html": "b05af1560e648b66325a51a5e03e8a2430d14ae46437f081a5931c3660b828b8"
       }
     },
     {
       "name": "@melt-js/libs-wujie2-tabs-vue2",
-      "version": "2026.11.28",
-      "folder": "libs-wujie2-tabs-vue2@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-wujie2-tabs-vue2@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
@@ -2192,25 +2192,25 @@
         "THIRD-PARTY-NOTICES.md": "7d9a55a6954f8ef1fb114bff30cf334dac2af46d1728f8206b1c44159b459ab2",
         "hel_dist/assets/index-FCHOfn4F.js": "1421ce7e7e05518a24f2cf5c77b0f6add3f4cd8052ecefd7f1a9ec3f023e0566",
         "hel_dist/entry.js": "4d8603d19bda78778a3051011c20fe864410759b86cea8d61c195315eff9aaba",
-        "hel_dist/hel-meta.json": "635a0c7e1968f9e606078c49a7e04128020436e0b2c8bd118deee81cfd80dd92",
-        "hel_dist/index.html": "c0aaf39c64e28deb24e82d8947051ed827ee0ea8e179ce5b09fff0308cafd364"
+        "hel_dist/hel-meta.json": "4d99eb37916fb3918d4e416af216f1885d732295ac443397d65b09ad9b1ac408",
+        "hel_dist/index.html": "e460490150798f7a16815241d249c7f48aba907998272a3a77a279dd427e7166"
       }
     },
     {
       "name": "@melt-js/libs-wujie2-tabs-vue3",
-      "version": "2026.11.28",
-      "folder": "libs-wujie2-tabs-vue3@2026.11.28",
+      "version": "2026.12.1",
+      "folder": "@melt-js/libs-wujie2-tabs-vue3@2026.12.1",
       "outputs": [
         "hel_dist"
       ],
       "files": {
         "LICENSE": "ffe8e697a490c744443905abfb947d9a887f73841c264d640130f3524147867f",
         "THIRD-PARTY-NOTICES.md": "70f40d8c8bf57bfa060ae8640a5ea5bdda5c9426f876b1b65c69d9785e6ff510",
-        "hel_dist/assets/index-WCJKAbpm.js": "c9f4e8583844accc7353da2fe1545178fdc3cec4f68753cc2d25fda1d61ecb49",
-        "hel_dist/assets/index-WCJKAbpm.js.gz": "d6002723460939aeb14d9b3e00573634855b44ffcf0a30f81791cbe183dc150b",
+        "hel_dist/assets/index-WCJKAbpm.js": "bf05e77ca809c1f29a5bb895b06353c5ce564cfb550889a6f33d3ad18add568b",
+        "hel_dist/assets/index-WCJKAbpm.js.gz": "6fe54cc2ae492c14d4fdbfb40b0f2d7106ed42890b0d028bde519bb0ae42ce0b",
         "hel_dist/entry.js": "16733d2500e4209a0585f8fea5e90cd593e97dd665bfce472f01f704158b00bb",
-        "hel_dist/hel-meta.json": "ca74c9f2b0e1b02061fe4dfcdd1df8eb23133dfe6b4d28dd8b9db4f6ee146e8d",
-        "hel_dist/index.html": "0873f44c5340d339de54d67697c07ed1564b0792488b3cb22cb1efe63ff1c483"
+        "hel_dist/hel-meta.json": "6db5bcd83e15b6bdade179d013b89a67cc26156dc2c0e1c6806b26d03a790e0c",
+        "hel_dist/index.html": "104d6a10f05b280c1864a1934ab04ad6ffdf20e8564df8c2c3c35db9f9ac9121"
       }
     }
   ]
