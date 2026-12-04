@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "package": "@melt-js/comps-art",
+  "group": "comps-art",
+  "env": "prod",
+  "version": "2026.12.1",
+  "meta": "https://cdn.jsdelivr.net/gh/melt-js/melt-releases@channels/comps-art/prod/hel-meta.json",
+  "source": "https://cdn.jsdelivr.net/gh/melt-js/melt-releases@2026-12/@melt-js/comps-art@2026.12.1/hel_dist/hel-meta.json",
+  "webDirPath": "https://cdn.jsdelivr.net/gh/melt-js/melt-releases@2026-12/@melt-js/comps-art@2026.12.1/hel_dist",
+  "updatedAt": "2026-12-04T04:48:23.770Z",
+  "updatedBy": "release-bot",
+  "reason": "初始化 comps-art 通道"
+}
