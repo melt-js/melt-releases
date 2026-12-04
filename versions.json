@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-04T07:14:12.529Z",
+  "versions": {
+    "@melt-js/comps-vue2-ele@2026.12.4": {
+      "uid": "@melt-js/comps-vue2-ele@2026.12.4",
+      "package": "@melt-js/comps-vue2-ele",
+      "version": "2026.12.4",
+      "group": "comps-vue2-ele",
+      "target": "sftp",
+      "url": "http://82.156.212.243/@melt-js/comps-vue2-ele/hel_dist",
+      "immutable": false,
+      "metaUrl": "http://82.156.212.243/@melt-js/comps-vue2-ele/hel_dist/hel-meta.json",
+      "gitSha": "54692e8c29d1cef9b394cabefd872c9eedbea4a7",
+      "commitMessage": "chore(release): 发布 comps-vue2-ele 2026.12.4",
+      "buildId": "2026.12.4-54692e8c29d1",
+      "by": "luo0412",
+      "builtAt": "2026-12-04T06:59:35Z",
+      "publishedAt": "2026-12-04T07:00:57Z",
+      "artifactHash": "fc45030702bda663edb311c25bdceb4ecdf9647e63ae5298fbf22c3cead41529",
+      "artifactFiles": 7,
+      "reason": "TcInputMoney 发布 2026.12.4",
+      "firstPublishedAt": "2026-12-04T07:00:57Z"
+    }
+  }
+}
